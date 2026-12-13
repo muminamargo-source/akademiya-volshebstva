@@ -17,6 +17,8 @@ aboutTitle = "О проекте"
 aboutText = "Визуальная новелла «Академия волшебства».[br][br]Курсовая работа по дисциплине «Компьютерная графика», КГУ, 2026.[br]Авторы: Мумина Маргарита Александровна, Малкова Анастасия Ивановна (группа 25-ИМбо-3).[br]Руководитель: старший преподаватель Барило Илья Иванович.[br][br]Иллюстрации созданы с помощью нейросети ChatGPT."
 
 [bg]
+bg64_cellar file=assets/backgrounds/bg64-cellar.png scroll
+bg65_winter_hall file=assets/backgrounds/bg65-winter-hall.png scroll
 bg01_komnata_evy file=assets/backgrounds/bg01-komnata-evy.webp scroll
 bg02_ulitsa_gorodka file=assets/backgrounds/bg02-ulitsa-gorodka.webp scroll
 bg03_paluba_albatrosa file=assets/backgrounds/bg03-paluba-albatrosa.webp scroll
@@ -2481,7 +2483,7 @@ morok: "Хм. Честность. Редкое качество. Идите за
 goto m18
 
 scene m18
-bg bg16_klass_zelevareniya
+bg bg64_cellar
 hide all
 "📍 Тайная комната в подземелье"
 show morok neutral
@@ -2799,7 +2801,7 @@ agata: "Я в детстве всё пыталась вырезать одног
 goto m20_back
 
 scene m20_b
-bg bg07_zal_tysyachi_svechey
+bg bg65_winter_hall
 hide all
 "📍 Пустой Зал Тысячи свечей"
 show voron lost
