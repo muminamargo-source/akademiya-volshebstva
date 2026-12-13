@@ -2547,6 +2547,51 @@ function formatCurrentViewportMediaFocusForStats() {
 
 // Применяет позицию object-position: scroll задаёт прямую позицию по X, focusX — с учётом кропа по X;
 // focusY задаётся долей 0..1 и идёт в % по Y напрямую (без коррекции по «скрытой» высоте).
+// Диалоговая камера. Направление задаётся один раз для каждого собеседника.
+var dialogCamera = { frame: 0, speaker: "", bg: "" };
+function stopDialogPan() {
+  if (dialogCamera.frame) cancelAnimationFrame(dialogCamera.frame);
+  dialogCamera.frame = 0;
+}
+function resetDialogPan() {
+  stopDialogPan();
+  dialogCamera.speaker = "";
+  dialogCamera.bg = "";
+}
+function panToSpeaker(id) {
+  var bg = state.currentBgId || "";
+  var sides = {eva:-1, mama:1, avrora:0.85, alarih:0.05, voron:1, bor:1,
+    morok:1, selena:1, agata:1, orion:1, lira:0.6, lili:1, pero:1, lumen:0.6};
+  if (!Object.prototype.hasOwnProperty.call(sides,id) ||
+      !/^bg(?:0[1-9]|[1-4][0-9]|50|64|65)_/.test(bg) ||
+      (dialogCamera.speaker === id && dialogCamera.bg === bg)) return;
+  var sc = backgroundScroll;
+  if (sc.owner !== "background" || sc.target !== elBg || sc.dragging ||
+      !sc.enabled || bg360Runtime.active || typeof sc.focusX === "number") return;
+  stopDialogPan();
+  dialogCamera.bg = bg;
+  dialogCamera.speaker = id;
+  var start = sc.position, t0 = performance.now();
+  function tick(now) {
+    dialogCamera.frame = 0;
+    if (state.currentBgId !== bg || sc.target !== elBg || sc.dragging ||
+        sc.owner !== "background" || bg360Runtime.active) return;
+    if (!sc.available || sc.maxOffset <= 1) {
+      if (now - t0 < 600) dialogCamera.frame = requestAnimationFrame(tick);
+      return;
+    }
+    var width = sc.container.clientWidth || 360;
+    var to = 0.5 + sides[id] * Math.min(0.24, width * 0.105 / sc.maxOffset);
+    var t = Math.min(1, Math.max(0, (now - t0) / 340));
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) t = 1;
+    sc.position = start + (to - start) * t * t * (3 - 2 * t);
+    sc.backgroundPosition = sc.position;
+    applyBackgroundScrollPosition();
+    if (t < 1) dialogCamera.frame = requestAnimationFrame(tick);
+  }
+  dialogCamera.frame = requestAnimationFrame(tick);
+}
+
 function applyBackgroundScrollPosition() {
   var targetEl = backgroundScroll.target || elBg;
   if (!targetEl) return;
@@ -2635,6 +2680,7 @@ function handleBackgroundScrollPointerDown(e) {
     );
     backgroundScroll.focusX = null;
   }
+  stopDialogPan();
   backgroundScroll.dragging = true;
   backgroundScroll.pointerId = e.pointerId;
   backgroundScroll.dragStartX = e.clientX;
@@ -5671,6 +5717,7 @@ function executeAction(action) {
       return executeVisualBatch(action.actions || []);
 
     case "bg":
+      resetDialogPan();
       // Любая смена фона сбрасывает блокировку меток 360 (и прячет их, пока сценарий не задаст новые).
       resetBg360MarksOnNewBackground();
       // Если walk360 ещё активен, то это ошибка сценария, но движок должен продолжить работу.
@@ -5776,6 +5823,7 @@ function executeAction(action) {
       return "async";
 
     case "say":
+      panToSpeaker(action.charVar);
       writeRuntimeVerbose('[ENGINE SAY] Показываю диалог, возвращаю true');
       // Только новый формат:
       // { type: "say", charVar: "anna", text: "..." }
