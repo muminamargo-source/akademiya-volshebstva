@@ -2563,7 +2563,7 @@ function panToSpeaker(id) {
   var sides = {eva:-1, mama:1, avrora:0.85, alarih:0.05, voron:1, bor:1,
     morok:1, selena:1, agata:1, orion:1, lira:0.6, lili:1, pero:1, lumen:0.6};
   if (!Object.prototype.hasOwnProperty.call(sides,id) ||
-      !/^bg(?:0[1-9]|[1-4][0-9]|50|64|65)_/.test(bg) ||
+      !/^bg(?:0[1-9]|[1-4][0-9]|50|91|92)_/.test(bg) ||
       (dialogCamera.speaker === id && dialogCamera.bg === bg)) return;
   var sc = backgroundScroll;
   if (sc.owner !== "background" || sc.target !== elBg || sc.dragging ||

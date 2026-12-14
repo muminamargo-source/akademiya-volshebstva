@@ -5,7 +5,7 @@ window.STORY_TEXT = `
 
 [meta]
 title = "Академия волшебства"
-projectId = akademiya-volshebstva-v2
+projectId = akademiya-volshebstva-v3
 startScene = intro
 lang = ru
 mode = debug
@@ -17,8 +17,39 @@ aboutTitle = "О проекте"
 aboutText = "Визуальная новелла «Академия волшебства».[br][br]Курсовая работа по дисциплине «Компьютерная графика», КГУ, 2026.[br]Авторы: Мумина Маргарита Александровна, Малкова Анастасия Ивановна (группа 25-ИМбо-3).[br]Руководитель: старший преподаватель Барило Илья Иванович.[br][br]Иллюстрации созданы с помощью нейросети ChatGPT."
 
 [bg]
-bg64_cellar file=assets/backgrounds/bg64-cellar.png scroll
-bg65_winter_hall file=assets/backgrounds/bg65-winter-hall.png scroll
+bg90_art file=assets/backgrounds/bg90-art.png scroll
+bg89_art file=assets/backgrounds/bg89-art.png scroll
+bg88_art file=assets/backgrounds/bg88-art.png scroll
+bg87_art file=assets/backgrounds/bg87-art.png scroll
+bg86_art file=assets/backgrounds/bg86-art.png scroll
+bg85_art file=assets/backgrounds/bg85-art.png scroll
+bg84_art file=assets/backgrounds/bg84-art.png scroll
+bg83_art file=assets/backgrounds/bg83-art.png scroll
+bg82_art file=assets/backgrounds/bg82-art.png scroll
+bg81_art file=assets/backgrounds/bg81-art.png scroll
+bg80_art file=assets/backgrounds/bg80-art.png scroll
+bg79_art file=assets/backgrounds/bg79-art.png scroll
+bg78_art file=assets/backgrounds/bg78-art.png scroll
+bg77_art file=assets/backgrounds/bg77-art.png scroll
+bg76_art file=assets/backgrounds/bg76-art.png scroll
+bg75_art file=assets/backgrounds/bg75-art.png scroll
+bg74_art file=assets/backgrounds/bg74-art.png scroll
+bg73_art file=assets/backgrounds/bg73-art.png scroll
+bg72_art file=assets/backgrounds/bg72-art.png scroll
+bg71_art file=assets/backgrounds/bg71-art.png scroll
+bg70_art file=assets/backgrounds/bg70-art.png scroll
+bg69_art file=assets/backgrounds/bg69-art.png scroll
+bg68_art file=assets/backgrounds/bg68-art.png scroll
+bg67_art file=assets/backgrounds/bg67-art.png scroll
+bg66_art file=assets/backgrounds/bg66-art.png scroll
+bg65_art file=assets/backgrounds/bg65-art.png scroll
+bg64_art file=assets/backgrounds/bg64-art.png scroll
+bg28_art file=assets/backgrounds/bg28-art.png scroll
+bg21_art file=assets/backgrounds/bg21-art.png scroll
+bg19_art file=assets/backgrounds/bg19-art.png scroll
+bg09_art file=assets/backgrounds/bg09-art.png scroll
+bg91_cellar file=assets/backgrounds/bg91-cellar.png scroll
+bg92_winter_hall file=assets/backgrounds/bg92-winter-hall.png scroll
 bg01_komnata_evy file=assets/backgrounds/bg01-komnata-evy.webp scroll
 bg02_ulitsa_gorodka file=assets/backgrounds/bg02-ulitsa-gorodka.webp scroll
 bg03_paluba_albatrosa file=assets/backgrounds/bg03-paluba-albatrosa.webp scroll
@@ -120,10 +151,10 @@ morok emotion=surprised file=assets/characters/morok-surprised.webp
 bor file=assets/characters/bor-neutral.webp name="Бор" color=#8D5524
 bor emotion=neutral file=assets/characters/bor-neutral.webp
 bor emotion=worried file=assets/characters/bor-worried.webp
-pero file=assets/characters/pero-neutral.webp name="Мадам Перо" color=#6A1B9A
+pero file=assets/characters/pero-neutral.webp name="Мадам Квилл" color=#6A1B9A
 pero emotion=neutral file=assets/characters/pero-neutral.webp
 pero emotion=smile file=assets/characters/pero-smile.webp
-lili file=assets/characters/lili-neutral.webp name="Лили" color=#558B2F
+lili file=assets/characters/lili-neutral.webp name="Мия" color=#558B2F
 lili emotion=happy file=assets/characters/lili-happy.webp
 lili emotion=neutral file=assets/characters/lili-neutral.webp
 lili emotion=scared file=assets/characters/lili-scared.webp
@@ -151,6 +182,46 @@ komment file=assets/characters/voice-empty.webp name="Комментатор" co
 golos file=assets/characters/voice-empty.webp name="Голос из-под краски" color=#4E342E
 
 [var]
+x_blocked = 0
+x_cause = 0
+x_checked = 0
+x_debt = 0
+x_distrust = 0
+x_doubt = 0
+x_dust = 0
+x_echo = 0
+x_empty = 0
+x_five = 0
+x_frame = 0
+x_glory = 0
+x_history = 0
+x_honest = 0
+x_hunger = 0
+x_key = 0
+x_lake = 0
+x_leaf = 0
+x_legend = 0
+x_lost = 0
+x_memory = 0
+x_mother = 0
+x_motive = 0
+x_nox = 0
+x_peace = 0
+x_planned = 0
+x_point = 0
+x_print = 0
+x_reflection = 0
+x_refusal = 0
+x_resist = 0
+x_ribbon = 0
+x_safe = 0
+x_selfless = 0
+x_slip = 0
+x_suspect = 0
+x_trust = 0
+x_voice = 0
+x_watch = 0
+x_witness = 0
 zn = 30
 dr = 30
 keys = 0
@@ -245,6 +316,46 @@ l26c = 0
 
 
 scene intro
+set x_blocked = 0
+set x_cause = 0
+set x_checked = 0
+set x_debt = 0
+set x_distrust = 0
+set x_doubt = 0
+set x_dust = 0
+set x_echo = 0
+set x_empty = 0
+set x_five = 0
+set x_frame = 0
+set x_glory = 0
+set x_history = 0
+set x_honest = 0
+set x_hunger = 0
+set x_key = 0
+set x_lake = 0
+set x_leaf = 0
+set x_legend = 0
+set x_lost = 0
+set x_memory = 0
+set x_mother = 0
+set x_motive = 0
+set x_nox = 0
+set x_peace = 0
+set x_planned = 0
+set x_point = 0
+set x_print = 0
+set x_reflection = 0
+set x_refusal = 0
+set x_resist = 0
+set x_ribbon = 0
+set x_safe = 0
+set x_selfless = 0
+set x_slip = 0
+set x_suspect = 0
+set x_trust = 0
+set x_voice = 0
+set x_watch = 0
+set x_witness = 0
 set zn = 30
 set dr = 30
 set keys = 0
@@ -415,11 +526,40 @@ show eva neutral
 eva: "Она даже не попрощалась…"
 show mama tears
 mama: "Корабль за тобой прилетит завтра на рассвете. У нас остался один вечер."
+hide all
+bg bg65_art
+"Лучи сургучной звезды дрогнули. Один из них указывает прямо на Эву."
+bg bg01_komnata_evy
 "Эва поворачивает конверт боком. Золотая звезда остаётся остриём к ней. Она обходит стол. Звезда поворачивается следом."
 mama: "Опять…"
 eva: "Что значит «опять»?"
 "Мама уже достаёт с верхней полки шкатулку. На крышке видна точно такая же пятиконечная вмятина."
-goto m01_menu
+menu numbered=false title="Что мама узнала в печати?"
+choice "Спросить прямо"
+  set seed = seed + 811
+  set x_mother = 1
+  set dr = dr + 5
+  if dr > 100
+    set dr = 100
+  end
+  if dr < 0
+    set dr = 0
+  end
+  "Дружба +5 → {dr}"
+  mama: "Я видела такую у твоей бабушки. Остальное расскажу, когда ты будешь готова."
+  goto m01_menu
+choice "Запомнить узор молча"
+  set seed = seed + 818
+  set zn = zn + 5
+  if zn > 100
+    set zn = 100
+  end
+  if zn < 0
+    set zn = 0
+  end
+  "Знания +5 → {zn}"
+  goto m01_menu
+end
 
 scene m01_menu
 menu numbered=false title="Как Эва проведёт последний вечер дома?"
@@ -471,6 +611,10 @@ end
 "♥ Дружба +10 → {dr}"
 set charm = 1
 "🎀 Оберег мамы: +10 % к первой проверке шанса."
+hide all
+bg bg64_art
+"В узелке на голубой ленте загорается крошечная звезда."
+set x_ribbon = 1
 goto m02
 
 scene m02
@@ -582,8 +726,19 @@ end
 set f_voron_conflict = 1
 "Ворон замечает печать на конверте. На секунду Эве кажется, что он сейчас извинится."
 voron: "У нас в архиве такие письма хранят под замком. Убери, пока никто не увидел."
-set f_seal = 1
-goto m02_talk
+
+menu numbered=false title="Что ответить Ворону?"
+choice "Тихо спросить об архиве"
+  set seed = seed + 811
+  set f_seal = 1
+  voron: "В семейной книге есть точно такой оттиск."
+  goto m02_talk
+choice "Потребовать, чтобы он отстал"
+  set seed = seed + 818
+  set x_distrust = 1
+  "Ворон складывает руки на груди и отходит к окну."
+  goto m02_talk
+end
 
 scene m02_talk
 bg bg04_kayuta
@@ -667,6 +822,10 @@ show avrora surprised
 avrora: "Ты видела?! Свечи погасли! Такого не было ни разу!"
 show alarih serious
 alarih: "Это похоже на легенду о Звёздном сердце…"
+hide all
+bg bg66_art
+"Вместо четырёх отражений в сфере на миг появляются пять."
+bg bg07_zal_tysyachi_svechey
 "В потемневшей сфере за плечом Эвы отражаются четверо в мантиях. Между ними протискивается пятый. Он поднимает руку, и Эва невольно отвечает."
 orion: "Пятый откликнулся."
 eva: "Вы тоже его видите?"
@@ -701,6 +860,7 @@ if dr < 0
   set dr = 0
 end
 "♥ Дружба +5 → {dr}"
+set x_five = 1
 goto m04
 
 scene m03_b
@@ -727,8 +887,19 @@ orion: "Свет находит тех, кто ищет. А ищущим пол�
 "Ректор протягивает ей маленький бронзовый ключ."
 orion: "Это ключ от Обсерватории. Приходи туда, когда захочешь подумать."
 set f_observatory = 1
+set x_slip = 1
+set zn = zn + 5
+if zn > 100
+  set zn = 100
+end
+if zn < 0
+  set zn = 0
+end
+"Знания +5 → {zn}"
+hide all
+bg bg21_art
+"Эва пробует ключ. Под куполом обсерватории вращаются пять бронзовых колец."
 goto m04
-
 
 scene m04
 "🍂 Акт I «Шёпот стен»"
@@ -868,6 +1039,9 @@ set f_voron_conflict = 1
 goto m04_evening
 
 scene m04_evening
+hide all
+bg bg28_art
+"Через осенний двор Эва возвращается в гостиную Дома Рассвета."
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета, вечер"
@@ -970,6 +1144,7 @@ if dr < 0
 end
 "♥ Дружба -5 → {dr}"
 set f_m5a = 1
+set x_suspect = 1
 goto m06
 
 scene m05_b
@@ -1007,6 +1182,11 @@ if k1 == 0
   set keys = keys + 1
   "⭐ Найден звёздный ключ! Ключей: {keys} из 5."
 end
+set x_reflection = 1
+hide all
+bg bg68_art
+"Под ладонями друзей на камне остаётся отпечаток пяти звёзд."
+set x_print = 1
 goto m06
 
 scene m05_c
@@ -1223,10 +1403,20 @@ bg bg24_zapretnaya_sektsiya
 hide all
 "📍 Запретная секция"
 show pero neutral
-"Мадам Перо недовольно открывает решётку и выдаёт тяжёлую книгу."
+"Мадам Квилл недовольно открывает решётку и выдаёт тяжёлую книгу."
 show alarih serious
 alarih: "«В Ночь звездопада, раз в сто лет, Сердце должно быть зажжено вновь…»"
 set f_chronicles = 1
+set x_refusal = 1
+set zn = zn + 5
+if zn > 100
+  set zn = 100
+end
+if zn < 0
+  set zn = 0
+end
+"Знания +5 → {zn}"
+"В хрониках сохранились слова об отказе пятого от власти."
 goto m08
 
 scene m07_b
@@ -1273,12 +1463,23 @@ set f_note5 = 1
 "Под запиской проступает зеркальная строка. Аларих подносит к странице начищенную до блеска ложечку."
 alarih: "«Четверо дали форму, пятый — отказ». От чего можно отказаться, чтобы об этом написали в летописи?"
 eva: "От чего-то, что очень хочется оставить себе."
+set x_refusal = 1
+set zn = zn + 5
+if zn > 100
+  set zn = 100
+end
+if zn < 0
+  set zn = 0
+end
+"Знания +5 → {zn}"
+"В хрониках сохранились слова об отказе пятого от власти."
 goto m08
 
 scene m07_b_fail
 show pero neutral
-"Уголёк чихает искрой, тень рассеивается. Над ними нависает мадам Перо с лампой."
+"Уголёк чихает искрой, тень рассеивается. Над ними нависает мадам Квилл с лампой."
 pero: "Так-так. Приключения после отбоя. Завтра — к мастеру Бору, чистить загоны."
+"Прежде чем книга захлопнулась, Эва успела прочитать два слова — «пятый отказался»."
 goto m07_return
 
 scene m07_return
@@ -1371,6 +1572,10 @@ show iskra neutral
 show bor neutral
 bor: "Ну надо же! Она тебя запомнила. Теперь Искра тебя где угодно найдёт."
 set f_iskra = 1
+hide all
+bg bg72_art
+"На снятой повязке проступает нить чужих чар."
+bg bg34_hizhina_vnutri
 "На пальце Эвы остаётся тонкая фиолетовая нить. Она шевелится против ветра. Эва ослабляет свет, и узел распускается сам."
 bor: "Теперь видишь, что болело? Ты сняла чужие чары. Запомни, как держала руку."
 set f_thread = 1
@@ -1385,6 +1590,10 @@ set f_owl_hint = 1
 "Бор чертит на земле пять лучей и тут же стирает один сапогом."
 bor: "У озера есть дверь с таким знаком. Мы втроём её толкали до вечера. А открылась, когда я от своей свечки зажёг фонарь напарника."
 set f_bor = 1
+hide all
+bg bg75_art
+"В рассказе Бора дверь скрыта под корнями старой ивы."
+bg bg34_hizhina_vnutri
 goto m08_girl
 
 scene m08_c
@@ -1402,17 +1611,18 @@ show lili neutral
 show eva neutral
 eva: "Привет. Ты с ним разговариваешь?"
 show lili scared
-lili: "Ой! Я… да. Ему здесь одиноко, он ещё маленький. Я Лили. Из Корней."
+lili: "Ой! Я… да. Ему здесь одиноко, он ещё маленький. Я Мия. Из Корней."
 show eva happy
 eva: "Я Эва. Можно я посмотрю?"
-"Лили робко кивает. Росток под её пальцами разворачивает листок и тянется к огоньку на ладони Эвы."
+"Мия робко кивает. Росток под её пальцами разворачивает листок и тянется к огоньку на ладони Эвы."
 show lili happy
 lili: "Ему нравится твой свет! Он обычно никого не любит, кроме меня."
 goto m08_girl_menu
 
 scene m08_girl_menu
-menu numbered=false title="Что ответить Лили?"
+menu numbered=false title="Что ответить Мии?"
 choice "«Хочешь, будем вместе заниматься травологией?»"
+  set x_trust = 1
   set seed = seed + 185
   set dr = dr + 5
   if dr > 100
@@ -1495,6 +1705,7 @@ avrora: "(шёпотом) Это же профессор Селена… Что 
 set f_selena_susp = 1
 "Отражённая луна дрожит. На противоположном берегу мелькает серебряный рукав Селены. В воду уходит дорожка мелких огней."
 lumen: "Ты нашла дорогу к озеру. А книгу ищут там, где луна проходит сквозь цветное стекло."
+set x_lake = 1
 goto m10
 
 scene m09_c
@@ -1592,6 +1803,10 @@ end
 "В расщепе рукояти Эва замечает крупинки звёздной пыли. Они выстроены ровными делениями, как на линейке."
 avrora: "Смотри, последнее деление погасло, когда ты меня поймала."
 eva: "Кто-то засекал, сколько времени мне понадобится."
+set x_dust = 1
+hide all
+bg bg69_art
+"На ладони — пыль из рукояти. Вспышки идут через одинаковые промежутки времени."
 goto m11
 
 scene m10_a_fail
@@ -1607,6 +1822,7 @@ show eva scared
 eva: "(про себя) Она… шепчет заклинание?"
 "Селена замечает взгляд Эвы и вежливо улыбается. Метла Авроры выравнивается."
 set f_selena_susp = 1
+set x_watch = 1
 goto m11
 
 scene m10_c
@@ -1634,6 +1850,10 @@ show eva neutral
 eva: "Ты не танцуешь?"
 show voron lost
 voron: "Жду родителей. Обещали прийти на бал. Хотя, кажется, у них опять нашлось что-то важнее."
+hide all
+bg bg76_art
+"Бумага пахнет дымом. Печать уже сломана."
+bg bg08_zal_bal
 "К манжете Ворона прилипла записка. «Не повторяй ошибку пятого». Сгибы на бумаге уже протёрлись насквозь."
 if f_seal == 1
   eva: "Такая же печать, как на моём письме. Вот чего ты тогда испугался на корабле."
@@ -1674,6 +1894,20 @@ set f_sprout = 1
 voron: "Дома мне рассказывали, что Нокс мог оставить всю Академию своим детям. Представляешь, сколько поколений обижается на него за то, что он этого не сделал?"
 eva: "А ты?"
 voron: "Я бы для начала спросил, хотят ли дети целую Академию."
+set x_history = 1
+if x_distrust == 0
+  set dr = dr + 10
+  if dr > 100
+    set dr = 100
+  end
+  if dr < 0
+    set dr = 0
+  end
+  "Дружба +10 → {dr}"
+  set f_voron_ally = 1
+else
+  "Ворон пока не готов доверять Эве после ссоры на корабле."
+end
 goto m12
 
 scene m11_b
@@ -1686,6 +1920,8 @@ eva: "Это ты испортил метлу Авроры! Я видела па
 show voron angry
 voron: "Отлично. Просто отлично. Я запускал искры за свою команду. Но тебе же проще думать, что я злодей."
 set f_voron_enemy = 1
+set f_voron_ally = 0
+"Ворон сжигает записку. Пепел оседает на манжете."
 goto m12
 
 scene m12
@@ -1706,7 +1942,11 @@ show alarih serious
 alarih: "(тихо) Любой артефакт стоит проверить. Особенно подаренный без объяснений."
 show selena neutral
 selena: "Осторожность полезна, мистер Аларих. Но не позволяйте ей стать страхом."
-"На внутренней стороне обруча две крошечные руны. «Слушать». «Удерживать». Пока серебро рядом, родной камень Эвы меркнет. Стоит отвести руку, он снова тёплый."
+hide all
+bg bg70_art
+"Серебро холодеет. Свет кристалла утекает в две глубокие бороздки."
+bg bg18_klass_artefaktoriki
+"На внутренней стороне обруча две крошечные руны. «След». «Голод». Пока серебро рядом, родной камень Эвы меркнет. Стоит отвести руку, он снова тёплый."
 eva: "А если однажды я забуду, как светить без вашей помощи?"
 selena: "Тогда я всегда буду рядом."
 goto m12_menu
@@ -1788,6 +2028,8 @@ show eva light
 eva: "Значит, браслет может обмануть её, если оставить его в другом месте…"
 set f_selena_exposed = 1
 set f_amulet_bait = 1
+set x_hunger = 1
+alarih: "Вторая руна — голод. Чем дольше ты носишь браслет, тем слабее собственный свет."
 goto m12_letter
 
 scene m12_c_fail
@@ -1810,6 +2052,7 @@ show lumen neutral
 "На подоконник опускается Люмен и терпеливо ждёт, когда письмо будет готово."
 "Из учебника выпадает записка, вложенная мамой ещё дома. «Бабушка хранила ленту из шкатулки до самого выпуска. Когда печать повернулась за тобой, я поняла, что пора передать её дальше»."
 "Эва разглаживает уголок бумаги. Теперь понятно, почему у мамы так дрожали руки."
+"Внизу приписка мамы. «Эту ленту носили хранители обсерватории. Один раз она может принять чужие чары на себя»."
 goto m12_letter_menu
 
 scene m12_letter_menu
@@ -1838,7 +2081,6 @@ choice "Что всё отлично — и сесть за конспекты"
   goto m13
 end
 
-
 scene m13
 "❄ Акт II «Запертые двери»"
 if f_lumen == 0
@@ -1859,6 +2101,10 @@ hide all
 show eva scared
 "Когда Эва наконец догадывается заглянуть за витраж, ниша уже пуста. Кто-то побывал здесь раньше… На полу лежит фиолетовое перо."
 set f_diary_selena = 1
+if zn >= 60
+  set x_nox = 1
+  "Эва по памяти восстанавливает строку о Ноксе. Он не позволил запереть звезду в одном роду."
+end
 goto m14
 
 scene m13_found
@@ -1884,12 +2130,21 @@ if k2 == 0
 end
 "По краю страницы бегут слова Зари. «Нокс не крал Сердце. Он вернул нам право спорить с ним». Ниже бумага выскоблена до дыр."
 avrora: "Кто-то очень хотел, чтобы на слове «крал» мы перестали читать."
+set x_nox = 1
+hide all
+bg bg78_art
+"Четыре ключа можно поднять. Пятый — ладонь человека, который сам решает, довериться ли тебе."
+bg bg07_zal_tysyachi_svechey
+set x_key = 1
+if x_ribbon == 0
+  "На полях совет хранителей — против чужих чар на миг погаси собственный свет."
+end
 goto m13_menu
 
 scene m13_menu
-if (dr >= 40)
+if (dr >= 40 || (x_key == 1 && dr >= 35))
   menu numbered=false title="Кто будет расшифровывать дневник?"
-  choice "А) Попросить Алариха (нужно Д ≥ 40)"
+  choice "А) Попросить Алариха (при доверии Д ≥ 35)"
     if l13a == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m13_menu
@@ -1936,6 +2191,9 @@ else
 end
 
 scene m13_a
+hide all
+bg bg19_art
+"В кабинете рун друзья накладывают схему на таблицу древних знаков."
 show alarih shy
 alarih: "Мне понадобится семейный рунный словарь. Отец запретил его выносить из дома… но я его всё-таки взял."
 show eva surprised
@@ -2050,6 +2308,8 @@ eva: "Вы оба боитесь разного. Но если мы разойд
 "Из воротника Алариха выпадает сложенный вчетверо лист."
 alarih: "Отец велел сжечь эту страницу. Я выучил её наизусть и всё равно ношу с собой. Думал, пока я знаю больше вас, вы без меня никуда не уйдёте."
 avrora: "А я видела, как ты её прятал. Три дня ждала, что ты сам скажешь."
+avrora: "Я видела записку на балу. Боялась сказать, вдруг вы больше не станете доверять друг другу."
+alarih: "А лист я прятал в семейном словаре. Правила всегда были удобным поводом промолчать."
 goto m14_menu
 
 scene m14_menu
@@ -2070,7 +2330,7 @@ choice "Б) Поддержать Алариха"
   set l14b = 1
   set seed = seed + 325
   goto m14_b
-choice "В) Попытаться помирить их"
+choice "В) Выслушать обоих"
   if l14c == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m14_menu
@@ -2081,58 +2341,17 @@ choice "В) Попытаться помирить их"
 end
 
 scene m14_a
-show eva serious
-eva: "Аврора права. Одним нам не справиться."
-show alarih worried
-alarih: "Понятно. Тогда без меня."
-"Аларих уходит в спальню и закрывает дверь."
-set alarich_off = 1
-goto m15
-
-scene m14_b
-show eva serious
-eva: "Аларих прав. Если расскажем сейчас, нас просто запрут в спальнях."
-show avrora sad
-avrora: "Ну и сидите со своими секретами!"
+avrora: "Спасибо, что ты за меня. Тогда я сама пойду к учителям. В башню идите без меня."
 set aurora_off = 1
 goto m15
 
-scene m14_c
-show eva light
-eva: "Аврора, ты смелая — и поэтому мы вообще что-то нашли. Аларих, ты осторожный — и поэтому нас до сих пор не поймали. Мне нужны вы оба."
-set chance = dr
-if charm == 1
-  set chance = chance + 10
-  set charm = 0
-  "🎀 Оберег мамы помогает: +10 %."
-end
-if potion_clear == 1
-  set chance = chance + 10
-  set potion_clear = 0
-  "🧪 Зелье ясного взгляда помогает: +10 %."
-end
-if chance < 10
-  set chance = 10
-end
-if chance > 90
-  set chance = 90
-end
-set need = 101 - chance
-set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Проверка. Шанс успеха {chance} %: нужно выбросить {need} или больше (из 100)."
-if roll >= need
-  "✨ Выпало {roll} — удача!"
-  goto m14_c_ok
-end
-"✖ Выпало {roll} — не хватило. Неудача."
-goto m14_c_fail
+scene m14_b
+alarih: "Если ты согласна, я останусь проверять словарь. На лестницах придётся обойтись без меня."
+set alarich_off = 1
+goto m15
 
-scene m14_c_ok
-show avrora laugh
-"Аврора фыркает, потом смеётся. Аларих закрывает книгу."
-show alarih smile
-alarih: "Ладно. Пойдём вместе. Но если нас поймают — я лунатик."
+scene m14_c
+set x_honest = 1
 set dr = dr + 10
 if dr > 100
   set dr = 100
@@ -2140,30 +2359,43 @@ end
 if dr < 0
   set dr = 0
 end
-"♥ Дружба +10 → {dr}"
+"Дружба +10 → {dr}"
+"Эва садится между друзьями. Каждый рассказывает свою историю до конца."
+goto m14_c_ok
+
+scene m14_c_ok
+show avrora laugh
+"Аврора фыркает, потом смеётся. Аларих закрывает книгу."
+show alarih smile
+alarih: "Ладно. Пойдём вместе. Но если нас поймают — я лунатик."
+
 avrora: "Когда мне страшно, я шучу. Если вы перестанете смеяться, зачем я вам вообще нужна?"
 eva: "Вчера ты сидела со мной на лестнице до рассвета. Ни одной шутки. А я впервые за неделю уснула."
 "Аларих кладёт лист на стол. На этот раз прямо посередине."
-set f_truth = 1
-goto m15
 
-scene m14_c_fail
-show eva sad
-"Оба молча расходятся по спальням. Эва остаётся одна у камина."
-set dr = dr - 10
-if dr > 100
-  set dr = 100
+menu numbered=false title="Что пообещать друг другу?"
+choice "Не скрывать важное"
+  set seed = seed + 811
+  set f_truth = 1
+  set dr = dr + 10
+  if dr > 100
+    set dr = 100
+  end
+  if dr < 0
+    set dr = 0
+  end
+  "Дружба +10 → {dr}"
+  goto m15
+choice "Дать друг другу время"
+  set seed = seed + 818
+  "Эва не требует обещаний. Сегодня достаточно того, что они поговорили."
+  goto m15
 end
-if dr < 0
-  set dr = 0
-end
-"♥ Дружба -10 → {dr}"
-set alarich_off = 1
-set aurora_off = 1
-set with_friends = 0
-goto m15
 
 scene m15
+hide all
+bg bg09_art
+"За дверью холла пролёты меняются местами. На первой ступени возникает знакомая тень."
 bg bg10_labirint_lestnits
 hide all
 "📍 Холл с парящими лестницами, ночь"
@@ -2182,7 +2414,52 @@ end
 "На каждой ступени проступает маленькая Эва. Одна уезжает с корабля домой, вторая проходит мимо друзей, третья так и не распечатывает конверт."
 eva: "Я ведь этого не делала."
 lumen: "Лестницы помнят и те шаги, которые ты не сделала."
-goto m15_menu
+if l15b == 1 -> m15_menu
+menu numbered=false title="О чём говорит лестница?"
+choice "Признать свою ошибку"
+  set seed = seed + 811
+  if dr < zn
+    set dr = dr + 5
+    if dr > 100
+      set dr = 100
+    end
+    if dr < 0
+      set dr = 0
+    end
+    "Дружба +5 → {dr}"
+  else
+    set zn = zn + 5
+    if zn > 100
+      set zn = 100
+    end
+    if zn < 0
+      set zn = 0
+    end
+    "Знания +5 → {zn}"
+  end
+  goto m15_menu
+choice "Отрицать ошибку"
+  set seed = seed + 818
+  set x_resist = 1
+  set chance = zn - 10
+  if chance < 10
+    set chance = 10
+  end
+  if chance > 90
+    set chance = 90
+  end
+  set seed = (seed * 75 + 74) % 65537
+  set roll = seed % 100 + 1
+  set need = 101 - chance
+  "Шанс {chance} %. Выпало {roll}, нужно не меньше {need}."
+  if roll >= need
+    "Эва успевает запомнить поворот."
+  else
+    set f_selena_ahead = 1
+    "Лестница уводит в тупик. Селена выигрывает время."
+  end
+  goto m15_menu
+end
 
 scene m15_menu
 menu numbered=false title="Какую лестницу выбрать?"
@@ -2265,6 +2542,11 @@ hide all
 polnoch: "Не слушайте закрашенных. Если ищете путь вниз — у меня есть карта подземелья. Слушайте меня."
 "На полу лежит тень пустой рамы. Эва поднимает руку. В тени чья-то ладонь прижимается к её ладони с другой стороны холста."
 eva: "Он слышит нас даже под краской."
+hide all
+bg bg67_art
+"За пустой рамой на бархате видны буквы. «Нокс — не имя, а обещание»."
+bg bg41_galereya_osnovateley
+set x_frame = 1
 goto m16_menu
 
 scene m16_menu
@@ -2313,8 +2595,33 @@ if k3 == 0
 end
 noks: "Если на стене останется только твоё имя, а друзья так и будут стоять в тени, согласишься стать спасительницей?"
 "Эва пробует отойти. Покрытая лаком поверхность отражает только её. Тогда она протирает рукавом ещё два маленьких окошка."
-eva: "А теперь спросите нас троих."
-goto m16_father
+
+menu numbered=false title="Принять славу одной?"
+choice "Нет, спросите нас троих"
+  set seed = seed + 811
+  set x_selfless = 1
+  set dr = dr + 5
+  if dr > 100
+    set dr = 100
+  end
+  if dr < 0
+    set dr = 0
+  end
+  "Дружба +5 → {dr}"
+  goto m16_father
+choice "Да, я отвечу за всё"
+  set seed = seed + 818
+  set x_glory = 1
+  set zn = zn + 5
+  if zn > 100
+    set zn = 100
+  end
+  if zn < 0
+    set zn = 0
+  end
+  "Знания +5 → {zn}"
+  goto m16_father
+end
 
 scene m16_b
 bg bg58_portret_polnoch
@@ -2452,6 +2759,8 @@ hide all
 "📍 Кабинет ректора"
 show eva serious
 eva: "Профессор Орион, мы думаем, что профессор Морок крадёт звёздную пыль!"
+set x_blocked = 1
+set f_morok_trust = 0
 show orion serious
 "Ректор долго молчит."
 orion: "Профессор Морок действует по моему поручению. Обвинять человека без доказательств — тяжёлый поступок, Эва. Подумайте ещё."
@@ -2480,10 +2789,22 @@ show eva light
 eva: "Профессор, мы видели вас ночью со звёздной пылью. Мы не хотим вас обвинять. Мы хотим понять."
 show morok neutral
 morok: "Хм. Честность. Редкое качество. Идите за мной."
+if x_blocked == 0
+  set f_morok_trust = 1
+  set zn = zn + 5
+  if zn > 100
+    set zn = 100
+  end
+  if zn < 0
+    set zn = 0
+  end
+  "Знания +5 → {zn}"
+  "Эва показывает след на стене. Морок протягивает ей фонарь."
+end
 goto m18
 
 scene m18
-bg bg64_cellar
+bg bg91_cellar
 hide all
 "📍 Тайная комната в подземелье"
 show morok neutral
@@ -2500,7 +2821,32 @@ morok: "Можно было не лазить по подземельям."
 morok: "Я брал пыль без записи. Часть шла в колбу, остальное — в трещины печати. Этого хватало до прошлой весны."
 "Морок раскрывает два журнала. Чем выше в одном поднимаются баллы за личное первенство, тем ниже в другом падает кривая света."
 morok: "С тех пор как за подсказку стали снимать очки, в классе стоит идеальная тишина. И каждую неделю мне нужна лишняя ложка пыли."
-goto m18_menu
+menu numbered=false title="Как отнестись к двум журналам?"
+choice "Поделиться выводом с друзьями"
+  set seed = seed + 811
+  set x_cause = 1
+  set dr = dr + 5
+  if dr > 100
+    set dr = 100
+  end
+  if dr < 0
+    set dr = 0
+  end
+  "Дружба +5 → {dr}"
+  eva: "Когда мы перестали помогать, свет начал гаснуть."
+  goto m18_menu
+choice "Проверить расчёты и поспорить"
+  set seed = seed + 818
+  set zn = zn + 5
+  if zn > 100
+    set zn = 100
+  end
+  if zn < 0
+    set zn = 0
+  end
+  "Знания +5 → {zn}"
+  goto m18_menu
+end
 
 scene m18_menu
 menu numbered=false title="Сколько рассказать Мороку?"
@@ -2517,12 +2863,16 @@ end
 
 scene m18_a
 show morok neutral
-morok: "Селена… Я так и думал. Возьмите. «Зелье звёздного дыхания». В нужный момент оно даст вам силы."
-set f_morok_trust = 1
-set potion_star = 1
-"🧪 Зелье звёздного дыхания: +10 % в финальной дуэли."
-"В стекле застревает один-единственный пузырёк света. Морок осторожно сдвигает его к горлышку."
-morok: "Последний запас. Я берег его для себя. Держите флакон между вами, когда станет темно."
+if x_blocked == 0
+  morok: "За честность я отвечу честностью. Больше у меня ничего не осталось."
+  set f_morok_trust = 1
+  set potion_star = 1
+  hide all
+  bg bg71_art
+  "Последний запас света в колбе может поддержать одного друга в ритуале."
+else
+  morok: "После твоего обвинения я передал запас ректору. Больше помочь не могу."
+end
 goto m19
 
 scene m18_b
@@ -2590,7 +2940,7 @@ bg bg23_biblioteka
 hide all
 "📍 Библиотека, ночь"
 show pero smile
-"Неделя конспектов, рун и чая. Лампы с зелёными абажурами горят до рассвета. Мадам Перо делает вид, что не замечает их после закрытия."
+"Неделя конспектов, рун и чая. Лампы с зелёными абажурами горят до рассвета. Мадам Квилл делает вид, что не замечает их после закрытия."
 show alarih serious
 alarih: "Повтори: какие три правила светлой магии?"
 show eva neutral
@@ -2716,20 +3066,21 @@ end
 "За тремя огоньками Эвы вспыхивает четвёртый. Он дрожит в такт огоньку на кончике палочки Лиры. Там, где лучи пересекаются, возникает пятая точка."
 lira: "Я всего лишь хотела подсветить тебе стол."
 eva: "Можно я нарисую в ответе и вашу руку?"
+set x_point = 1
 goto m19_end
 
 scene m19_exam_fail
 show lira surprised
 "Огоньки рассыпаются. Лира качает головой."
 lira: "Мисс Эва, ваша стипендия под угрозой. Мне жаль."
-set zn = zn - 10
+set zn = zn - 5
 if zn > 100
   set zn = 100
 end
 if zn < 0
   set zn = 0
 end
-"✦ Знания -10 → {zn}"
+"✦ Знания -5 → {zn}"
 if dr >= 50
   show avrora laugh
   "Вечером Аврора и Аларих находят Эву в гостиной и до ночи не дают ей грустить."
@@ -2743,6 +3094,7 @@ if dr >= 50
   end
   "♥ Дружба +5 → {dr}"
 end
+"Когда Лира тянется к погасшим огням, кристалл на миг вспыхивает. Он слышит и чужую магию."
 goto m19_end
 
 scene m19_end
@@ -2798,17 +3150,19 @@ end
 set f_date = 1
 "Агата показывает старый рисунок. Пятеро сидят за круглым столом. У каждого перед собой половинка листа, а другой край придерживает сосед."
 agata: "Я в детстве всё пыталась вырезать одного. Каждый раз портила рисунок соседу."
+set x_legend = 1
+agata: "Видишь открытую ладонь Нокса? Он хотел, чтобы у звезды не было хозяина."
 goto m20_back
 
 scene m20_b
-bg bg65_winter_hall
+bg bg92_winter_hall
 hide all
 "📍 Пустой Зал Тысячи свечей"
 show voron lost
 "Замок звучит иначе, когда все разъехались. За пустым столом сидит Ворон и ковыряет пирог."
 show eva neutral
 eva: "Тебя тоже не забрали?"
-if f_sprout == 1 && f_voron_enemy == 0
+if x_distrust == 0 && f_sprout == 1 && f_voron_enemy == 0
   goto m20_b_ally
 end
 show voron neutral
@@ -2825,6 +3179,8 @@ set f_voron_ally = 1
 voron: "Селена просила записывать, рядом с кем твой камень горит ярче. Я три недели писал ей одно и то же имя."
 eva: "Чьё?"
 voron: "Своё. Не очень хотелось сдавать твоих друзей."
+set x_witness = 1
+voron: "Я ещё носил ей пустые флаконы. Думал, она ищет следы Сердца. А она искала тебя."
 goto m20_back
 
 scene m20_c
@@ -2841,9 +3197,15 @@ set f_lumen = 1
 lumen: "Отклик, подойди ближе."
 eva: "Это ты меня так назвал?"
 lumen: "Ты слышишь чужой свет и отвечаешь ему. У старых мастеров для этого было отдельное слово."
+set x_echo = 1
+lumen: "Письмо было зовом Сердца. Ему нужен тот, кто умеет соединять разный свет."
 goto m20_back
 
 scene m20_back
+if x_legend == 0 && zn >= 60
+  set x_legend = 1
+  "В архиве Эва находит рисунок Агаты. Вместо посоха Нокс протягивает открытую ладонь."
+end
 bg bg30_dvor_vesna
 hide all
 "📍 Внутренний двор, первый день весны"
@@ -2883,7 +3245,6 @@ choice "Сразу сесть за план и повторять руны"
   goto m21
 end
 
-
 scene m21
 "🌸 Акт III «Тень затмения»"
 bg bg07_zal_tysyachi_svechey
@@ -2893,16 +3254,16 @@ show eva neutral
 "Весеннее утро. Свечи под потолком горят бледно — днём им скучно. Ученики шумно завтракают."
 "За столом Дома Корней пустует одно место. Две девочки в зелёной форме перешёптываются и озираются на двери."
 show avrora surprised
-avrora: "Эва… где Лили? Она никогда не пропускает завтрак. Никогда! Она даже Угольку всегда оставляет корочку."
+avrora: "Эва… где Мия? Она никогда не пропускает завтрак. Никогда! Она даже Угольку всегда оставляет корочку."
 bg bg60_lili_risunok
 hide all
-"Эва подходит к столу Корней. На месте Лили лежит недорисованный рисунок дерева и опрокинутый горшочек с ростком."
+"Эва подходит к столу Корней. На месте Мии лежит недорисованный рисунок дерева и опрокинутый горшочек с ростком."
 bg bg07_zal_tysyachi_svechey
 show eva scared
 eva: "Её рисунок… и росток. Она бы его так не оставила."
 show alarih worried
 "Аларих возвращается от девочек из Корней."
-alarih: "Они говорят, вчера вечером профессор Селена попросила Лили отнести письмо мастеру Бору. Через Лунный лес. На закате."
+alarih: "Они говорят, вчера вечером профессор Селена попросила Мию отнести письмо мастеру Бору. Через Лунный лес. На закате."
 show eva scared
 eva: "Зачем отправлять первокурсницу одну в лес на ночь глядя?"
 show avrora angry
@@ -2910,18 +3271,44 @@ avrora: "А Бор вчера весь вечер был в теплицах, я
 if f_voron_ally == 1
   show voron neutral
   "Он подходит к столу Рассвета, не обращая внимания на удивлённые взгляды."
-  voron: "Потому что, пока все ищут Лили в лесу, никто не смотрит на озеро. Селена вчера спрашивала у меня, когда учителя дежурят у подземелья."
+  voron: "Потому что, пока все ищут Мию в лесу, никто не смотрит на озеро. Селена вчера спрашивала у меня, когда учителя дежурят у подземелья."
   show alarih serious
   alarih: "Она отвлекает учителей. До Ночи звездопада — три дня."
 end
-"Листья ростка поворачиваются к озеру, хотя окно на другой стороне. Их тени ложатся на рисунок Лили. Несколько зелёных жилок соединяют дорожки в карту."
-eva: "Вот она, старая ива. Лили обвела её трижды."
-goto m21_menu
+"Листья ростка поворачиваются к озеру, хотя окно на другой стороне. Их тени ложатся на рисунок Мии. Несколько зелёных жилок соединяют дорожки в карту."
+eva: "Вот она, старая ива. Мия обвела её трижды."
+hide all
+bg bg73_art
+"Жилки листа и тропинки на бумаге складываются в один рисунок."
+bg bg07_zal_tysyachi_svechey
+menu numbered=false title="Куда показывает росток?"
+choice "Наложить лист на рисунок"
+  set seed = seed + 811
+  set zn = zn + 5
+  if zn > 100
+    set zn = 100
+  end
+  if zn < 0
+    set zn = 0
+  end
+  "Знания +5 → {zn}"
+  set x_leaf = 1
+  goto m21_menu
+choice "Доверить поиски Алариху"
+  set seed = seed + 818
+  if zn >= 50
+    set x_leaf = 1
+    alarih: "Вот короткий путь к иве."
+  else
+    "Контуры слишком смутные. Придётся искать на месте."
+  end
+  goto m21_menu
+end
 
 scene m21_menu
 if (f_voron_ally == 1)
   menu numbered=false title="Что делать?"
-  choice "А) Сразу идти искать Лили втроём"
+  choice "А) Сразу идти искать Мию втроём"
     set seed = seed + 493
     goto m21_a
   choice "Б) Бежать к учителям и рассказать всё"
@@ -2933,7 +3320,7 @@ if (f_voron_ally == 1)
   end
 else
   menu numbered=false title="Что делать?"
-  choice "А) Сразу идти искать Лили втроём"
+  choice "А) Сразу идти искать Мию втроём"
     set seed = seed + 493
     goto m21_a
   choice "Б) Бежать к учителям и рассказать всё"
@@ -2944,7 +3331,7 @@ end
 
 scene m21_a
 show eva light
-eva: "Пока мы будем объяснять учителям, Лили замёрзнет. Идём сейчас."
+eva: "Пока мы будем объяснять учителям, Мия замёрзнет. Идём сейчас."
 show avrora laugh
 avrora: "Беру фонари! И пирог. На всякий случай."
 show alarih serious
@@ -2959,10 +3346,14 @@ hide all
 show orion serious
 "Эва влетает в кабинет, едва постучав. Ректор Орион и профессор Лира склонились над картой."
 show eva scared
-eva: "Лили пропала в Лунном лесу! Её отправила туда профессор Селена!"
+eva: "Мия пропала в Лунном лесу! Её отправила туда профессор Селена!"
 show orion serious
 orion: "Я сам приказал убрать пятую раму из учебников. Дома уже делили между собой наследство Нокса. Я боялся, что они расколют школу."
-eva: "Теперь Лили ищет ответы одна. А могла бы просто спросить вас."
+eva: "Теперь Мия ищет ответы одна. А могла бы просто спросить вас."
+if x_witness + x_watch + x_dust + x_print + x_hunger + x_lake + x_slip + x_leaf + f_note5 >= 2
+  set f_pass = 1
+  orion: "Две независимые улики. Берите пропуск. Я займусь поисками Мии."
+end
 orion: "Лира, поднимайте Бора. Все в лес. Немедленно."
 show lira surprised
 lira: "А вы — в гостиную, и ни шагу из замка!"
@@ -2977,7 +3368,7 @@ show selena neutral
 "По пустому берегу быстро идёт высокая фигура в мантии с узором затмения. Она останавливается у старой ивы и исчезает под корнями."
 show eva serious
 eva: "Она знала, что все уйдут в лес. Ей нужно было, чтобы замок опустел."
-"Через час учителя приводят Лили — замёрзшую, но целую. Звёздного ключа у неё уже нет."
+"Через час учителя приводят Мию — замёрзшую, но целую. Звёздного ключа у неё уже нет."
 set f_selena_exposed = 1
 goto m23
 
@@ -3000,7 +3391,7 @@ hide all
 show eva serious
 "Деревья с серебристой корой. Тропинка уходит в туман. Где-то ухает сова, и Эва невольно ищет глазами Люмена."
 show avrora surprised
-avrora: "Лили! Ли-и-ли!"
+avrora: "Мия! Ми-и-я!"
 "Лес молчит. Только туман медленно ползёт между стволами."
 bg bg36_lunnyy_les
 hide all
@@ -3011,10 +3402,41 @@ avrora: "Если это ловушка, то очень красивая."
 show alarih serious
 alarih: "Красота не является доказательством безопасности. Светлячки так себя не ведут. Обычно."
 show eva scared
-eva: "Но Лили могла пойти именно за ними…"
+eva: "Но Мия могла пойти именно за ними…"
 "Эва прикрывает кристалл. Все светлячки разом гаснут. Открывает — и видит на ближайшем стволе царапину, которую сама оставила десять минут назад."
 alarih: "Селена отразила твой свет. Мы всё это время ходили за собой."
-goto m22_menu
+if x_ribbon == 1 && f_amulet_track == 0
+  set x_ribbon = 0
+  set x_safe = 1
+  "Лента нагревается и разрывает петлю отражений."
+end
+menu numbered=false title="Как сбить отражение?"
+choice "Погасить огонёк и идти на ощупь"
+  set seed = seed + 811
+  set x_safe = 1
+  "Маяк гаснет. Чужие огни складываются в кольцо."
+  goto m22_menu
+choice "Продолжить светить"
+  set seed = seed + 818
+  set chance = zn - 0
+  if chance < 10
+    set chance = 10
+  end
+  if chance > 90
+    set chance = 90
+  end
+  set seed = (seed * 75 + 74) % 65537
+  set roll = seed % 100 + 1
+  set need = 101 - chance
+  "Шанс {chance} %. Выпало {roll}, нужно не меньше {need}."
+  if roll >= need
+    set x_safe = 1
+    "Эва отличает настоящую тропу."
+  else
+    "Лес замыкается вокруг друзей."
+  end
+  goto m22_menu
+end
 
 scene m22_menu
 if (f_iskra == 1) && (f_map == 1)
@@ -3056,6 +3478,7 @@ else
 end
 
 scene m22_a
+if x_safe == 1 -> m22_a_ok
 show eva serious
 "Друзья идут по светящейся тропе. Светлячки кружат всё быстрее, туман густеет."
 set bonus = 0
@@ -3109,7 +3532,7 @@ show avrora sad
 avrora: "Мы здесь уже были. Я помню этот пень. Он похож на профессора Морока."
 show alarih worried
 alarih: "Это иллюзия. Нас водят по кругу."
-"Только к рассвету туман рассеивается, и друзья находят Лили — замёрзшую, но целую. Кристалл, который она держала, погас и рассыпался в пыль."
+"Только к рассвету туман рассеивается, и друзья находят Мию — замёрзшую, но целую. Кристалл, который она держала, погас и рассыпался в пыль."
 set k4_ok = 0
 goto m22_glade
 
@@ -3142,7 +3565,7 @@ show lili scared
 show lili scared
 lili: "Эва?.. Я здесь! Я думала, никто не придёт…"
 show eva happy
-"Эва бросается к ней и укрывает своим плащом. Аврора суёт Лили в руки кусок пирога."
+"Эва бросается к ней и укрывает своим плащом. Аврора суёт Мия в руки кусок пирога."
 eva: "Мы тебя нашли. Ты цела? Ничего не болит?"
 show lili scared
 lili: "Нет. Только замёрзла. Профессор Селена дала мне письмо для мастера Бора… а потом светлячки повели меня не туда. Я шла, шла, а лес всё не кончался."
@@ -3151,13 +3574,21 @@ lili: "Потом ты звала меня из чащи. Твоим голос�
 eva: "И что ты сделала?"
 lili: "Спросила, как его зовут. Ты бы сразу сказала «Господин Лопух». А она замолчала."
 alarih: "Можно посмотреть письмо?"
-"Лили протягивает конверт. Аларих разворачивает его — внутри чистый лист."
+"Мия протягивает конверт. Аларих разворачивает его — внутри чистый лист."
 show alarih worried
 alarih: "Пусто. Письма не было. Тебя просто отправили в лес."
+set x_voice = 1
+if k4_ok == 1
+  hide all
+  bg bg74_art
+  "В ладони Мии светится звезда. У самого края тянется тонкий корешок."
+  bg bg37_polyana_dereva
+  show lili happy
+end
 if k4_ok == 1
   bg bg61_zvezdnyy_klyuch
   hide all
-  "Лили раскрывает вторую ладонь. На ней лежит маленький кристалл в форме звезды."
+  "Мия раскрывает вторую ладонь. На ней лежит маленький кристалл в форме звезды."
   bg bg37_polyana_dereva
   show lili happy
   lili: "Он лежал под деревом. Светился, когда мне было страшно. Возьми. Думаю, он твой."
@@ -3169,12 +3600,12 @@ if k4_ok == 1
     "⭐ Найден звёздный ключ! Ключей: {keys} из 5."
   end
 end
-"Друзья ведут Лили обратно в замок. Искра (если она с ними) провожает их до опушки и исчезает в тумане."
+"Друзья ведут Мию обратно в замок. Искра (если она с ними) провожает их до опушки и исчезает в тумане."
 bg bg27_bolnichnoe_krylo
 hide all
 "📍 Больничное крыло, утро"
 show lili happy
-"Лили сидит на белой кровати, укутанная в три одеяла, и пьёт горячий шоколад. Рядом на тумбочке — её росток в горшочке, Аврора принесла его из зала."
+"Мия сидит на белой кровати, укутанная в три одеяла, и пьёт горячий шоколад. Рядом на тумбочке — её росток в горшочке, Аврора принесла его из зала."
 lili: "Спасибо, что пришли за мной. Никто никогда за мной не приходил. Я ведь тихая, меня обычно не замечают."
 show eva shy
 eva: "Я заметила. Ты разговариваешь с ростками. Это сложно не заметить."
@@ -3182,7 +3613,7 @@ goto m22_hosp_menu
 
 scene m22_hosp_menu
 menu numbered=false title="Что делать дальше?"
-choice "Остаться с Лили и рассказать историю про Уголька"
+choice "Остаться с Мией и рассказать историю про Уголька"
   set seed = seed + 535
   set dr = dr + 5
   if dr > 100
@@ -3235,12 +3666,42 @@ show eva light
 eva: "Не смейте ему угрожать."
 show selena neutral
 selena: "Я никому не угрожаю, мисс Эва. Я предлагаю выбор."
+if f_amulet_track == 1
+  if x_ribbon == 1
+    set x_ribbon = 0
+    "Лента забирает голод браслета. Её звезда гаснет."
+  else
+    "Браслет выпил часть света Эвы."
+    set zn = zn - 5
+    if zn > 100
+      set zn = 100
+    end
+    if zn < 0
+      set zn = 0
+    end
+    "Знания -5 → {zn}"
+  end
+end
 selena: "У меня есть и другое предложение. Твой отклик, моя печать. Мы вдвоём откроем Сердце сегодня, даже если ты не собрала ключи."
 eva: "А что станет с теми, кто не согласится?"
 selena: "Им больше никогда не придётся бояться за свой дар."
 "Селена нажимает на перстень. На стол ложится тень герба с выломанным пятым лучом."
 selena: "У нас его выламывают в день совершеннолетия. Чтобы каждый помнил, чего Нокс лишил семью. Мне было шестнадцать. Я неделю прятала руку в карман."
-goto m23_menu
+hide all
+bg bg77_art
+"На семейной печати Селены выломан один луч."
+bg bg26_kabinet_seleny
+menu numbered=false title="О чём спросить Селену?"
+choice "Зачем вам власть над Сердцем?"
+  set seed = seed + 811
+  set x_motive = 1
+  selena: "Я хочу знать, что утром ни один ребёнок не проснётся без дара."
+  goto m23_menu
+choice "Кто разрешил вам решать за нас?"
+  set seed = seed + 818
+  selena: "Когда-то это было правом моего рода."
+  goto m23_menu
+end
 
 scene m23_menu
 menu numbered=false title="Что ответить Селене?"
@@ -3285,7 +3746,25 @@ show selena neutral
 "Селена открывает дверь. Её лицо снова вежливое и спокойное."
 selena: "Ступайте. И передайте мисс Авроре, чтобы не опаздывала на мой урок."
 set f_selena_ahead = 1
-goto m24
+menu numbered=false title="Как объяснить отказ?"
+choice "Посочувствовать её семье"
+  set seed = seed + 811
+  set dr = dr + 5
+  if dr > 100
+    set dr = 100
+  end
+  if dr < 0
+    set dr = 0
+  end
+  "Дружба +5 → {dr}"
+  set x_doubt = 1
+  eva: "Вы боялись за маму. Но разве вы не хотели бы спросить её саму?"
+  goto m24
+choice "Прервать разговор"
+  set seed = seed + 818
+  "Эва закрывает за собой дверь."
+  goto m24
+end
 
 scene m23_c
 show eva serious
@@ -3348,6 +3827,7 @@ selena: "Подделка. Как наивно. Вы правда думали, 
 "Она швыряет книгу на пол. Свечи гаснут разом."
 selena: "Вон."
 set f_selena_ahead = 1
+alarih: "Она узнала строку Нокса. Видела, как задрожала её рука?"
 goto m24
 
 scene m24
@@ -3369,9 +3849,30 @@ show eva serious
 eva: "Смелость не должна превращаться в беспечность. Мы уже один раз полезли в Запретную секцию без плана."
 "На обороте карты проступает шестая линия. Она идёт из зеркального зала в обход провала."
 avrora: "Запасной выход! Узкий какой. Придётся идти по одному."
-if f_map == 1
-  set f_route = 1
-  alarih: "На карте Полночи есть масштаб. Я смогу вывести нас обратно, даже если погаснут зеркала."
+if x_planned == 0
+  hide all
+  bg bg80_art
+  "Тонкая золотая линия обходит зал зеркал."
+  bg bg13_gostinaya_rassveta
+  set x_planned = 1
+  menu numbered=false title="Включить запасной путь в план?"
+  choice "Разметить шестой маршрут на карте"
+    set seed = seed + 811
+    set dr = dr + 5
+    if dr > 100
+      set dr = 100
+    end
+    if dr < 0
+      set dr = 0
+    end
+    "Дружба +5 → {dr}"
+    set f_route = 1
+    goto m24_menu
+  choice "Сосредоточиться на главном входе"
+    set seed = seed + 818
+    "Друзья сворачивают карту."
+    goto m24_menu
+  end
 end
 goto m24_menu
 
@@ -3432,7 +3933,7 @@ show orion serious
 "Карта звёзд под потолком вращается быстрее, чем обычно, будто тоже волнуется. Ректор Орион слушает молча, сложив руки."
 show eva serious
 eva: "…И поэтому мы думаем, что завтра Селена попробует забрать Сердце себе."
-if (zn >= 50 && dr >= 50) || f_morok_trust == 1 -> m24_a_yes
+if (zn >= 50 && dr >= 50) || f_morok_trust == 1 || f_pass == 1 -> m24_a_yes
 goto m24_a_no
 
 scene m24_a_yes
@@ -3456,7 +3957,7 @@ avrora: "Ну вот. Значит, всё-таки сами."
 goto m25
 
 scene m24_b
-if dr >= 40 -> m24_b_yes
+if dr >= 40 || (dr >= 35 && x_key == 1) -> m24_b_yes
 goto m24_b_no
 
 scene m24_b_yes
@@ -3510,7 +4011,6 @@ if k5 == 0
 end
 goto m25
 
-
 scene m25
 "🌠 Акт IV «Ночь звездопада»"
 "✦ Знания: {zn}   ♥ Дружба: {dr}   ⭐ Ключи: {keys}   ⚠ Замечания: {remarks}"
@@ -3546,6 +4046,28 @@ end
 "Эва закрывает надпись рукой. Пять углублений по краям двери остаются тёплыми. Когда она сжимает кулак, камень холодеет."
 if f_bor == 1
   eva: "Бор зажёг чужой фонарь от своей свечи. Нужно назвать то, чем он поделился."
+end
+if k4 == 1 && x_trust == 0 && x_checked == 0
+  set x_checked = 1
+  "Ключ дрожит. Успеет ли Эва удержать его свет?"
+  set chance = zn - 0
+  if chance < 10
+    set chance = 10
+  end
+  if chance > 90
+    set chance = 90
+  end
+  set seed = (seed * 75 + 74) % 65537
+  set roll = seed % 100 + 1
+  set need = 101 - chance
+  "Шанс {chance} %. Выпало {roll}, нужно не меньше {need}."
+  if roll >= need
+    "Звезда держит форму."
+  else
+    set k4 = 0
+    set keys = keys - 1
+    "Кристалл рассыпается в тёплую пыль."
+  end
 end
 goto m25_menu
 
@@ -3583,6 +4105,16 @@ eva: "Свет. Если зажечь от своей свечи чужую, т�
 "Все пять звёзд вспыхивают. Дверь медленно откатывается в сторону с гулом, от которого дрожит пол."
 show alarih smile
 alarih: "«Чем больше отдаёшь». Конечно. Это же про Сердце. Про кристаллы."
+hide all
+bg bg84_art
+"Эва зажигает соседнюю звезду. Её собственный луч не меркнет."
+bg bg43_dver_osnovateley
+if with_friends == 1 && dr >= 50
+  "Пятая звезда отвечает сразу."
+else
+  set x_debt = 1
+  "Пятая звезда ждёт ответа друзей в зеркальном зале."
+end
 goto m26
 
 scene m25_wrong
@@ -3628,6 +4160,14 @@ eva: "Тогда хотя бы здесь не будем притворятьс
 if f_truth == 1
   avrora: "Помнишь ту лестницу? Если хочешь, посидим и здесь. Сколько надо."
 end
+hide all
+bg bg79_art
+"Эва прижимает ладонь к зеркалу. В отражении за её спиной пустые кресла."
+bg bg44_zerkalnyy_zal
+if f_truth == 1 || x_debt == 1
+  "Эва зовёт друзей по именам. Ладони встречаются по обе стороны стекла."
+  set with_friends = 1
+end
 goto m26_menu
 
 scene m26_menu
@@ -3658,6 +4198,10 @@ scene m26_a
 show eva light
 "Эва протягивает руки. Аврора хватает её ладонь, Аларих — другую."
 set chance = dr
+if x_voice == 1
+  set chance = chance + 10
+  "Мия научила отличать настоящий голос от подделки. Шанс +10 %."
+end
 if f_truth == 1
   set chance = chance + 10
   "После разговора в гостиной легче назвать свой страх. Шанс повышается на 10 п. п."
@@ -3715,6 +4259,8 @@ if dr < 0
 end
 "♥ Дружба +10 → {dr}"
 set f_talk = 1
+avrora: "Аларих хочет, чтобы его хоть раз позвали, даже если нечего решать."
+alarih: "А ты хочешь, чтобы тебя услышали и без шуток. Эва, мы останемся, даже если ты не спасёшь школу."
 goto m27
 
 scene m26_a_fail
@@ -3722,23 +4268,24 @@ show eva sad
 "Слова застревают в горле. Аврора отворачивается, Аларих отпускает руку. Мост не появляется."
 "Друзья долго идут вдоль провала по узкому карнизу, не глядя друг на друга."
 if f_route == 1
-  "Аларих разворачивает карту Полночи. По узкой галерее друзья выбираются вместе и успевают перевести дух."
-  set dr = dr + 5
-  if dr > 100
-    set dr = 100
-  end
-  "♥ Дружба +5 → {dr}"
+  "На камне блестит шестая линия. Друзья находят друг друга у выхода."
+else
+  set with_friends = 0
+  "В тумане отстаёт один из друзей."
 end
 goto m27
 
 scene m26_b
 show eva serious
 "Эва опускает глаза и идёт, глядя только под ноги. Зеркала шепчут вслед её имя."
-if dr < 50
+if dr < 50 && f_route == 0
   "Аврора останавливается у своего зеркала и не может отвести глаз. Ей ничего не грозит — когда чары спадут, она выйдет на берег. Но дальше Эва идёт без неё."
   show avrora sad
   avrora: "(издалека) Иди! Я догоню! Обязательно догоню!"
   set with_friends = 0
+end
+if dr < 50 && f_route == 1
+  "По разметке на карте Аврора обходит ловушку и догоняет друзей."
 end
 goto m27
 
@@ -3812,81 +4359,69 @@ eva: "Внушительно — не значит верно."
 goto m27_menu
 
 scene m27_menu
-menu numbered=false title="Какое созвездие зажечь?"
-choice "А) Сову"
-  set seed = seed + 633
-  goto m27_a
-choice "Б) Корону"
-  set seed = seed + 640
-  goto m27_b
-choice "В) Довериться интуиции"
-  set seed = seed + 647
-  goto m27_c
+if k2 == 1 || (x_echo == 1 && dr >= 60)
+  menu numbered=false title="Кому доверить Сердце?"
+  choice "Сове — хранителю"
+    set seed = seed + 811
+    goto m27_a
+  choice "Короне — правителю"
+    set seed = seed + 818
+    goto m27_b
+  choice "Дракону — сильнейшему"
+    set seed = seed + 825
+    goto m27_c
+  choice "Зажечь пустое место"
+    goto m27_right
+  end
+else
+  menu numbered=false title="Кому доверить Сердце?"
+  choice "Сове — хранителю"
+    set seed = seed + 811
+    goto m27_a
+  choice "Короне — правителю"
+    set seed = seed + 818
+    goto m27_b
+  choice "Дракону — сильнейшему"
+    set seed = seed + 825
+    goto m27_c
+  end
 end
 
 scene m27_a
-if f_observatory == 1 || f_lumen == 1 -> m27_right
-show eva sad
-"Созвездие Совы вспыхивает и гаснет: Эва не знает, как правильно соединить звёзды. В темноте приходится долго искать выход."
+hide all
+bg bg82_art
+"Сова охраняет проход, но ей нельзя поручить чужой выбор."
+bg bg45_zal_sozvezdiy
 set f_selena_ahead = 1
+"В темноте приходится идти на ощупь. Селена уже у Сердца."
 goto m28
 
 scene m27_right
-show eva happy
-"Она узнаёт рисунок со звёздной карты: сова держит в лапах звезду — как на витраже, как на письме, как на печати."
-eva: "Сова и звезда. Это знак с самого начала. С письма."
-"Эва отправляет огонёк к потолку. Созвездие Совы вспыхивает, и по полу бежит золотая дорожка к открывшемуся проходу."
-show lumen glow
-lumen: "Ты всегда смотрела сквозь, а не на."
-"Золотая дорожка обрывается за шаг до порога. Эва смотрит между крылом Совы и зубцами Короны. Там темно, и как раз хватает места для раскрытой ладони."
-eva: "Сова показала дорогу. А вот это место оставили пустым, чтобы никто не поставил здесь свой герб."
-"Эва разжимает пальцы. Последняя плита встаёт на место."
+hide all
+bg bg81_art
+"Между тремя фигурами есть место, где никто ещё не успел поставить свой герб."
+bg bg45_zal_sozvezdiy
+set x_empty = 1
+eva: "Пусть оно останется свободным. Тогда здесь хватит места каждому."
+"По полу бежит золотая дорожка."
 goto m28
 
 scene m27_b
-show eva scared
-"Корона загорается — ярко, торжественно — и тут же гаснет. Зал погружается в полную тьму."
-show avrora sad
-avrora: "Ну и кто тут главный теперь?.."
-"Долгие минуты уходят на поиск выхода на ощупь. Когда друзья наконец находят проход, где-то впереди уже слышен чужой голос."
+hide all
+bg bg82_art
+"Корона требует подчинения. Звезда гаснет."
+bg bg45_zal_sozvezdiy
 set f_selena_ahead = 1
+"В темноте приходится идти на ощупь. Селена уже у Сердца."
 goto m28
 
 scene m27_c
-show eva serious
-"Эва закрывает глаза и прислушивается. Тепло. Где-то впереди — тепло, как тогда, у Звёздной сферы."
-set chance = (zn + dr) / 2
-if charm == 1
-  set chance = chance + 10
-  set charm = 0
-  "🎀 Оберег мамы помогает: +10 %."
-end
-if potion_clear == 1
-  set chance = chance + 10
-  set potion_clear = 0
-  "🧪 Зелье ясного взгляда помогает: +10 %."
-end
-if chance < 10
-  set chance = 10
-end
-if chance > 90
-  set chance = 90
-end
-set need = 101 - chance
-set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Проверка. Шанс успеха {chance} %: нужно выбросить {need} или больше (из 100)."
-if roll >= need
-  "✨ Выпало {roll} — удача!"
-  goto m27_right
-end
-"✖ Выпало {roll} — не хватило. Неудача."
-goto m27_c_fail
-
-scene m27_c_fail
-show eva scared
-"Интуиция подводит: загораются не те звёзды и тут же гаснут. Выход приходится искать на ощупь."
+hide all
+bg bg82_art
+"Дракон силён, но одного его огня мало."
+bg bg45_zal_sozvezdiy
 set f_selena_ahead = 1
+"В темноте приходится идти на ощупь. Селена уже у Сердца."
 goto m28
 
 scene m28
@@ -3920,6 +4455,16 @@ eva: "А если я хочу отдать часть своего?"
 selena: "Тогда мне придётся тебе помешать."
 if f_ink == 1
   selena: "И всё-таки… почему он написал, что решать должна дочь?"
+end
+if f_ink == 1 || x_doubt == 1
+  menu numbered=false title="Селена медлит. Что делать?"
+  choice "Поговорить о выборе её матери"
+    set seed = seed + 811
+    goto m28_peace
+  choice "Остаться при прежнем плане"
+    set seed = seed + 818
+    goto m28_menu
+  end
 end
 goto m28_menu
 
@@ -3974,8 +4519,15 @@ if with_friends == 1
   alarih: "Я засеку время."
   "Эва фыркает. У ног Селены сразу становится светлее."
 end
-set bonus = potion_star * 10 + with_friends * 10 - ritual * 10
-"⚔ Бонусы к дуэли: зелье Морока и друзья рядом — по +10 %, начатый ритуал — −10 %."
+set bonus = potion_star * 10 - ritual * 10
+if dr >= 60
+  set bonus = bonus + 10
+  "Аврора поднимает огонь. Аларих замыкает рунный круг. Дружба даёт +10 %."
+else
+  set x_lost = 1
+  "Тень касается кристалла Авроры, и на миг он исчезает."
+end
+"⚔ Бонусы к дуэли: зелье Морока и дружба от 60 — по +10 %, начатый ритуал — −10 %."
 set chance = zn + bonus
 if charm == 1
   set chance = chance + 10
@@ -4034,9 +4586,16 @@ selena: "«…Тем, кто придёт после меня. Я хотел, ч
 selena: "Всю жизнь мне говорили, что нас обокрали… А он просил нас не повторять его ошибку."
 "Мешочек с пылью падает на камень. Руны затмения гаснут одна за другой."
 set letter_given = 1
-"Под подписью проступает последняя строка."
-selena: "«Пятый ключ нельзя передать по наследству. Спроси, доверяют ли тебе. И дождись ответа»."
-"Впервые за весь разговор Селена опускает руку и ждёт."
+hide all
+bg bg83_art
+"«Пятый ключ — не моя кровь. Это ваша воля не повторять меня»."
+bg bg46_zal_serdtsa_tusklyy
+if zn >= 60 || x_nox == 1
+  set x_peace = 1
+  selena: "Я отказываюсь от прав на Сердце."
+else
+  "Селена отступает, но ещё не готова отказаться от притязаний рода."
+end
 goto m29
 
 scene m28_c
@@ -4077,43 +4636,92 @@ show alarih smile
 alarih: "Не вполне научно. Но верно."
 "В глубине камня Эва видит себя за кухонным столом. Мама держит крышку шкатулки. На этот раз видно, как долго она не решается её открыть."
 lumen: "Кристалл помнит каждую минуту, когда ты могла поступить иначе. Вот что вы принесли сюда."
+if x_lost == 1 || with_friends == 0
+  if potion_star == 1
+    set potion_star = 0
+    set with_friends = 1
+    "Из колбы Морока вырывается последний огонёк. Он удерживает связь с другом до конца ритуала."
+  else
+    set with_friends = 0
+    "Три огня не могут соединиться."
+  end
+end
+if x_mother == 1
+  "Теперь Эва понимает, зачем бабушка берегла ленту. Хранители обсерватории передавали её тому, кто услышит зов."
+end
 goto m29_menu
 
 scene m29_menu
-if (with_friends == 1 && dr >= 60) && (teachers_here == 1)
-  menu numbered=false title="Как перезажечь Сердце?"
-  choice "А) Эва отдаёт свой кристалл одна"
-    set seed = seed + 675
+if with_friends == 1 && dr >= 60 && teachers_here == 1
+  if x_five == 1 || x_point == 1 || x_empty == 1
+    menu numbered=false title="Как зажечь Сердце?"
+    choice "Отдать свой кристалл одной"
+      set seed = seed + 811
+      goto m29_a
+    choice "Соединить три кристалла"
+      set seed = seed + 818
+      goto m29_b
+    choice "Доверить ритуал учителям"
+      set seed = seed + 825
+      goto m29_c
+    choice "Показать Сердцу память пяти звёзд"
+      set seed = seed + 832
+      set x_memory = 1
+      goto m29_b
+    end
+  else
+    menu numbered=false title="Как зажечь Сердце?"
+    choice "Отдать свой кристалл одной"
+      set seed = seed + 811
+      goto m29_a
+    choice "Соединить три кристалла"
+      set seed = seed + 818
+      goto m29_b
+    choice "Доверить ритуал учителям"
+      set seed = seed + 825
+      goto m29_c
+    end
+  end
+end
+if with_friends == 1 && dr >= 60 && teachers_here == 0
+  if x_five == 1 || x_point == 1 || x_empty == 1
+    menu numbered=false title="Как зажечь Сердце?"
+    choice "Отдать свой кристалл одной"
+      set seed = seed + 811
+      goto m29_a
+    choice "Соединить три кристалла"
+      set seed = seed + 818
+      goto m29_b
+    choice "Показать Сердцу память пяти звёзд"
+      set seed = seed + 825
+      set x_memory = 1
+      goto m29_b
+    end
+  else
+    menu numbered=false title="Как зажечь Сердце?"
+    choice "Отдать свой кристалл одной"
+      set seed = seed + 811
+      goto m29_a
+    choice "Соединить три кристалла"
+      set seed = seed + 818
+      goto m29_b
+    end
+  end
+end
+if (with_friends == 0 || dr < 60) && teachers_here == 1
+  menu numbered=false title="Как зажечь Сердце?"
+  choice "Отдать свой кристалл одной"
+    set seed = seed + 811
     goto m29_a
-  choice "Б) Соединить кристаллы трёх друзей (нужно Д ≥ 60)"
-    set seed = seed + 682
-    goto m29_b
-  choice "В) Доверить ритуал учителям"
-    set seed = seed + 689
+  choice "Доверить ритуал учителям"
+    set seed = seed + 818
     goto m29_c
   end
-elif !(with_friends == 1 && dr >= 60) && (teachers_here == 1)
-  menu numbered=false title="Как перезажечь Сердце?"
-  choice "А) Эва отдаёт свой кристалл одна"
-    set seed = seed + 675
-    goto m29_a
-  choice "В) Доверить ритуал учителям"
-    set seed = seed + 689
-    goto m29_c
-  end
-elif (with_friends == 1 && dr >= 60) && !(teachers_here == 1)
-  menu numbered=false title="Как перезажечь Сердце?"
-  choice "А) Эва отдаёт свой кристалл одна"
-    set seed = seed + 675
-    goto m29_a
-  choice "Б) Соединить кристаллы трёх друзей (нужно Д ≥ 60)"
-    set seed = seed + 682
-    goto m29_b
-  end
-else
-  menu numbered=false title="Как перезажечь Сердце?"
-  choice "А) Эва отдаёт свой кристалл одна"
-    set seed = seed + 675
+end
+if (with_friends == 0 || dr < 60) && teachers_here == 0
+  menu numbered=false title="Как зажечь Сердце?"
+  choice "Отдать свой кристалл одной"
+    set seed = seed + 811
     goto m29_a
   end
 end
@@ -4140,19 +4748,20 @@ end
 bg bg62_most_sveta
 hide all
 "Три ладони ложатся на звезду. Три кристалла вспыхивают одновременно — золотым, огненным и рунно-голубым. Свет сплетается в один луч и уходит в Сердце."
-if f_talk == 1 && letter_given == 1 && zn >= 65 && dr >= 65
+if x_memory == 1
+  "В кристаллах оживают спасение Искры, признание ошибки и рука, протянутая без требования награды."
+end
+if x_peace == 1 && zn >= 70 && dr >= 70 && (x_glory == 0 || dr >= 75) && (x_nox == 1 || f_letter == 1 || x_legend == 1 || x_refusal == 1)
   menu numbered=false title="На чьё имя записать обещание?"
-  choice "Оставить место для каждого, кто придёт после нас"
-    set seed = seed + 701
+  choice "Оставить место для каждого"
+    set seed = seed + 811
     goto k1
-  choice "Подписать втроём и сохранить свет друзей"
-    set seed = seed + 708
+  choice "Подписать втроём"
+    set seed = seed + 818
     goto k2
   end
 end
-if letter_given == 1 && zn >= 70 && dr >= 70 -> k1
-if zn >= 50 -> k2
-goto k3
+goto k2
 
 scene m29_c
 show orion neutral
@@ -4160,7 +4769,6 @@ orion: "Отойдите, дети. Вы сделали больше, чем д�
 show eva sad
 "Ректор и Морок встают у Сердца. Детей мягко отводят к стене. Эва смотрит, как взрослые делают то, что, может быть, могла сделать она."
 goto k3
-
 
 scene k1
 bg bg47_zal_zvezdnogo_serdtsa
@@ -4173,6 +4781,10 @@ show eva happy
 "Звезда вспыхивает так ярко, что свет пробивается сквозь толщу озера. Над водой рассыпается звездопад."
 show lumen glow
 lumen: "Сто лет я ждал, когда свет разделят, а не отнимут."
+hide all
+bg bg85_art
+"Пять лучей сходятся. Силуэт Нокса рассыпается звёздами."
+bg bg47_zal_zvezdnogo_serdtsa
 bg bg49_prazdnichnyy_pir
 hide all
 "📍 Зал Тысячи свечей, праздничный пир"
@@ -4201,7 +4813,11 @@ hide all
 show eva happy
 "Три кристалла вспыхивают одновременно, и Сердце загорается ровным золотым светом."
 show selena cold
-"Селену уводят преподаватели. Магический совет лишает её права преподавать."
+"Селену уводят преподаватели. До решения совета Селена остаётся под их надзором."
+hide all
+bg bg86_art
+"Три света сплетаются. Пятый луч едва заметен."
+bg bg47_zal_zvezdnogo_serdtsa
 bg bg49_prazdnichnyy_pir
 hide all
 "📍 Праздничный пир"
@@ -4214,6 +4830,7 @@ avrora: "Ещё бы. Ты же просила у лучших!"
 "Когда гасят свечи, Эва видит над столом четыре яркие звезды и одну тусклую. Аврора пододвигает ей стул."
 avrora: "До следующего семестра подождёт?"
 eva: "До завтрака точно."
+lumen: "Зажечь свет — только начало. Теперь учитесь его беречь."
 goto the_end
 
 scene k3
@@ -4236,6 +4853,9 @@ hide all
 show eva serious
 "Эва стоит у воды. Где-то там, в темноте, Селена. История ещё не закончена."
 "В новом учебнике на месте пятого портрета снова белое поле. Эва вкладывает туда кальку с очертаниями рамы. На обороте кто-то уже написал карандашом «Я тоже видел»."
+hide all
+bg bg87_art
+"На кристалле Эвы осталась трещина тоньше волоса."
 goto the_end
 
 scene k4
@@ -4244,6 +4864,10 @@ hide all
 "📍 Зал Звёздного сердца"
 show eva sad
 "Эва одна подносит свой кристалл к Сердцу. Звезда загорается. Кристалл Эвы гаснет, но она улыбается."
+hide all
+bg bg88_art
+"Голоса друзей слышны за дверью. Они не успевают. Последний свет покидает кристалл."
+bg bg47_zal_zvezdnogo_serdtsa
 bg bg49_prazdnichnyy_pir
 hide all
 "📍 Праздничный пир"
@@ -4252,11 +4876,12 @@ show eva sad
 show lumen neutral
 "Люмен садится Эве на плечо."
 lumen: "Свет одного горит. Свет многих греет."
-show eva shy
-"Эва встаёт, берёт тарелку с пирогом и идёт к столу, где сидят Аврора и Аларих."
-eva: "Можно к вам?"
-"По привычке Эва щёлкает пальцами над свечой. Прозрачный камень молчит. Аврора без единого слова придвигает свою свечу, и Эва зажигает от неё фитиль."
-eva: "Я, кажется, только сейчас поняла ответ на загадку у озера."
+if dr >= 40
+  show eva shy"Эва встаёт, берёт тарелку с пирогом и идёт к столу, где сидят Аврора и Аларих."
+  eva: "Можно к вам?"
+  "По привычке Эва щёлкает пальцами над свечой. Прозрачный камень молчит. Аврора без единого слова придвигает свою свечу, и Эва зажигает от неё фитиль."
+  eva: "Я, кажется, только сейчас поняла ответ на загадку у озера."
+end
 goto the_end
 
 scene k5
@@ -4269,6 +4894,10 @@ bg bg48_spyaschaya_akademiya
 hide all
 "📍 Спящая академия"
 "Академия засыпает. Башни покрываются инеем, лестницы замирают, свечи гаснут. Никто не пострадал, но магия замка уснула."
+hide all
+bg bg89_art
+"Сердце спит под корнями. Мия обещает беречь росток, а Эва — вернуться."
+bg bg48_spyaschaya_akademiya
 bg bg50_otezd
 hide all
 "📍 Палуба «Альбатроса», отъезд"
@@ -4285,7 +4914,7 @@ hide all
 bg bg01_komnata_evy
 show eva light
 eva: "Люмен… Значит, ещё не всё потеряно."
-"Из конверта Лили выпадает засушенный листок. В каждой жилке подрагивает крошечный огонь. «Господин Лопух не спит. Думаю, он караулит весну»."
+"Из конверта Мии выпадает засушенный листок. В каждой жилке подрагивает крошечный огонь. «Господин Лопух не спит. Думаю, он караулит весну»."
 "Эва ставит на подоконник горшок с землёй и осторожно прижимает лист к поверхности."
 goto the_end
 
@@ -4295,6 +4924,10 @@ hide all
 "📍 Кабинет ректора"
 show orion serious
 orion: "Мне жаль, Эва. Правила одинаковы для всех. Стипендия отозвана."
+hide all
+bg bg90_art
+"В почти погасшем кристалле дрожит одна белая искра."
+bg bg25_kabinet_rektora
 bg bg02_ulitsa_gorodka
 hide all
 "📍 Улица Верескового Дола"
@@ -4309,7 +4942,15 @@ show eva light
 eva: "В следующем году я поступлю снова. И на этот раз — не одна."
 "На полях учебника вспыхивает белая искра. Она катится по строчке до первого незнакомого слова и терпеливо ждёт."
 "Эва берёт карандаш. На этот раз у неё впереди целый год."
+mama: "Ты узнала, с чего начинать."
 goto the_end
+
+scene m28_peace
+eva: "Если дар вашей мамы будет в ваших руках, сможет ли она отдать его тому, кто ей дорог?"
+selena: "Я так долго боялась, что она его потеряет. И забыла, что она могла захотеть им поделиться."
+"Селена стирает знак затмения."
+set x_peace = 1
+goto m29
 
 scene the_end
 hide all

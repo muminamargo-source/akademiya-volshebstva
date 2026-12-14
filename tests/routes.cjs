@@ -15,11 +15,11 @@ function run(actions){
  }
  }
 }
-for(let t=0;t<3000;t++){
+for(let t=0;t<12000;t++){
  v={...STORY.vars};route=[];let k='intro',n=0;
  while(k!='the_end'&&n++<350){
  vis.add(k);if(/^k\d$/.test(k)){ends[k]=(ends[k]||0)+1;routes[k]??=route.join(' ')}
- let next=run(sc[k]);if(['m05','m13','m16','m24'].includes(next))rt[k+'->'+next]=1;k=next;
+ let next=run(sc[k]);if(v.zn<0||v.zn>100||v.dr<0||v.dr>100||v.keys<0||v.keys>5)throw Error(k);if(['m05','m13','m16','m24'].includes(next))rt[k+'->'+next]=1;k=next;
  }
  if(n>=350)throw Error('loop '+k)
 }
@@ -28,5 +28,13 @@ assert.equal(PARSE_ERRORS.length,0);
 assert.equal(Object.keys(ends).length,6);
 assert.ok(extra>0);
 for(const edge of ['m07_return->m05','m15_b->m13','m17_a->m16','m25_wrong->m24']) assert.ok(rt[edge],edge);
+const visitedBySimulation = vis.size;
+v = { ...STORY.vars, dr: 25, x_key: 0 };
+assert.equal(run(sc.m24_b),'m24_b_no');
+assert.equal(run(sc.m24_b_no),'m25');
+assert.equal(v.with_friends,0);
+vis.add('m24_b_no');
+v.dr=35;v.x_key=1;assert.equal(run(sc.m24_b),'m24_b_yes');
+console.log('Visited in simulation',visitedBySimulation);
 assert.deepEqual(Object.keys(sc).filter(k=>!vis.has(k)),['the_end']);
 console.log(ends,extra,routes);
