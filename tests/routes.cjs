@@ -3,10 +3,18 @@ require('../story.js');
 for(const f of ['expression','resource-path-policy','story-loader'])require('../engine/'+f+'.js');
 const sc=Object.fromEntries(STORY.scenes.map(s=>[s.id,s.actions])),ev=VNExpression.evaluate;
 let seed=214, v,route,vis=new Set(),ends={},extra=0,rt={},routes={};
+let actor,locationId;
+const sprites=new Set(['eva','mama','orion','lira','morok','avrora','alarih','lumen','voron','lili','selena','bor','agata','pero']);
 function run(actions){
  for(let a of actions){
  let g;
  switch(a.type){
+ case 'char':actor=a.charId;break;
+ case 'bg':locationId=a.bgId;break;
+ case 'say':
+   if(sprites.has(a.charVar) && actor!==a.charVar && !(a.charVar==='lumen' && locationId==='bg51_lyumen_s_konvertom'))
+     throw Error([locationId,actor,a.charVar,a.text].join(' / '));
+   break;
  case 'set':let [k,f]=a.expression.split(' = ');v[k]=ev(f,v);break;
  case 'if_expr':if(ev(a.condition,v))return a.target;break;
  case 'goto':return a.target;
@@ -18,7 +26,7 @@ function run(actions){
 for(let t=0;t<12000;t++){
  v={...STORY.vars};route=[];let k='intro',n=0;
  while(k!='the_end'&&n++<350){
- vis.add(k);if(/^k\d$/.test(k)){ends[k]=(ends[k]||0)+1;routes[k]??=route.join(' ')}
+ actor=null;vis.add(k);if(/^k\d$/.test(k)){ends[k]=(ends[k]||0)+1;routes[k]??=route.join(' ')}
  let next=run(sc[k]);if(v.zn<0||v.zn>100||v.dr<0||v.dr>100||v.keys<0||v.keys>5)throw Error(k);if(['m05','m13','m16','m24'].includes(next))rt[k+'->'+next]=1;k=next;
  }
  if(n>=350)throw Error('loop '+k)
