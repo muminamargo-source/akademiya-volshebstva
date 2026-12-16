@@ -2549,16 +2549,19 @@ function formatCurrentViewportMediaFocusForStats() {
 // focusY задаётся долей 0..1 и идёт в % по Y напрямую (без коррекции по «скрытой» высоте).
 // Диалоговая камера. Направление задаётся один раз для каждого собеседника.
 var dialogCamera = { frame: 0, speaker: "", bg: "" };
-function stopDialogPan() {
+function stopDialogPan(resume) {
   if (dialogCamera.frame) cancelAnimationFrame(dialogCamera.frame);
   dialogCamera.frame = 0;
+  var done = dialogCamera.done;
+  dialogCamera.done = null;
+  if (resume && done) done();
 }
 function resetDialogPan() {
   stopDialogPan();
   dialogCamera.speaker = "";
   dialogCamera.bg = "";
 }
-function panToSpeaker(id) {
+function panToSpeaker(id, done) {
   var bg = state.currentBgId || "";
   var sides = {eva:-1, mama:1, avrora:0.85, alarih:0.05, voron:1, bor:1,
     morok:1, selena:1, agata:1, orion:1, lira:0.6, lili:1, pero:1, lumen:0.6};
@@ -2569,15 +2572,17 @@ function panToSpeaker(id) {
   if (sc.owner !== "background" || sc.target !== elBg || sc.dragging ||
       !sc.enabled || bg360Runtime.active || typeof sc.focusX === "number") return;
   stopDialogPan();
+  dialogCamera.done = done;
   dialogCamera.bg = bg;
   dialogCamera.speaker = id;
   var start = sc.position, t0 = performance.now();
   function tick(now) {
     dialogCamera.frame = 0;
     if (state.currentBgId !== bg || sc.target !== elBg || sc.dragging ||
-        sc.owner !== "background" || bg360Runtime.active) return;
+        sc.owner !== "background" || bg360Runtime.active) return stopDialogPan(true);
     if (!sc.available || sc.maxOffset <= 1) {
       if (now - t0 < 600) dialogCamera.frame = requestAnimationFrame(tick);
+      else stopDialogPan(true);
       return;
     }
     var width = sc.container.clientWidth || 360;
@@ -2588,8 +2593,10 @@ function panToSpeaker(id) {
     sc.backgroundPosition = sc.position;
     applyBackgroundScrollPosition();
     if (t < 1) dialogCamera.frame = requestAnimationFrame(tick);
+    else stopDialogPan(true);
   }
   dialogCamera.frame = requestAnimationFrame(tick);
+  return true;
 }
 
 function applyBackgroundScrollPosition() {
@@ -2680,8 +2687,8 @@ function handleBackgroundScrollPointerDown(e) {
     );
     backgroundScroll.focusX = null;
   }
-  stopDialogPan();
   backgroundScroll.dragging = true;
+  stopDialogPan(true);
   backgroundScroll.pointerId = e.pointerId;
   backgroundScroll.dragStartX = e.clientX;
   backgroundScroll.dragStartY = e.clientY;
@@ -5248,6 +5255,7 @@ function restoreBgFromScenePrefixForAutosave(sceneId, actionIndex) {
 
 // Сбрасывает защитную остановку и временные ветки перед восстановлением слота или новым запуском истории.
 function restart() {
+  resetDialogPan();
   state.executionHalted = false;
   vnAutosaveBgScrollRestorePending = null;
   vnAutosaveStory360RestorePending = null;
@@ -5447,6 +5455,19 @@ function runCurrent() {
     }
     automaticActionCount++;
 
+    // Leave the show command in its queue until the camera arrives.
+    var upcoming = state.pendingActions && state.pendingActions.length
+      ? state.pendingActions[0] : scene.actions[state.actionIndex];
+    if (upcoming && upcoming.type === "char" && upcoming.charId &&
+        panToSpeaker(upcoming.charId, function resumeAfterPan() {
+          state.nextLocked = false;
+          runCurrent();
+        })) {
+      state.waitingNext = false;
+      state.nextLocked = true;
+      characterController.hide("camera change");
+      return;
+    }
     var actionIndexBeforeInc = state.actionIndex;
     var action = null;
     // Флаг нужен автосейву: временные действия из menu/if не имеют собственного индекса в scene.actions.
@@ -5458,6 +5479,11 @@ function runCurrent() {
       action = scene.actions[actionIndexBeforeInc];
       if (visualTransitionController.isCandidate(action)) {
         var visualBatchActions = visualTransitionController.collectActions(scene, actionIndexBeforeInc);
+        // A background and the next speaker must not crossfade together.
+        var nextShow = visualBatchActions.findIndex(function (item, i) {
+          return i > 0 && item.type === "char" && item.charId;
+        });
+        if (nextShow > 0) visualBatchActions = visualBatchActions.slice(0, nextShow);
         action = {
           type: "visual_batch",
           actions: visualBatchActions
@@ -5674,6 +5700,7 @@ function prepareBackgroundVisualAction(action) {
 }
 
 function applyPreparedBackgroundVisualState(preparedBg) {
+  resetDialogPan();
   if (!preparedBg) return;
   setBackground(preparedBg.file, preparedBg.fallback, preparedBg.volume, preparedBg.mediaOptions);
 }
@@ -5823,7 +5850,7 @@ function executeAction(action) {
       return "async";
 
     case "say":
-      panToSpeaker(action.charVar);
+
       writeRuntimeVerbose('[ENGINE SAY] Показываю диалог, возвращаю true');
       // Только новый формат:
       // { type: "say", charVar: "anna", text: "..." }
@@ -7455,6 +7482,7 @@ function gotoScene(sceneId) {
   writeRuntimeDebug("[VN DEBUG] Переход сцены", state.sceneId, "->", sceneId);
   
   // Отменяем ожидающую загрузку до смены sceneId, чтобы её callback не продолжил старую сцену.
+  stopDialogPan();
   characterController.cancel("gotoScene");
   visualTransitionController.cancel();
 

@@ -23,3 +23,12 @@ ctx.state.currentBgId='bg92_winter_hall';reduced=true;say('voron');frame(0);asse
 scroll.dragging=true;say('eva');assert.equal(frame,null);
 scroll.dragging=false;scroll.focusX=.25;say('eva');assert.equal(frame,null);
 console.log('Camera checks passed');
+scroll.focusX=null; reduced=false;
+let calls=0;
+ctx.panToSpeaker('eva',()=>calls++);
+frame(160);assert.equal(calls,0);
+frame(340);assert.equal(calls,1);
+ctx.panToSpeaker('morok',()=>calls++);
+ctx.stopDialogPan(true);assert.equal(calls,2);
+ctx.panToSpeaker('eva',()=>calls++);
+ctx.resetDialogPan();assert.equal(calls,2);
