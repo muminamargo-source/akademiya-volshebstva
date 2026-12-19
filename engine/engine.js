@@ -5538,6 +5538,7 @@ var NEXT_COOLDOWN = 300; // миллисекунд
 var suppressAutoRunOnce = false;
 
 function onNext(e) {
+  if(document.querySelector("#cover[open]"))return;
   if (state.inGame || state.inVideo) {
     autosaveDebugLog("onNext:blocked", { reason: "inGame_or_inVideo", inGame: state.inGame, inVideo: state.inVideo });
     return;
@@ -8571,6 +8572,7 @@ function setBackground(src, fallbackSrc, videoVolume, scrollOptions) {
 }
 
 function showDialog(name, text, color) {
+  if(window.academyStart)window.academyStart(function(){if(audio.muted)btnMute.click();else resumeBgmIfNeeded("start");});
   var dialogElement = document.getElementById('dialog');
 
   // Имя показываем ВСЕГДА, если оно есть
