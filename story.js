@@ -20,11 +20,11 @@ aboutText = "Визуальная новелла «Академия волшеб
 academy file=assets/extra/main.ogg volume=0.85
 waltz file=assets/extra/ball.ogg volume=0.85
 [bg]
-race file=assets/extra/race.webp
-journals file=assets/extra/journals.png
-agataSketch file=assets/extra/agataSketch.png
-escapeMap file=assets/extra/escapeMap.png
-friends file=assets/extra/trio.webp
+race file=assets/extra/race.webp scroll=center
+journals file=assets/extra/journals.png scroll=center
+agataSketch file=assets/extra/agataSketch.png scroll=0.66
+escapeMap file=assets/extra/escapeMap.png scroll=right
+friends file=assets/extra/trio.webp scroll=center
 blackframe file=assets/extra/gallery.webp scroll=0.90
 bg90_art file=assets/backgrounds/bg90-art.png scroll
 bg89_art file=assets/backgrounds/bg89-art.png scroll
