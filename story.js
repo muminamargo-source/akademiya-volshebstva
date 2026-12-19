@@ -5,7 +5,7 @@ window.STORY_TEXT = `
 
 [meta]
 title = "Академия волшебства"
-projectId = akademiya-volshebstva-v3
+projectId = akademiya-volshebstva-v5
 startScene = intro
 lang = ru
 mode = debug
@@ -16,7 +16,16 @@ aboutEnabled = true
 aboutTitle = "О проекте"
 aboutText = "Визуальная новелла «Академия волшебства».[br][br]Курсовая работа по дисциплине «Компьютерная графика», КГУ, 2026.[br]Авторы: Мумина Маргарита Александровна, Малкова Анастасия Ивановна (группа 25-ИМбо-3).[br]Руководитель: старший преподаватель Барило Илья Иванович.[br][br]Иллюстрации созданы с помощью нейросети ChatGPT."
 
+[audio]
+academy file=assets/extra/main.ogg volume=0.85
+waltz file=assets/extra/ball.ogg volume=0.85
 [bg]
+race file=assets/extra/race.webp
+journals file=assets/extra/journals.png
+agataSketch file=assets/extra/agataSketch.png
+escapeMap file=assets/extra/escapeMap.png
+friends file=assets/extra/trio.webp
+blackframe file=assets/extra/gallery.webp scroll=0.90
 bg90_art file=assets/backgrounds/bg90-art.png scroll
 bg89_art file=assets/backgrounds/bg89-art.png scroll
 bg88_art file=assets/backgrounds/bg88-art.png scroll
@@ -27,20 +36,17 @@ bg84_art file=assets/backgrounds/bg84-art.png scroll
 bg83_art file=assets/backgrounds/bg83-art.png scroll
 bg82_art file=assets/backgrounds/bg82-art.png scroll
 bg81_art file=assets/backgrounds/bg81-art.png scroll
-bg80_art file=assets/backgrounds/bg80-art.png scroll
 bg79_art file=assets/backgrounds/bg79-art.png scroll
 bg78_art file=assets/backgrounds/bg78-art.png scroll
 bg77_art file=assets/backgrounds/bg77-art.png scroll
 bg76_art file=assets/backgrounds/bg76-art.png scroll
 bg75_art file=assets/backgrounds/bg75-art.png scroll
-bg74_art file=assets/backgrounds/bg74-art.png scroll
 bg73_art file=assets/backgrounds/bg73-art.png scroll
 bg72_art file=assets/backgrounds/bg72-art.png scroll
 bg71_art file=assets/backgrounds/bg71-art.png scroll
 bg70_art file=assets/backgrounds/bg70-art.png scroll
 bg69_art file=assets/backgrounds/bg69-art.png scroll
 bg68_art file=assets/backgrounds/bg68-art.png scroll
-bg67_art file=assets/backgrounds/bg67-art.png scroll
 bg66_art file=assets/backgrounds/bg66-art.png scroll
 bg65_art file=assets/backgrounds/bg65-art.png scroll
 bg64_art file=assets/backgrounds/bg64-art.png scroll
@@ -86,7 +92,7 @@ bg37_polyana_dereva file=assets/backgrounds/bg37-polyana-dereva.webp scroll
 bg38_bereg_ozera file=assets/backgrounds/bg38-bereg-ozera.webp scroll
 bg39_zimniy_sad file=assets/backgrounds/bg39-zimniy-sad.webp scroll
 bg40_dom_avrory file=assets/backgrounds/bg40-dom-avrory.webp scroll
-bg41_galereya_osnovateley file=assets/backgrounds/bg41-galereya-osnovateley.webp scroll
+bg41_galereya_osnovateley file=assets/extra/gallery.webp scroll
 bg42_vhod_v_podzemele file=assets/backgrounds/bg42-vhod-v-podzemele.webp scroll
 bg43_dver_osnovateley file=assets/backgrounds/bg43-dver-osnovateley.webp scroll
 bg44_zerkalnyy_zal file=assets/backgrounds/bg44-zerkalnyy-zal.webp scroll
@@ -106,8 +112,6 @@ bg57_portret_zarya file=assets/backgrounds/bg57-portret-zarya.webp scroll
 bg58_portret_polnoch file=assets/backgrounds/bg58-portret-polnoch.webp scroll
 bg59_portret_noks file=assets/backgrounds/bg59-portret-noks.webp scroll
 bg60_lili_risunok file=assets/backgrounds/bg60-lili-risunok.webp scroll
-bg61_zvezdnyy_klyuch file=assets/backgrounds/bg61-zvezdnyy-klyuch.webp scroll
-bg62_most_sveta file=assets/backgrounds/bg62-most-sveta.webp scroll
 bg63_pero_lyumena file=assets/backgrounds/bg63-pero-lyumena.webp scroll
 
 [char]
@@ -181,6 +185,27 @@ noks file=assets/characters/voice-empty.webp name="Нокс" color=#4E342E
 komment file=assets/characters/voice-empty.webp name="Комментатор" color=#00838F
 golos file=assets/characters/voice-empty.webp name="Голос из-под краски" color=#4E342E
 
+alarih emotion=road_neutral file=assets/extra/road-alarih-neutral.webp
+alarih emotion=road_serious file=assets/extra/road-alarih-serious.webp
+alarih emotion=road_smile file=assets/extra/road-alarih-smile.webp
+avrora emotion=road_angry file=assets/extra/road-avrora-angry.webp
+avrora emotion=road_laugh file=assets/extra/road-avrora-laugh.webp
+avrora emotion=road_neutral file=assets/extra/road-avrora-neutral.webp
+avrora emotion=snow_laugh file=assets/extra/snow-avrora-laugh.webp
+eva emotion=road_happy file=assets/extra/road-eva-happy.webp
+eva emotion=road_light file=assets/extra/road-eva-light.webp
+eva emotion=road_neutral file=assets/extra/road-eva-neutral.webp
+eva emotion=road_sad file=assets/extra/road-eva-sad.webp
+eva emotion=road_scared file=assets/extra/road-eva-scared.webp
+eva emotion=road_serious file=assets/extra/road-eva-serious.webp
+eva emotion=road_shy file=assets/extra/road-eva-shy.webp
+eva emotion=road_surprised file=assets/extra/road-eva-surprised.webp
+eva emotion=snow_happy file=assets/extra/snow-eva-happy.webp
+eva emotion=snow_sad file=assets/extra/snow-eva-sad.webp
+eva emotion=snow_scared file=assets/extra/snow-eva-scared.webp
+voron emotion=road_angry file=assets/extra/road-voron-angry.webp
+voron emotion=road_neutral file=assets/extra/road-voron-neutral.webp
+
 [var]
 x_blocked = 0
 x_cause = 0
@@ -191,6 +216,7 @@ x_doubt = 0
 x_dust = 0
 x_echo = 0
 x_empty = 0
+iskra_here = 0
 x_five = 0
 x_frame = 0
 x_glory = 0
@@ -325,6 +351,7 @@ set x_doubt = 0
 set x_dust = 0
 set x_echo = 0
 set x_empty = 0
+set iskra_here = 0
 set x_five = 0
 set x_frame = 0
 set x_glory = 0
@@ -445,38 +472,43 @@ set l24c = 0
 set l25a = 0
 set l25c = 0
 set l26c = 0
+music academy loop
 bg bg01_komnata_evy
 hide all
 "📍 Комната Эвы в Вересковом Доле, поздний вечер"
-show eva neutral
+show eva road_neutral
 "На столе горит свеча. Эва сидит на кровати, поджав ноги, и листает потрёпанный учебник «Основы светлой магии». Внизу на кухне звенит посуда."
-show eva shy
+show eva road_shy
 eva: "Мам, ты ещё не спишь? Расскажи ещё раз про звезду."
 show mama neutral
 "На пороге появляется мама с чашкой тёплого молока."
 mama: "Опять? Ты же её наизусть знаешь."
-show eva happy
+show eva road_happy
 eva: "Знаю. Но когда рассказываешь ты, она звучит по-настоящему."
 "Мама садится на край кровати и ставит чашку на подоконник."
 show mama neutral
 mama: "Давным-давно, когда люди ещё не умели держать магию в руках, с неба упала звезда. Она упала на скалу над озером Тихой Луны — и не погасла."
 mama: "С тех пор каждый, кто рождается в нашем мире, получает искру её света. У кого-то это огонь, у кого-то голос растений, у тебя — свет."
-show eva neutral
+show eva road_neutral
 eva: "А потом пришли основатели."
 show mama neutral
 mama: "Да. Четверо великих магов построили вокруг звезды замок, чтобы учить детей обращаться с даром. Без учёбы дар как пожар без очага — то согреет, то обожжёт."
-mama: "Так появилась Академия волшебства. Её ученики носят на запястье кристалл — говорят, он светится тем ярче, чем лучше ты учишься и чем добрее поступаешь."
-"Эва машинально крутит на запястье свой браслет с голубым камушком."
-show eva surprised
-eva: "Как мой?"
+mama: "В память о них в замке четыре дома. Бабушка рассказывала, что в день распределения их основатели появляются в Звёздной сфере."
+show eva road_surprised
+eva: "Прямо как живые?"
 show mama neutral
-mama: "Твой камушек моя бабушка нашла на берегу озера Тихой Луны. Говорят, такие камни — осколки той самой звезды. Но это, наверное, тоже сказки."
-show eva neutral
+mama: "Скорее как отражения в воде. Стоит моргнуть, и они исчезают."
+
+
+
+
+
+show eva road_neutral
 eva: "И раз в сто лет бывает Ночь звездопада…"
 show mama neutral
 mama: "…когда в замке «что-то просыпается». Это уже сказки, солнышко. Спи."
-"Мама гасит свечу. Комната погружается в темноту, только луна серебрит пол."
-show eva neutral
+"Мама поправляет одеяло и оставляет свечу на столе. Эва пытается дочитать ещё одну страницу, но буквы уже расплываются."
+show eva road_neutral
 eva: "Спокойной ночи, мам."
 goto m01
 
@@ -486,7 +518,7 @@ hide all
 "📍 Комната Эвы в Вересковом Доле, утро"
 "Солнце пробивается сквозь занавески. Эва спит, уткнувшись в раскрытый учебник."
 "Тук. Тук-тук. Кто-то настойчиво стучит в окно."
-show eva surprised
+show eva road_surprised
 eva: "М-м… Что это?"
 "Эва встаёт с кровати и заглядывает в окно."
 bg bg51_lyumen_s_konvertom
@@ -494,35 +526,35 @@ hide all
 "За стеклом на подоконнике сидит белая сова. В её перьях вспыхивают золотые искорки, а в клюве зажат конверт."
 lumen: "~Уху-у~"
 bg bg01_komnata_evy
-show eva surprised
+show eva road_surprised
 eva: "Ой… Ты кто такая? Настоящая сова? У нас в Вересковом Доле совы не летают днём!"
 show lumen neutral
 "Эва осторожно открывает окно. Сова важно перешагивает на подоконник и опускает конверт Эве в ладони."
-show eva shy
+show eva road_shy
 eva: "Это… мне?"
 "На конверте — сургучная печать в форме звезды. Сова наклоняет голову, будто подталкивая: «Открывай»."
 bg bg52_pismo_akademii
 hide all
 "Эва ломает печать. Из конверта сыплются крошечные золотые искры."
 bg bg01_komnata_evy
-show eva surprised
+show eva road_surprised
 eva: "«Уважаемая Эва. С радостью сообщаем, что вы зачислены в Академию волшебства на стипендиальное место…»"
-show eva happy
+show eva road_happy
 eva: "Зачислена… Стипендия… МАМА!"
 show mama neutral
 "По лестнице торопливо поднимаются шаги. В комнату заглядывает мама с полотенцем в руках."
 mama: "Что случилось? Ты не обожглась?"
-show eva happy
+show eva road_happy
 eva: "Меня приняли! В Академию! По-настоящему!"
 show mama tears
 "Мама берёт письмо, читает и прижимает ладонь к губам."
 mama: "Я знала. Все эти ночи над книгами… Я знала, что ты сможешь."
-show eva sad
+show eva road_sad
 eva: "А вдруг я там окажусь самой слабой? Там же учатся дети великих магов."
 show mama tears
 mama: "Тогда будешь учиться. И не бойся просить о помощи — это не слабость, солнышко."
 "Сова тихо ухает, расправляет крылья и вылетает в окно. В воздухе остаются золотые искры."
-show eva neutral
+show eva road_neutral
 eva: "Она даже не попрощалась…"
 show mama tears
 mama: "Корабль за тобой прилетит завтра на рассвете. У нас остался один вечер."
@@ -533,7 +565,7 @@ bg bg01_komnata_evy
 "Эва поворачивает конверт боком. Золотая звезда остаётся остриём к ней. Она обходит стол. Звезда поворачивается следом."
 show mama neutral
 mama: "Опять…"
-show eva neutral
+show eva road_neutral
 eva: "Что значит «опять»?"
 "Мама уже достаёт с верхней полки шкатулку. На крышке видна точно такая же пятиконечная вмятина."
 menu numbered=false title="Что мама узнала в печати?"
@@ -578,7 +610,7 @@ scene m01_a
 bg bg01_komnata_evy
 hide all
 "📍 Комната Эвы, вечер"
-show eva serious
+show eva road_serious
 "Эва раскладывает на кровати конспекты и до поздней ночи перечитывает главу о знаках света."
 "На полях учебника нарисован странный символ — сова, держащая звезду."
 eva: "Сова и звезда… Совсем как печать на письме. Запомню."
@@ -597,7 +629,7 @@ scene m01_b
 bg bg02_ulitsa_gorodka
 hide all
 "📍 Улица Верескового Дола, вечер"
-show eva happy
+show eva road_happy
 "Эва обходит соседей: пекарь даёт ей в дорогу пирожки, старушка Марта — тёплые варежки. У крыльца её ждёт мама с перешитым плащом."
 show mama neutral
 mama: "Возьми. Это моя лента-оберег. Пусть хранит тебя там, где меня не будет."
@@ -605,7 +637,7 @@ hide all
 bg bg64_art
 "Мама кладёт Эве на ладонь голубую ленту. На кончике вспыхивает крошечная золотая звезда."
 bg bg02_ulitsa_gorodka
-show eva shy
+show eva road_shy
 eva: "Я буду писать каждую неделю. Обещаю."
 set dr = dr + 10
 if dr > 100
@@ -625,18 +657,18 @@ bg bg02_ulitsa_gorodka
 hide all
 "📍 Улица Верескового Дола, рассвет"
 "Над крышами городка из тумана выплывает огромный деревянный корабль с белыми парусами. Соседи высыпают на улицу и машут руками."
-show eva happy
+show eva road_happy
 "Эва обнимает маму и поднимается по верёвочному трапу."
 bg bg03_paluba_albatrosa
 hide all
 "📍 Палуба летучего корабля «Альбатрос», день"
 "Корабль покачивается над облаками. На палубе толпятся ученики в разноцветной форме: белой, чёрной, синей и зелёной."
-show eva shy
+show eva road_shy
 eva: "Сколько их… И все такие уверенные."
 "Из ближней каюты доносится звон посуды и тонкий писк."
-show avrora angry
+show avrora road_angry
 avrora: "Уголёк! Вылезай из чайника! Это не твой домик!"
-show alarih neutral
+show alarih road_neutral
 "С другой стороны у борта сидит мальчик с толстой книгой. Он даже не поднимает головы."
 "А в конце коридора видна свободная каюта."
 goto m02_menu
@@ -658,14 +690,14 @@ scene m02_a
 bg bg04_kayuta
 hide all
 "📍 Каюта корабля"
-show avrora angry
+show avrora road_angry
 "Эва заглядывает в каюту. Рыжая девочка стоит на диванчике, а по полу носится маленькая огненная ящерка."
-show eva light
+show eva road_light
 eva: "Давай я помогу!"
 "Эва зажигает на ладони огонёк. Саламандра замирает, заворожённая светом, и Эва осторожно берёт её в руки."
-show avrora laugh
+show avrora road_laugh
 avrora: "Ого! Он никого к себе не подпускает! Я Аврора. А это Уголёк — гроза чайников и подушек."
-show eva happy
+show eva road_happy
 eva: "Эва. Приятно познакомиться… и тебе, Уголёк."
 set dr = dr + 5
 if dr > 100
@@ -675,18 +707,28 @@ if dr < 0
   set dr = 0
 end
 "♥ Дружба +5 → {dr}"
+"В дверь стучат. На пороге стоит мальчик с книгой и пустой чашкой."
+show alarih road_neutral
+alarih: "Кто-нибудь терял огненного ящера? Он утащил моё печенье."
+show avrora road_laugh
+avrora: "Уголёк! Я же просила взять только одно. Заходи, у нас ещё целая пачка."
+show alarih road_smile
+alarih: "Я Аларих. Если можно, сяду подальше от его зубов."
+show eva road_happy
+eva: "А я Эва. Подвинь книгу, здесь как раз хватит места."
 goto m02_talk
 
 scene m02_b
-show alarih neutral
+bg bg04_kayuta
+show alarih road_neutral
 "Эва садится рядом с мальчиком. На обложке его книги — тот же символ: сова, держащая звезду."
-show eva shy
+show eva road_shy
 eva: "Извини… это руны основателей?"
-show alarih neutral
+show alarih road_neutral
 alarih: "Да. Ты их знаешь?"
-show eva neutral
+show eva road_neutral
 eva: "Немного. Видела этот знак в учебнике. И на печати письма."
-show alarih smile
+show alarih road_smile
 alarih: "Меня зовут Аларих. Если ты читаешь руны в дороге на учёбу, мы, кажется, подружимся."
 "Следующий час они спорят о том, как правильно читается руна «рассвет»."
 set zn = zn + 5
@@ -697,26 +739,31 @@ if zn < 0
   set zn = 0
 end
 "✦ Знания +5 → {zn}"
+show avrora road_neutral
+"Из коридора в каюту заглядывает рыжая девочка. У неё на плече сидит огненная саламандра."
+avrora: "Можно к вам? Я Аврора. И этот соня со мной, его зовут Уголёк."
+show eva road_happy
+eva: "Конечно! Я Эва, а это Аларих. Мы как раз пытаемся прочитать название нашего будущего дома."
 goto m02_talk
 
 scene m02_c
 bg bg04_kayuta
 hide all
 "📍 Пустая каюта"
-show voron neutral
+show voron road_neutral
 "Эва садится у иллюминатора. Дверь распахивается, и в каюту входит мальчик в чёрной форме с золотом."
 voron: "О. Стипендиатка. Академия теперь раздаёт места за красивые глаза?"
-show eva serious
+show eva road_serious
 eva: "Нет. За экзамены. Можешь попробовать."
-show voron angry
+show voron road_angry
 voron: "Острая. Посмотрим, надолго ли тебя хватит."
 "В дверях появляются рыжая девочка с саламандрой на плече и мальчик с книгой."
-show avrora angry
+show avrora road_angry
 avrora: "Эй, Ворон, твоя каюта на корме. Или ты заблудился, как в прошлый раз?"
-show alarih serious
+show alarih road_serious
 alarih: "Технически он заблудился дважды."
 "Ворон фыркает и уходит, хлопнув дверью."
-show avrora laugh
+show avrora road_laugh
 avrora: "Не обращай внимания. Я Аврора, это Аларих. Садись с нами!"
 set dr = dr + 5
 if dr > 100
@@ -728,14 +775,14 @@ end
 "♥ Дружба +5 → {dr}"
 set f_voron_conflict = 1
 "Ворон замечает печать на конверте. На секунду Эве кажется, что он сейчас извинится."
-show voron neutral
+show voron road_neutral
 voron: "У нас в архиве такие письма хранят под замком. Убери, пока никто не увидел."
 
 menu numbered=false title="Что ответить Ворону?"
 choice "Тихо спросить об архиве"
   set seed = seed + 811
   set f_seal = 1
-  show voron neutral
+  show voron road_neutral
   voron: "В семейной книге есть точно такой оттиск."
   goto m02_talk
 choice "Потребовать, чтобы он отстал"
@@ -748,41 +795,47 @@ end
 scene m02_talk
 bg bg04_kayuta
 hide all
-"📍 Каюта корабля"
-show avrora neutral
-"Теперь все трое сидят вместе. Уголёк дремлет в пустой чашке."
-show eva shy
-eva: "Можно глупый вопрос? Почему у всех разная форма?"
-show avrora laugh
+"Аврора ставит на стол чашку. Уголёк сворачивается в ней клубком, а Аларих раскрывает книгу на странице с четырьмя гербами."
+show eva road_shy
+eva: "А почему под каждым гербом нарисована своя форма?"
+show avrora road_laugh
 avrora: "Совсем не глупый! В Академии четыре дома. Белые с золотом — Дом Рассвета, они смелые и добрые."
-show alarih neutral
+show alarih road_neutral
 alarih: "Чёрные с золотом — Дом Полуночи: честолюбие и выдержка. Синие с серебром — Прилив, там самые умные. Зелёные с бронзой — Дом Корней: трудолюбие и забота."
-show avrora laugh
+show avrora road_laugh
 avrora: "В какой дом попадёшь, решает Звёздная сфера. Говорят, она видит, что у тебя внутри."
-show eva neutral
-eva: "А кристалл на запястье? Мама рассказывала… У меня тоже есть камушек, только самый обычный."
-show alarih serious
-alarih: "Настоящий кристалл кармы выдают при распределении. Учишься хорошо, поступаешь честно — он светится. Ленишься или нарушаешь правила — тускнеет."
-show avrora sad
-avrora: "А с тусклым кристаллом закрыты библиотека, обсерватория… и половина веселья."
-show eva sad
-eva: "А стипендиатам?"
-show alarih worried
-alarih: "Стипендиатам надо держать кристалл светлым. Иначе стипендию могут отозвать. Прости, но лучше знать заранее."
-show avrora laugh
-avrora: "Зато моя бабушка говорит, что Академия стоит на настоящей упавшей звезде! И что раз в сто лет, в Ночь звездопада, замок просыпается!"
-show alarih smile
+show eva road_neutral
+eva: "Как в маминой сказке! Она говорила, что в сфере видны основатели."
+show alarih road_neutral
+alarih: "На гравюре их четверо. Вот Заря в белом и Полночь в чёрном. А рядом с ними основатели Прилива и Корней."
+show avrora road_neutral
+avrora: "За форму не переживай. После распределения всем выдадут подходящую."
+show eva road_neutral
+eva: "Даже тем, кто учится по стипендии?"
+show alarih road_smile
+alarih: "Конечно. Только зимний экзамен лучше не заваливать. От него зависит, сохранишь ли стипендию."
+
+
+
+
+
+
+
+
+show avrora road_laugh
+avrora: "Зато моя бабушка Агата говорит, что Академия стоит на настоящей упавшей звезде! И что раз в сто лет, в Ночь звездопада, замок просыпается!"
+show alarih road_smile
 alarih: "Твоя бабушка историк, а не астроном."
-show avrora laugh
+show avrora road_laugh
 avrora: "Моя бабушка — легенда!"
 "За иллюминатором облака расступаются. Внизу на скале над озером вырастает замок с десятками башен."
 bg bg05_vid_na_akademiyu
 hide all
 "📍 Вид на Академию с неба, закат"
 "Золотой закат отражается в озере Тихой Луны. В окнах замка одна за другой зажигаются свечи."
-show eva surprised
+show eva road_surprised
 eva: "Она… настоящая."
-show avrora laugh
+show avrora road_laugh
 avrora: "Добро пожаловать домой, Эва."
 goto m03
 
@@ -790,7 +843,7 @@ scene m03
 bg bg06_vorota
 hide all
 "📍 Главные ворота Академии и мост"
-show eva surprised
+show eva road_surprised
 "Ученики идут по длинному мосту к воротам с золотой звездой. Фонари вспыхивают сами собой, когда кто-то проходит мимо."
 bg bg07_zal_tysyachi_svechey
 hide all
@@ -799,45 +852,51 @@ hide all
 show orion neutral
 "На возвышении стоит высокий старик с серебряной бородой."
 orion: "Добро пожаловать в Академию волшебства. Я — архимагистр Орион. Сегодня каждый из вас найдёт свой дом."
-orion: "Подходите к Звёздной сфере по одному. Не бойтесь: сфера не кусается. Обычно."
-"По залу проходит смешок. Учеников вызывают по очереди. Аврора — Дом Рассвета! Аларих — Дом Рассвета! Ворон — Дом Полуночи."
+orion: "Перед вами Звёздная сфера. Сначала она покажет вам четырёх основателей, затем вспыхнет цветом вашего дома."
+"В глубине стекла возникают четыре знакомые фигуры. Эва узнаёт их по гравюре из книги Алариха."
+"Аврору и Алариха вызывают по очереди. Оба раза сфера вспыхивает белым с золотом. Аврора машет Эве от стола Рассвета."
 show lira neutral
 lira: "Эва из Верескового Дола."
-show eva scared
+show eva road_scared
 "Эва подходит к постаменту. Сердце колотится так, что слышно в ушах."
 bg bg53_zvezdnaya_sfera
 hide all
-"Она касается сферы — и внутри вспыхивает ослепительный белый свет. На секунду все свечи в зале гаснут."
+"Под ладонью Эвы стекло теплеет. Кто-то шепчет совсем близко: «Наконец-то». Вспыхивает белый свет, и на мгновение гаснут свечи."
 "По залу проносится испуганный шёпот. Свечи загораются снова."
 bg bg07_zal_tysyachi_svechey
 show orion surprised
 orion: "Дом Рассвета. Как и ожидалось… и всё же не совсем."
-show eva scared
+show eva road_scared
 eva: "Я… я что-то сделала не так?"
 show orion neutral
 orion: "Иногда важнее не то, что ты сделала, а то, что откликнулось на тебя. Садись, дитя."
 show lira neutral
-"Профессор Лира подносит Эве новый браслет с кристаллом — и вдруг останавливается. Голубой камушек на браслете Эвы, мамин подарок из дома, светится изнутри."
-lira: "Сфера сама пробудила твой камень. Так бывает очень редко. Новый браслет тебе не нужен."
-show eva surprised
-"Эва садится за стол Рассвета. Её кристалл мерцает неярко, будто присматривается к ней."
+lira: "Добро пожаловать в Рассвет! Возьми форму своего дома и ученический кристалл. На первом занятии научишься направлять через него свет."
+"Через несколько минут Эва возвращается из гардеробной в белой форме с золотой отделкой. Аврора уже заняла ей место рядом с Аларихом."
+show eva happy
+"Эва едва успевает сесть, как замечает на себе пристальный взгляд."
+
+
+
 show selena neutral
 "За дальним столом высокая женщина с фиолетовыми волосами не сводит с Эвы глаз."
 show avrora surprised
 avrora: "Ты видела?! Свечи погасли! Такого не было ни разу!"
 show alarih serious
-alarih: "Это похоже на легенду о Звёздном сердце…"
+alarih: "Посмотри на сферу. Помнишь, сколько человек было на гравюре?"
 hide all
 bg bg66_art
-"Вместо четырёх отражений в сфере на миг появляются пять."
-"Пятая фигура поднимает руку. Эва невольно отвечает."
+"Между четырьмя основателями появляется ещё один человек. Он встаёт в просвет между Зарёй и Полночью."
+"Эва отнимает руку от стола и пересчитывает фигуры. Пять. Пятый поворачивается к ней, и стекло пустеет."
+
 bg bg07_zal_tysyachi_svechey
 show orion surprised
-orion: "Пятый откликнулся."
+orion: "Этого не может быть… Пятый портрет ведь закрыли."
 show eva surprised
-eva: "Вы тоже его видите?"
+eva: "Господин ректор, вы сказали «пятый портрет»? Кто там изображён?"
 show orion serious
-orion: "Я сказал «пятый ряд». Проходите, там ещё есть места."
+orion: "Я сказал «пятый ряд». Там ещё есть места."
+"Ректор торопливо накрывает сферу тканью. Эва понимает, что при всём зале он отвечать не станет."
 goto m03_menu
 
 scene m03_menu
@@ -855,7 +914,7 @@ end
 
 scene m03_a
 show eva serious
-eva: "Когда я коснулась сферы, стало тепло. И кто-то будто прошептал: «Наконец-то»."
+eva: "Я насчитала в сфере пятерых. А когда коснулась стекла, кто-то прошептал: «Наконец-то»."
 show alarih worried
 alarih: "В старых хрониках писали, что Звёздное сердце иногда говорит с учениками. Но это было сто лет назад…"
 show avrora laugh
@@ -889,9 +948,9 @@ show eva shy
 show orion neutral
 orion: "Входи, Эва. Я ждал, что ты придёшь."
 show eva shy
-eva: "Профессор… почему погасли свечи?"
+eva: "Профессор, кто стоял между Зарёй и Полночью? Почему вы закрыли сферу?"
 show orion serious
-orion: "Свет находит тех, кто ищет. А ищущим полезно смотреть на звёзды."
+orion: "Я не должен был говорить о портрете при всех. Сначала посмотри на старые карты неба. На них остались знаки, которые исчезли из ваших учебников."
 "Ректор протягивает ей маленький бронзовый ключ."
 orion: "Это ключ от Обсерватории. Приходи туда, когда захочешь подумать."
 set f_observatory = 1
@@ -930,11 +989,12 @@ show lira neutral
 "У кафедры стоит строгая женщина в белой мантии с золотом. Очки в тонкой оправе блестят."
 lira: "Доброе утро. Сегодня вы зажжёте свой первый огонёк-светлячок. Не представляйте пламя. Представьте маленькую звезду, которой доверяете."
 show voron neutral
+"За соседней партой сидит Ворон, первокурсник из Полуночи. Он наклоняется к приятелю, но говорит достаточно громко для всего класса."
 voron: "Сейчас стипендиатка подожжёт тетрадь."
 show lira neutral
 lira: "Мистер Ворон, оставьте прогнозы для метеорологов."
 show avrora laugh
-avrora: "Представь Уголька. Только не говори ему, что он маленький."
+avrora: "Помнишь, как Уголёк замер у тебя на ладони? Попробуй зажечь такой же огонёк."
 show eva serious
 "Эва вытягивает ладонь, закрывает глаза и вспоминает свечу в маминой комнате."
 set chance = zn
@@ -954,15 +1014,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m04_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m04_fail
 
 scene m04_ok
@@ -1332,15 +1392,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m06_c_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m07
 
 scene m06_c_ok
@@ -1356,7 +1416,11 @@ hide all
 "📍 Библиотека, общий зал"
 "Стеллажи уходят под потолок, по ним скользят летающие лестницы. Лампы с зелёными абажурами отбрасывают мягкий свет."
 show eva serious
-eva: "Нам нужны «Хроники основателей». Там должно быть про пять звёзд."
+eva: "На корабле в твоей книге было четыре основателя. А в сфере я насчитала пятерых. И ректор что-то сказал про закрытый портрет."
+show alarih serious
+alarih: "В конце каждой главы есть ссылка на «Хроники основателей». Давай сверим рисунок с оригиналом."
+show eva neutral
+eva: "Начнём с даты основания Академии. Если пятый был там с самого начала, о нём должна остаться запись."
 show alarih serious
 alarih: "Хроники хранятся в Запретной секции. Без разрешения туда не пустят."
 show pero neutral
@@ -1453,15 +1517,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m07_b_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m07_b_fail
 
 scene m07_b_ok
@@ -1488,7 +1552,7 @@ goto m08
 
 scene m07_b_fail
 show pero neutral
-"Уголёк чихает искрой, тень рассеивается. Над ними нависает мадам Квилл с лампой."
+"В кармане Авроры просыпается Уголёк. Он чихает искрой, и тень рассеивается. Над ними нависает мадам Квилл с лампой."
 pero: "Так-так. Приключения после отбоя. Завтра — к мастеру Бору, чистить загоны."
 "Прежде чем книга захлопнулась, Эва успела прочитать два слова — «пятый отказался»."
 goto m07_return
@@ -1499,7 +1563,7 @@ bg bg33_hizhina_snaruzhi
 hide all
 "📍 Хижина Бора, утро"
 show eva sad
-"Неделю герои чистят загоны для магических существ. Кристалл Эвы тускнеет."
+"Всю неделю после занятий друзья чистят загоны у Бора. На поиски почти не остаётся времени."
 show alarih worried
 alarih: "Мой отец узнает. Он всегда узнаёт."
 show avrora sad
@@ -1566,15 +1630,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m08_a_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m08_girl
 
 scene m08_a_ok
@@ -1736,14 +1800,13 @@ hide all
 show eva happy
 "Высокие кольца-ворота, флаги четырёх домов. Трибуны гудят. Над полем носятся игроки на мётлах."
 komment: "Рассвет против Полуночи! На метле Рассвета — Аврора, самая отчаянная ловчая сезона!"
-bg bg32_tribuny
+bg race
 hide all
-"📍 Трибуны"
-show avrora laugh
-avrora: "(сверху) Смотри, Эва, мёртвая петля!"
-"Вдруг метла Авроры дёргается, начинает вращаться и несётся задом наперёд."
-show avrora surprised
-avrora: "Я… я контролирую ситуацию!"
+"Аврора проносится на метле над трибунами. Эва вскакивает со скамьи."
+"С высоты доносится голос Авроры. «Эва, смотри! Сейчас сделаю мёртвую петлю!»"
+"Метла дёргается и несётся задом наперёд. Аврора судорожно хватается за древко."
+"«Я… я контролирую ситуацию!» — кричит Аврора и пытается выровнять метлу."
+bg bg32_tribuny
 show eva scared
 eva: "Ты летишь задом наперёд!"
 show alarih worried
@@ -1790,15 +1853,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m10_a_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m10_a_fail
 
 scene m10_a_ok
@@ -1851,6 +1914,7 @@ set f_voron_susp = 1
 goto m11
 
 scene m11
+music waltz loop
 bg bg08_zal_bal
 hide all
 "📍 Зал Тысячи свечей на Балу первого снега"
@@ -1876,7 +1940,11 @@ bg bg08_zal_bal
 show eva surprised
 eva: "Пятого? Это про основателя?"
 show voron lost
-voron: "Отец всегда так называет Нокса. У нас дома его имя вслух не произносят."
+voron: "Да. В нашей семье сохранился список всех пяти основателей. Последним там стоит Нокс. Это его портрет однажды закрыли."
+show eva surprised
+eva: "Значит, ректор тогда не оговорился. А в чём Нокс ошибся?"
+show voron lost
+voron: "Отец говорит, что он отдал то, что причиталось его детям. Подробностей мне не рассказывают."
 if f_seal == 1
   show eva neutral
   eva: "Такая же печать, как на моём письме. Вот чего ты тогда испугался на корабле."
@@ -1951,6 +2019,7 @@ set f_voron_ally = 0
 goto m12
 
 scene m12
+music academy loop
 bg bg18_klass_artefaktoriki
 hide all
 "📍 Класс артефакторики"
@@ -1973,7 +2042,7 @@ hide all
 bg bg70_art
 "Серебро холодеет. Свет кристалла утекает в две глубокие бороздки."
 bg bg18_klass_artefaktoriki
-"На внутренней стороне обруча две крошечные руны. «След». «Голод». Пока серебро рядом, родной камень Эвы меркнет. Стоит отвести руку, он снова тёплый."
+"На внутренней стороне обруча две крошечные руны. «След». «Голод». Пока серебро рядом, ученический кристалл Эвы меркнет. Стоит отвести руку, он снова тёплый."
 show eva neutral
 eva: "А если однажды я забуду, как светить без вашей помощи?"
 show selena neutral
@@ -2036,15 +2105,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m12_c_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m12_c_fail
 
 scene m12_c_ok
@@ -2262,15 +2331,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m13_b_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m13_b_fail
 
 scene m13_b_ok
@@ -2341,7 +2410,8 @@ show alarih worried
 alarih: "Отец велел сжечь эту страницу. Я выучил её наизусть и всё равно ношу с собой. Думал, пока я знаю больше вас, вы без меня никуда не уйдёте."
 show avrora neutral
 avrora: "А я видела, как ты её прятал. Три дня ждала, что ты сам скажешь."
-avrora: "Я видела записку на балу. Боялась сказать, вдруг вы больше не станете доверять друг другу."
+avrora: "А ещё на балу я прочитала надпись на конверте Ворона. Помнишь, сова принесла ему письмо от отца? Там было: «Не повторяй ошибку пятого»."
+avrora: "Потом я увидела тот же герб на листке Алариха. Я испугалась, что ты решишь, будто они с Вороном что-то замышляют."
 show alarih neutral
 alarih: "Я всё твердил, что по правилам нам нельзя читать семейные записи. Так было проще молчать."
 goto m14_menu
@@ -2489,14 +2559,14 @@ choice "Отрицать ошибку"
     set chance = 90
   end
   set seed = (seed * 75 + 74) % 65537
-  set roll = seed % 100 + 1
-  set need = 101 - chance
-  "Шанс успеха — {chance} %. Подходят {need}–100 включительно. Выпало {roll}."
-  if roll >= need
-    "Эва успевает запомнить поворот."
+  set roll = 100 - (seed % 100)
+  set need = chance
+  "🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+  if roll <= need
+    "Выпало {roll}. Успех! Эва успевает запомнить поворот."
   else
     set f_selena_ahead = 1
-    "Лестница уводит в тупик. Селена выигрывает время."
+    "Выпало {roll}. Неудача! Лестница уводит в тупик. Селена выигрывает время."
   end
   goto m15_menu
 end
@@ -2560,34 +2630,36 @@ scene m16
 bg bg41_galereya_osnovateley
 hide all
 "📍 Галерея основателей в Северной башне"
-show eva surprised
-"Круглый зал. Пять огромных портретов в золотых рамах. Лунный свет падает сквозь витражные окна."
-bg bg41_galereya_osnovateley
+
+"У дальней стены пять золотых рам. Зелёная, белая, чёрная и синяя мантии — как на гравюре. А справа от них темнеет ещё один холст."
+bg blackframe
 hide all
 "Пятый портрет залит чёрной краской так густо, что под ней ничего не разглядеть."
 bg bg57_portret_zarya
 hide all
 "Портреты один за другим открывают глаза. Первой просыпается светловолосая волшебница в бело-золотой мантии."
 zarya: "Дитя Рассвета. Я ждала тебя сто лет. Запомни: Сердце питается не силой, а светом учеников."
-bg bg41_galereya_osnovateley
+bg blackframe
 show eva serious
-eva: "Какое сердце? И почему имя пятого основателя стёрто?"
-bg bg41_galereya_osnovateley
+eva: "Если основателей было пятеро, почему закрасили портрет одного из них?"
+bg blackframe
 hide all
 "Из-под чёрной краски на пятом портрете доносится тихий шёпот."
-golos: "Не всякая ошибка исчезает, если закрасить её имя…"
+golos: "Они надеялись, что вместе с портретом забудут и наш спор."
 bg bg58_portret_polnoch
 hide all
-"Строгий седой маг на соседнем портрете ворчит."
+"Седой маг в чёрной мантии переводит взгляд со свитка на Эву. Это Полночь, третий слева."
 polnoch: "Не слушайте закрашенных. Если ищете путь вниз — у меня есть карта подземелья. Слушайте меня."
-bg bg41_galereya_osnovateley
-"На полу лежит тень пустой рамы. Эва поднимает руку. В тени чья-то ладонь прижимается к её ладони с другой стороны холста."
+bg blackframe
+"Под слоем краски что-то шуршит. На нижнем краю рамы дрожит золотая звезда."
 show eva neutral
 eva: "Он слышит нас даже под краской."
 hide all
-bg bg67_art
-"За пустой рамой на бархате видны буквы. «Нокс — не имя, а обещание»."
-bg bg41_galereya_osnovateley
+bg blackframe
+"На раме та же звезда, что на остальных четырёх. Ни имени, ни даты."
+golos: "Я Нокс, пятый основатель. Хочешь услышать, что произошло на самом деле?"
+
+
 set x_frame = 1
 goto m16_menu
 
@@ -2620,13 +2692,13 @@ choice "В) Уйти: в коридоре слышны шаги"
 end
 
 scene m16_a
-bg bg41_galereya_osnovateley
+bg blackframe
 hide all
 "Аврора греет краску ладонью, Эва смывает её светом. Краска медленно размягчается."
 bg bg59_portret_noks
 hide all
 "Под чёрным слоем проступает грустный маг в тёмно-фиолетовой мантии с узором затмения. Краска сходит не до конца, но лицо уже видно."
-noks: "Меня зовут Нокс. Я был пятым. Я хотел, чтобы Академия учила только детей знатных родов. Друзья не согласились, и я ушёл сам."
+noks: "Когда мы строили Академию, я спорил с остальными. Я хотел, чтобы Академия учила только детей знатных родов. Друзья не согласились, и я ушёл сам."
 noks: "Потом я понял, как ошибался, и отказался от права моего рода распоряжаться Сердцем. Но мои потомки думают, что меня изгнали. Передай им это письмо. Пусть не повторяют моей ошибки."
 "Из рамы выпадает свёрнутый пергамент."
 set f_letter = 1
@@ -2862,7 +2934,12 @@ avrora: "Можно было начать с этого, а не ловить д
 show morok smile
 morok: "Можно было не лазить по подземельям."
 morok: "Я брал пыль без записи. Часть шла в колбу, остальное — в трещины печати. Этого хватало до прошлой весны."
-"Морок раскрывает два журнала. Чем выше в одном поднимаются баллы за личное первенство, тем ниже в другом падает кривая света."
+hide all
+bg journals
+"Морок кладёт рядом два журнала, открытых на одной и той же неделе. Красная линия в верхнем журнале показывает баллы за личное первенство. Золотая в нижнем — сколько света осталось в Сердце."
+"Эва сверяет даты. В день, когда ученики поставили рекорд, света в Сердце стало вдвое меньше."
+bg bg91_cellar
+show morok strict
 morok: "С тех пор как за подсказку стали снимать очки, в классе стоит идеальная тишина. И каждую неделю мне нужна лишняя ложка пыли."
 menu numbered=false title="Как отнестись к двум журналам?"
 choice "Поделиться выводом с друзьями"
@@ -2969,7 +3046,7 @@ goto m19_menu
 
 scene m19_menu
 menu numbered=false title="Как готовиться к экзаменам?"
-choice "А) Учиться ночами с Аларихом"
+choice "А) Заниматься в библиотеке с Аларихом"
   set seed = seed + 437
   goto m19_a
 choice "Б) Тренировать заклинания с Авророй"
@@ -2983,9 +3060,9 @@ end
 scene m19_a
 bg bg23_biblioteka
 hide all
-"📍 Библиотека, ночь"
+"📍 Библиотека, подготовка к экзаменам"
 show pero smile
-"Неделя конспектов, рун и чая. Лампы с зелёными абажурами горят до рассвета. Мадам Квилл делает вид, что не замечает их после закрытия."
+"Каждый день после уроков Эва и Аларих занимают стол у окна. К концу недели мадам Квилл уже сама оставляет для них стопку задачников."
 show alarih serious
 alarih: "Повтори: какие три правила светлой магии?"
 show eva neutral
@@ -2993,7 +3070,7 @@ eva: "Не командовать светом. Не бояться света. 
 show alarih smile
 alarih: "Идеально. А теперь ещё сорок восемь вопросов."
 show eva shy
-"На пятую ночь Аларих засыпает лицом в учебнике. Эва укрывает его своим плащом и продолжает читать."
+"На пятый день Аларих засыпает лицом в учебнике. Эва укрывает его своим плащом и продолжает читать."
 set zn = zn + 15
 if zn > 100
   set zn = 100
@@ -3016,15 +3093,15 @@ scene m19_b
 bg bg29_dvor_zima
 hide all
 "📍 Внутренний двор зимой"
-show avrora laugh
+show avrora snow_laugh
 "Девочки тренируются среди сугробов. Огоньки Эвы кружат вместе с искрами Авроры, и снег вокруг тает кругами."
-show avrora laugh
+show avrora snow_laugh
 avrora: "Не думай о книжке! Думай о том, что хочешь показать. Свет — это как смех: если думать, как смеяться, не получится."
-show eva scared
+show eva snow_scared
 eva: "А если я опять рассыплюсь искрами?"
-show avrora laugh
+show avrora snow_laugh
 avrora: "Тогда мы сделаем из искр снеговика. Огненного. Пробуй!"
-show eva happy
+show eva snow_happy
 "Огонёк Эвы послушно взлетает и выписывает в воздухе сову. Аврора визжит от восторга."
 set zn = zn + 10
 if zn > 100
@@ -3084,20 +3161,20 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m19_exam_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m19_exam_fail
 
 scene m19_exam_ok
 show eva happy
-"Огоньки складываются в Сову. Кристалл на запястье вспыхивает ярким золотом."
+"Огоньки складываются в Сову. Ученический кристалл вспыхивает ярким золотом."
 show lira smile
 lira: "Отлично. Я в вас не сомневалась."
 set zn = zn + 10
@@ -3153,12 +3230,12 @@ scene m20
 bg bg29_dvor_zima
 hide all
 "📍 Внутренний двор зимой"
-show eva sad
+show eva snow_sad
 "Каникулы. Ученики разъезжаются по домам. Эва смотрит, как отплывает «Альбатрос»."
-show eva sad
+show eva snow_sad
 eva: "Дорога домой слишком дорогая. Ничего. Напишу маме длинное письмо."
-show avrora laugh
-avrora: "Эй! А поехали ко мне? У нас пятеро детей, шестая никто и не заметит!"
+show avrora snow_laugh
+avrora: "Эй! А поехали ко мне? У нас пятеро детей, шестую никто и не заметит!"
 goto m20_menu
 
 scene m20_menu
@@ -3195,9 +3272,12 @@ if dr < 0
 end
 "♥ Дружба +10 → {dr}"
 set f_date = 1
-"Агата показывает старый рисунок. Пятеро сидят за круглым столом. У каждого перед собой половинка листа, а другой край придерживает сосед."
+hide all
+bg agataSketch
+"Агата раскрывает альбом с зарисовками из старой галереи. На пожелтевшем листе Нокс протягивает ладонь к звезде."
+bg bg40_dom_avrory
 show agata neutral
-agata: "Я в детстве всё пыталась вырезать одного. Каждый раз портила рисунок соседу."
+agata: "Оригинал я видела ещё до того, как его закрасили. У остальных в руках посохи. А у него?"
 set x_legend = 1
 agata: "Видишь открытую ладонь Нокса? Он хотел, чтобы у звезды не было хозяина."
 goto m20_back
@@ -3257,7 +3337,14 @@ goto m20_back
 scene m20_back
 if x_legend == 0 && zn >= 60
   set x_legend = 1
-  "В архиве Эва находит рисунок Агаты. Вместо посоха Нокс протягивает открытую ладонь."
+  hide all
+  bg bg23_biblioteka
+  "В последний день каникул Аврора зовёт Эву в архив при библиотеке. Её бабушка Агата когда-то передала туда альбом зарисовок."
+  show avrora neutral
+  avrora: "Бабушка успела срисовать пятый портрет до того, как его замазали. Вот, смотри!"
+  hide all
+  bg agataSketch
+  "На рисунке Агаты Нокс протягивает пустую ладонь к звезде. Эва вспоминает слова Зари и понемногу понимает, почему Нокс отказался владеть Сердцем."
 end
 bg bg30_dvor_vesna
 hide all
@@ -3485,14 +3572,14 @@ choice "Продолжить светить"
     set chance = 90
   end
   set seed = (seed * 75 + 74) % 65537
-  set roll = seed % 100 + 1
-  set need = 101 - chance
-  "Шанс успеха — {chance} %. Подходят {need}–100 включительно. Выпало {roll}."
-  if roll >= need
+  set roll = 100 - (seed % 100)
+  set need = chance
+  "🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+  if roll <= need
     set x_safe = 1
-    "Эва отличает настоящую тропу."
+    "Выпало {roll}. Успех! Эва отличает настоящую тропу."
   else
-    "Лес замыкается вокруг друзей."
+    "Выпало {roll}. Неудача! Лес замыкается вокруг друзей."
   end
   goto m22_menu
 end
@@ -3562,15 +3649,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m22_a_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m22_a_fail
 
 scene m22_a_ok
@@ -3603,6 +3690,7 @@ eva: "Искра! Ты меня нашла!"
 "Оленёнок тычется носом Эве в ладонь, фыркает на фальшивых светлячков и уверенно сворачивает с их тропы в сторону."
 show alarih smile
 alarih: "Животные чувствуют иллюзии лучше нас. Следуем за ней."
+set iskra_here = 1
 set k4_ok = 1
 goto m22_glade
 
@@ -3641,20 +3729,23 @@ alarih: "Можно посмотреть письмо?"
 show alarih worried
 alarih: "Пусто. Письма не было. Тебя просто отправили в лес."
 set x_voice = 1
+
+
+
+
+
+
+
+
+
+
+
 if k4_ok == 1
-  hide all
-  bg bg74_art
-  "В ладони Мии светится звезда. У самого края тянется тонкий корешок."
   bg bg37_polyana_dereva
   show lili happy
-end
-if k4_ok == 1
-  bg bg61_zvezdnyy_klyuch
-  hide all
-  "Мия раскрывает вторую ладонь. На ней лежит маленький кристалл в форме звезды."
-  bg bg37_polyana_dereva
-  show lili happy
-  lili: "Он лежал под деревом. Светился, когда мне было страшно. Возьми. Думаю, он твой."
+  "Мия раскрывает ладони. Между пальцами сияет маленький кристалл в форме звезды. К одному лучу прицепился тонкий корешок."
+
+
   lili: "Я поливала здесь крохотный корешок всё лето. Сегодня он пробил землю и вытолкнул звезду прямо мне в ладонь."
   show eva neutral
   eva: "Значит, это он о тебе позаботился."
@@ -3664,7 +3755,11 @@ if k4_ok == 1
     "⭐ Найден звёздный ключ! Ключей: {keys} из 5."
   end
 end
-"Друзья ведут Мию обратно в замок. Искра (если она с ними) провожает их до опушки и исчезает в тумане."
+"Друзья выводят Мию из леса и направляются к замку."
+if iskra_here == 1
+  show iskra neutral
+  "На опушке Искра касается носом ладони Эвы и исчезает между деревьями."
+end
 bg bg27_bolnichnoe_krylo
 hide all
 "📍 Больничное крыло, утро"
@@ -3828,7 +3923,17 @@ choice "Посочувствовать её семье"
   "Дружба +5 → {dr}"
   set x_doubt = 1
   show eva neutral
-  eva: "Вы боялись за маму. Но разве вы не хотели бы спросить её саму?"
+  eva: "Я тоже скучаю по маме. Иногда думаю, как она там одна. Вы хотели, чтобы вашей больше не пришлось бояться за свой дар?"
+  show selena tears
+  selena: "Однажды я увидела, как она трижды пыталась зажечь свечу. Я сделала вид, что не заметила. До сих пор стыдно."
+  show eva sad
+  eva: "Вам тоже было страшно. Мне жаль, что тогда вам не с кем было об этом поговорить."
+  "Эва придвигает второй стул. Несколько минут они сидят молча."
+  show selena neutral
+  selena: "Она ведь потом принесла вторую свечку. Сказала, что зажжём вместе."
+  show eva neutral
+  eva: "А если попробовать так же и сейчас? Спросить остальных, кто готов помочь."
+  "Селена разжимает пальцы. Впервые за весь разговор она не требует дневник."
   goto m24
 choice "Прервать разговор"
   set seed = seed + 818
@@ -3862,15 +3967,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m23_c_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m23_c_fail
 
 scene m23_c_ok
@@ -3919,17 +4024,17 @@ show avrora laugh
 avrora: "Или пойдём сами. Как всегда."
 show eva serious
 eva: "Смелость не должна превращаться в беспечность. Мы уже один раз полезли в Запретную секцию без плана."
-"На обороте карты проступает шестая линия. Она идёт из зеркального зала в обход провала."
+"На обороте карты Эва находит запасную дорогу от зеркального зала к выходу."
 show avrora neutral
 avrora: "Запасной выход! Узкий какой. Придётся идти по одному."
 if x_planned == 0
   hide all
-  bg bg80_art
-  "Тонкая золотая линия обходит зал зеркал."
+  bg escapeMap
+  "Красный крест отмечает обрушенный мост. Бирюзовый пунктир уходит вправо и огибает провал. По нему можно добраться до ворот со звездой."
   bg bg13_gostinaya_rassveta
   set x_planned = 1
   menu numbered=false title="Включить запасной путь в план?"
-  choice "Разметить шестой маршрут на карте"
+  choice "Отметить обходной путь на карте"
     set seed = seed + 811
     set dr = dr + 5
     if dr > 100
@@ -4043,7 +4148,7 @@ alarih: "Я взял словарь рун, бинты и три пирога. �
 set with_friends = 1
 if f_voron_ally == 1
   show voron smile
-  "В дверь гостиной стучат. На пороге стоит Ворон в чёрной мантии."
+  "В дверь гостиной стучат. На пороге стоит Ворон."
   voron: "Вчетвером. Не спорьте. Полночь своих не бросает. Даже если «свои» из Рассвета."
 end
 goto m25
@@ -4132,15 +4237,15 @@ if k4 == 1 && x_trust == 0 && x_checked == 0
     set chance = 90
   end
   set seed = (seed * 75 + 74) % 65537
-  set roll = seed % 100 + 1
-  set need = 101 - chance
-  "Шанс успеха — {chance} %. Подходят {need}–100 включительно. Выпало {roll}."
-  if roll >= need
-    "Звезда держит форму."
+  set roll = 100 - (seed % 100)
+  set need = chance
+  "🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+  if roll <= need
+    "Выпало {roll}. Успех! Звезда держит форму."
   else
     set k4 = 0
     set keys = keys - 1
-    "Кристалл рассыпается в тёплую пыль."
+    "Выпало {roll}. Неудача! Кристалл рассыпается в тёплую пыль."
   end
 end
 goto m25_menu
@@ -4297,15 +4402,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m26_a_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m26_a_fail
 
 scene m26_a_ok
@@ -4315,7 +4420,7 @@ show avrora sad
 avrora: "Я боюсь, что я глупая."
 show alarih shy
 alarih: "Я боюсь, что никогда не буду достаточно хорош для отца."
-bg bg62_most_sveta
+bg friends
 hide all
 "Как только звучат последние слова, зеркала одно за другим светлеют. Страшные картины тают. Под ногами из света вырастает сияющий мост."
 bg bg44_zerkalnyy_zal
@@ -4345,7 +4450,7 @@ show eva sad
 "Слова застревают в горле. Аврора отворачивается, Аларих отпускает руку. Мост не появляется."
 "Друзья долго идут вдоль провала по узкому карнизу, не глядя друг на друга."
 if f_route == 1
-  "На камне блестит шестая линия. Друзья находят друг друга у выхода."
+  "На камне видна знакомая отметка обходного пути. Друзья находят друг друга у выхода."
 else
   set with_friends = 0
   "В тумане отстаёт один из друзей."
@@ -4390,15 +4495,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m26_c_ok
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m26_c_fail
 
 scene m26_c_ok
@@ -4508,7 +4613,7 @@ hide all
 "📍 Зал Звёздного сердца"
 show eva surprised
 "Огромная пещера под озером. По стенам стекают струйки воды и светятся голубым. В центре над каменным постаментом парит звезда-кристалл величиной с дом. Её свет тусклый и прерывистый, как дыхание больного."
-"Кристаллы на запястьях друзей начинают мигать в одном ритме со звездой."
+"Кристаллы друзей начинают мигать в одном ритме со звездой."
 show alarih worried
 alarih: "Сердце… Оно настоящее."
 show selena neutral
@@ -4627,15 +4732,15 @@ end
 if chance > 90
   set chance = 90
 end
-set need = 101 - chance
+set need = chance
 set seed = (seed * 75 + 74) % 65537
-set roll = seed % 100 + 1
-"🎲 Шанс успеха — {chance} %. Из чисел от 1 до 100 подходят {need}–100 включительно."
-if roll >= need
+set roll = 100 - (seed % 100)
+"🎲 Шанс успеха — {chance} %. Успех при броске от 1 до {chance} включительно."
+if roll <= need
   "✨ Выпало {roll} — удача!"
   goto m28_win
 end
-"✖ Выпало {roll} — не хватило. Неудача."
+"✖ Выпало {roll} — неудача."
 goto m28_lose
 
 scene m28_win
@@ -4701,10 +4806,10 @@ bg bg46_zal_serdtsa_tusklyy
 hide all
 "📍 Зал Звёздного сердца"
 show eva surprised
-"В зале становится тихо. Сердце едва мерцает — ещё немного, и погаснет совсем. Кристаллы на запястьях Эвы, Авроры и Алариха бьются в одном ритме с ним."
+"В зале становится тихо. Сердце едва мерцает — ещё немного, и погаснет совсем. Кристаллы Эвы, Авроры и Алариха бьются в одном ритме с ним."
 show lumen glow
 "Люмен опускается на постамент. Его перья светятся так же, как звезда."
-lumen: "Теперь ты готова узнать правду, Эва. Я — страж Сердца. А кристаллы учеников — его осколки. У каждого из вас на запястье — частица этой звезды."
+lumen: "Теперь ты готова узнать правду, Эва. Я — страж Сердца. А кристаллы учеников — его осколки. У каждого из вас — частица этой звезды."
 show eva surprised
 eva: "Частица… Сердца?"
 show lumen glow
@@ -4813,7 +4918,7 @@ end
 scene m29_a
 show eva sad
 eva: "Это моя история. Я начала её одна — одна и закончу."
-"Эва снимает браслет и подносит кристалл к Сердцу. Свет её кристалла уходит в звезду. Звезда разгорается, а кристалл Эвы становится прозрачным, как лёд."
+"Эва подносит свой кристалл к Сердцу. Свет её кристалла уходит в звезду. Звезда разгорается, а кристалл Эвы становится прозрачным, как лёд."
 if teachers_here == 1 -> k3
 goto k4
 
@@ -4830,11 +4935,13 @@ if f_talk == 1
   eva: "Можно, я положу руку последней?"
   "Друзья кивают. Эва ждёт, пока оба сами протянут ей ладони. Между пальцами проступает пятая звезда."
 end
-bg bg62_most_sveta
+bg friends
 hide all
-"Три ладони ложатся на звезду. Три кристалла вспыхивают одновременно — золотым, огненным и рунно-голубым. Свет сплетается в один луч и уходит в Сердце."
+"Аврора и Аларих берут Эву за руки. Золотая нить соединяет их ладони."
+bg bg86_art
+"Три ладони тянутся к звезде. Кристаллы вспыхивают одновременно — золотым, огненным и рунно-голубым. Свет сплетается в один луч и уходит в Сердце."
 if x_memory == 1
-  "В кристаллах оживают спасение Искры, признание ошибки и рука, протянутая без требования награды."
+  "В кристаллах оживают воспоминания. Вот каюта «Альбатроса», три чашки на столе и Уголёк, уснувший в одной из них. Тогда они ещё не знали, что окажутся здесь вместе."
 end
 if x_peace == 1 && zn >= 70 && dr >= 70 && (x_glory == 0 || dr >= 75) && (x_nox == 1 || f_letter == 1 || x_legend == 1 || x_refusal == 1)
   menu numbered=false title="На чьё имя записать обещание?"
