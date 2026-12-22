@@ -561,34 +561,34 @@ music academy loop
 bg bg01_komnata_evy
 hide all
 "📍 Комната Эвы в Вересковом Доле, поздний вечер"
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 "На столе горит свеча. Эва сидит на кровати, поджав ноги, и листает потрёпанный учебник «Основы светлой магии». Внизу на кухне звенит посуда."
 show eva road_shy
 eva: "Мам, ты ещё не спишь? Расскажи ещё раз про звезду."
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 "На пороге появляется мама с чашкой тёплого молока."
 mama: "Опять? Ты же её наизусть знаешь."
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_happy
 eva: "Знаю. Но когда рассказываешь ты, она звучит по-настоящему."
 "Мама садится на край кровати и ставит чашку на подоконник."
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 mama: "Давным-давно, когда люди ещё не умели держать магию в руках, с неба упала звезда. Она упала на скалу над озером Тихой Луны — и не погасла."
 mama: "С тех пор каждый, кто рождается в нашем мире, получает искру её света. У кого-то это огонь, у кого-то голос растений, у тебя — свет."
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 eva: "А потом пришли основатели."
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 mama: "Да. Четверо великих магов построили вокруг звезды замок, чтобы учить детей обращаться с даром. Без учёбы дар как пожар без очага — то согреет, то обожжёт."
 mama: "В память о них в замке четыре дома. Бабушка рассказывала, что в день распределения их основатели появляются в Звёздной сфере."
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_surprised
 eva: "Прямо как живые?"
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 mama: "Скорее как отражения в воде. Стоит моргнуть, и они исчезают."
 
@@ -596,14 +596,14 @@ mama: "Скорее как отражения в воде. Стоит моргн
 
 
 
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 eva: "И раз в сто лет бывает Ночь звездопада…"
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 mama: "…когда в замке «что-то просыпается». Это уже сказки, солнышко. Спи."
 "Мама поправляет одеяло и оставляет свечу на столе. Эва пытается дочитать ещё одну страницу, но буквы уже расплываются."
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 eva: "Спокойной ночи, мам."
 goto m01
@@ -614,7 +614,7 @@ hide all
 "📍 Комната Эвы в Вересковом Доле, утро"
 "Солнце пробивается сквозь занавески. Эва спит, уткнувшись в раскрытый учебник."
 "Тук. Тук-тук. Кто-то настойчиво стучит в окно."
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_surprised
 eva: "М-м… Что это?"
 "Эва встаёт с кровати и заглядывает в окно."
@@ -623,13 +623,13 @@ hide all
 "За стеклом на подоконнике сидит белая сова. В её перьях вспыхивают золотые искорки, а в клюве зажат конверт."
 lumen: "~Уху-у~"
 bg bg01_komnata_evy
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_surprised
 eva: "Ой… Ты кто такая? Настоящая сова? У нас в Вересковом Доле совы не летают днём!"
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 "Эва осторожно открывает окно. Сова важно перешагивает на подоконник и опускает конверт Эве в ладони."
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_shy
 eva: "Это… мне?"
 "На конверте — сургучная печать в форме звезды. Сова наклоняет голову, будто подталкивая: «Открывай»."
@@ -637,33 +637,33 @@ bg bg52_pismo_akademii
 hide all
 "Эва ломает печать. Из конверта сыплются крошечные золотые искры."
 bg bg01_komnata_evy
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_surprised
 eva: "«Уважаемая Эва. С радостью сообщаем, что вы зачислены в Академию волшебства на стипендиальное место…»"
 show eva road_happy
 eva: "Зачислена… Стипендия… МАМА!"
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 "По лестнице торопливо поднимаются шаги. В комнату заглядывает мама с полотенцем в руках."
 mama: "Что случилось? Ты не обожглась?"
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_happy
 eva: "Меня приняли! В Академию! По-настоящему!"
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama tears
 "Мама берёт письмо, читает и прижимает ладонь к губам."
 mama: "Я знала. Все эти ночи над книгами… Я знала, что ты сможешь."
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_sad
 eva: "А вдруг я там окажусь самой слабой? Там же учатся дети великих магов."
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama tears
 mama: "Тогда будешь учиться. И не бойся просить о помощи — это не слабость, солнышко."
 "Сова тихо ухает, расправляет крылья и вылетает в окно. В воздухе остаются золотые искры."
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 eva: "Она даже не попрощалась…"
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama tears
 mama: "Корабль за тобой прилетит завтра на рассвете. У нас остался один вечер."
 hide all
@@ -671,10 +671,10 @@ bg bg65_art
 "Лучи сургучной звезды дрогнули. Один из них указывает прямо на Эву."
 bg bg01_komnata_evy
 "Эва поворачивает конверт боком. Золотая звезда остаётся остриём к ней. Она обходит стол. Звезда поворачивается следом."
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 mama: "Опять…"
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 eva: "Что значит «опять»?"
 "Мама уже достаёт с верхней полки шкатулку. На крышке видна точно такая же пятиконечная вмятина."
@@ -690,7 +690,7 @@ choice "Спросить прямо"
     set dr = 0
   end
   "Дружба +5 → {dr}"
-  bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+  bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
   show mama neutral
   mama: "Я видела такую у твоей бабушки. Остальное расскажу, когда ты будешь готова."
   goto m01_menu
@@ -709,10 +709,10 @@ end
 
 scene m01_menu
 menu numbered=false title="Как Эва проведёт последний вечер дома?"
-choice "А) Повторить учебник «Основы светлой магии»"
+choice "Повторить учебник «Основы светлой магии»"
   set seed = seed + 10
   goto m01_a
-choice "Б) Попрощаться с соседями и помочь маме"
+choice "Попрощаться с соседями и помочь маме"
   set seed = seed + 17
   goto m01_b
 end
@@ -721,7 +721,7 @@ scene m01_a
 bg bg01_komnata_evy
 hide all
 "📍 Комната Эвы, вечер"
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva road_serious
 "Эва раскладывает на кровати конспекты и до поздней ночи перечитывает главу о знаках света."
 "На полях учебника нарисован странный символ — сова, держащая звезду."
@@ -741,17 +741,17 @@ scene m01_b
 bg bg02_ulitsa_gorodka
 hide all
 "📍 Улица Верескового Дола, вечер"
-bg bg02_ulitsa_gorodka_left scroll=0.476 transition=fade transitionMs=650
+bg bg02_ulitsa_gorodka_left scroll=0.411 transition=fade transitionMs=800
 show eva road_happy
 "Эва обходит соседей: пекарь даёт ей в дорогу пирожки, старушка Марта — тёплые варежки. У крыльца её ждёт мама с перешитым плащом."
-bg bg02_ulitsa_gorodka_right scroll=0.524 transition=fade transitionMs=650
+bg bg02_ulitsa_gorodka_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 mama: "Возьми. Это моя лента-оберег. Пусть хранит тебя там, где меня не будет."
 hide all
 bg bg64_art
 "Мама кладёт Эве на ладонь голубую ленту. На кончике вспыхивает крошечная золотая звезда."
 bg bg02_ulitsa_gorodka
-bg bg02_ulitsa_gorodka_left scroll=0.476 transition=fade transitionMs=650
+bg bg02_ulitsa_gorodka_left scroll=0.411 transition=fade transitionMs=800
 show eva road_shy
 eva: "Я буду писать каждую неделю. Обещаю."
 set dr = dr + 10
@@ -772,21 +772,21 @@ bg bg02_ulitsa_gorodka
 hide all
 "📍 Улица Верескового Дола, рассвет"
 "Над крышами городка из тумана выплывает огромный деревянный корабль с белыми парусами. Соседи высыпают на улицу и машут руками."
-bg bg02_ulitsa_gorodka_left scroll=0.476 transition=fade transitionMs=650
+bg bg02_ulitsa_gorodka_left scroll=0.411 transition=fade transitionMs=800
 show eva road_happy
 "Эва обнимает маму и поднимается по верёвочному трапу."
 bg bg03_paluba_albatrosa
 hide all
 "📍 Палуба летучего корабля «Альбатрос», день"
 "Корабль покачивается над облаками. На палубе толпятся ученики в разноцветной форме: белой, чёрной, синей и зелёной."
-bg bg03_paluba_albatrosa_left scroll=0.476 transition=fade transitionMs=650
+bg bg03_paluba_albatrosa_left scroll=0.411 transition=fade transitionMs=800
 show eva road_shy
 eva: "Сколько их… И все такие уверенные."
 "Из ближней каюты доносится звон посуды и тонкий писк."
-bg bg03_paluba_albatrosa_right scroll=0.524 transition=fade transitionMs=650
+bg bg03_paluba_albatrosa_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_angry
 avrora: "Уголёк! Вылезай из чайника! Это не твой домик!"
-bg bg03_paluba_albatrosa scroll=0.5 transition=fade transitionMs=650
+bg bg03_paluba_albatrosa scroll=0.500 transition=fade transitionMs=800
 show alarih road_neutral
 "С другой стороны у борта сидит мальчик с толстой книгой. Он даже не поднимает головы."
 "А в конце коридора видна свободная каюта."
@@ -794,13 +794,13 @@ goto m02_menu
 
 scene m02_menu
 menu numbered=false title="Куда сесть Эве?"
-choice "А) К рыжей девочке с саламандрой"
+choice "К рыжей девочке с саламандрой"
   set seed = seed + 24
   goto m02_a
-choice "Б) К мальчику с книгой"
+choice "К мальчику с книгой"
   set seed = seed + 31
   goto m02_b
-choice "В) В пустую каюту"
+choice "В пустую каюту"
   set seed = seed + 38
   goto m02_c
 end
@@ -809,17 +809,17 @@ scene m02_a
 bg bg04_kayuta
 hide all
 "📍 Каюта корабля"
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_angry
 "Эва заглядывает в каюту. Рыжая девочка стоит на диванчике, а по полу носится маленькая огненная ящерка."
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_light
 eva: "Давай я помогу!"
 "Эва зажигает на ладони огонёк. Саламандра замирает, заворожённая светом, и Эва осторожно берёт её в руки."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_laugh
 avrora: "Ого! Он никого к себе не подпускает! Я Аврора. А это Уголёк — гроза чайников и подушек."
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_happy
 eva: "Эва. Приятно познакомиться… и тебе, Уголёк."
 set dr = dr + 5
@@ -831,35 +831,35 @@ if dr < 0
 end
 "♥ Дружба +5 → {dr}"
 "В дверь стучат. На пороге стоит мальчик с книгой и пустой чашкой."
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_neutral
 alarih: "Кто-нибудь терял огненного ящера? Он утащил моё печенье."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_laugh
 avrora: "Уголёк! Я же просила взять только одно. Заходи, у нас ещё целая пачка."
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_smile
 alarih: "Я Аларих. Если можно, сяду подальше от его зубов."
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_happy
 eva: "А я Эва. Подвинь книгу, здесь как раз хватит места."
 goto m02_talk
 
 scene m02_b
 bg bg04_kayuta
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_neutral
 "Эва садится рядом с мальчиком. На обложке его книги — тот же символ: сова, держащая звезду."
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_shy
 eva: "Извини… это руны основателей?"
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_neutral
 alarih: "Да. Ты их знаешь?"
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 eva: "Немного. Видела этот знак в учебнике. И на печати письма."
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_smile
 alarih: "Меня зовут Аларих. Если ты читаешь руны в дороге на учёбу, мы, кажется, подружимся."
 "Следующий час они спорят о том, как правильно читается руна «рассвет»."
@@ -871,11 +871,11 @@ if zn < 0
   set zn = 0
 end
 "✦ Знания +5 → {zn}"
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_neutral
 "Из коридора в каюту заглядывает рыжая девочка. У неё на плече сидит огненная саламандра."
 avrora: "Можно к вам? Я Аврора. И этот соня со мной, его зовут Уголёк."
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_happy
 eva: "Конечно! Я Эва, а это Аларих. Мы как раз пытаемся прочитать название нашего будущего дома."
 goto m02_talk
@@ -884,25 +884,25 @@ scene m02_c
 bg bg04_kayuta
 hide all
 "📍 Пустая каюта"
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show voron road_neutral
 "Эва садится у иллюминатора. Дверь распахивается, и в каюту входит темноволосый мальчик в чёрной толстовке на молнии."
 voron: "О. Стипендиатка. Академия теперь раздаёт места за красивые глаза?"
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_serious
 eva: "Нет. За экзамены. Можешь попробовать."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show voron road_angry
 voron: "Острая. Посмотрим, надолго ли тебя хватит."
 "В дверях появляются рыжая девочка с саламандрой на плече и мальчик с книгой."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_angry
 avrora: "Эй, Ворон, твоя каюта на корме. Или ты заблудился, как в прошлый раз?"
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_serious
 alarih: "Технически он заблудился дважды."
 "Ворон фыркает и уходит, хлопнув дверью."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_laugh
 avrora: "Не обращай внимания. Я Аврора, это Аларих. Садись с нами!"
 set dr = dr + 5
@@ -915,7 +915,7 @@ end
 "♥ Дружба +5 → {dr}"
 set f_voron_conflict = 1
 "Ворон замечает печать на конверте. На секунду Эве кажется, что он сейчас извинится."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show voron road_neutral
 voron: "У нас в архиве такие письма хранят под замком. Убери, пока никто не увидел."
 
@@ -923,7 +923,7 @@ menu numbered=false title="Что ответить Ворону?"
 choice "Тихо спросить об архиве"
   set seed = seed + 811
   set f_seal = 1
-  bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+  bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
   show voron road_neutral
   voron: "В семейной книге есть точно такой оттиск."
   goto m02_talk
@@ -938,31 +938,31 @@ scene m02_talk
 bg bg04_kayuta
 hide all
 "Аврора ставит на стол чашку. Уголёк сворачивается в ней клубком, а Аларих раскрывает книгу на странице с четырьмя гербами."
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_shy
 eva: "А почему под каждым гербом форма разного цвета? Или это глупый вопрос?"
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_laugh
 avrora: "Совсем не глупый! В Академии четыре дома, и у каждого своя форма. Вот эта, белая с золотом, — у Дома Рассвета. Туда берут смелых и добрых."
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_neutral
 alarih: "А чёрную с золотом носят в Доме Полуночи. Там ценят честолюбие и выдержку. Синяя с серебром — у Прилива, туда берут самых умных. А зелёная с бронзой — у Дома Корней. Там ценят трудолюбие и заботу."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_laugh
 avrora: "В какой дом попадёшь, решает Звёздная сфера. Говорят, она видит, что у тебя внутри."
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 eva: "Как в маминой сказке! Она говорила, что в сфере видны основатели."
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_neutral
 alarih: "На гравюре их четверо. Вот Заря в белом и Полночь в чёрном. А рядом с ними основатели Прилива и Корней."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_neutral
 avrora: "За форму не переживай. После распределения всем выдадут подходящую."
-bg bg04_kayuta_left scroll=0.476 transition=fade transitionMs=650
+bg bg04_kayuta_left scroll=0.411 transition=fade transitionMs=800
 show eva road_neutral
 eva: "Даже тем, кто учится по стипендии?"
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_smile
 alarih: "Конечно. Только зимний экзамен лучше не заваливать. От него зависит, сохранишь ли стипендию."
 
@@ -973,13 +973,13 @@ alarih: "Конечно. Только зимний экзамен лучше н�
 
 
 
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_laugh
 avrora: "Зато моя бабушка Агата говорит, что Академия стоит на настоящей упавшей звезде! И что раз в сто лет, в Ночь звездопада, замок просыпается!"
-bg bg04_kayuta scroll=0.5 transition=fade transitionMs=650
+bg bg04_kayuta scroll=0.500 transition=fade transitionMs=800
 show alarih road_smile
 alarih: "Твоя бабушка историк, а не астроном."
-bg bg04_kayuta_right scroll=0.524 transition=fade transitionMs=650
+bg bg04_kayuta_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_laugh
 avrora: "Моя бабушка — легенда!"
 "За иллюминатором облака расступаются. Внизу на скале над озером вырастает замок с десятками башен."
@@ -987,10 +987,10 @@ bg bg05_vid_na_akademiyu
 hide all
 "📍 Вид на Академию с неба, закат"
 "Золотой закат отражается в озере Тихой Луны. В окнах замка одна за другой зажигаются свечи."
-bg bg05_vid_na_akademiyu_left scroll=0.476 transition=fade transitionMs=650
+bg bg05_vid_na_akademiyu_left scroll=0.411 transition=fade transitionMs=800
 show eva road_surprised
 eva: "Она… настоящая."
-bg bg05_vid_na_akademiyu_right scroll=0.524 transition=fade transitionMs=650
+bg bg05_vid_na_akademiyu_right scroll=0.589 transition=fade transitionMs=800
 show avrora road_laugh
 avrora: "Добро пожаловать домой, Эва."
 goto m03
@@ -999,24 +999,24 @@ scene m03
 bg bg06_vorota
 hide all
 "📍 Главные ворота Академии и мост"
-bg bg06_vorota_left scroll=0.476 transition=fade transitionMs=650
+bg bg06_vorota_left scroll=0.411 transition=fade transitionMs=800
 show eva road_surprised
 "Ученики идут по длинному мосту к воротам с золотой звездой. Фонари вспыхивают сами собой, когда кто-то проходит мимо."
 bg bg07_zal_tysyachi_svechey
 hide all
 "📍 Зал Тысячи свечей"
 "Под сводчатым потолком парят сотни свечей. В торцевой стене сияет огромный витраж: белая сова держит в лапах звезду."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show orion neutral
 "На возвышении стоит высокий старик с серебряной бородой."
 orion: "Добро пожаловать в Академию волшебства. Я — архимагистр Орион. Сегодня каждый из вас найдёт свой дом."
 orion: "Перед вами Звёздная сфера. Сначала она покажет вам четырёх основателей, затем вспыхнет цветом вашего дома."
 "В глубине стекла возникают четыре знакомые фигуры. Эва узнаёт их по гравюре из книги Алариха."
 "Аврору и Алариха вызывают по очереди. Оба раза сфера вспыхивает белым с золотом. Аврора машет Эве от стола Рассвета."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show lira neutral
 lira: "Эва из Верескового Дола."
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva road_scared
 "Эва подходит к постаменту. Сердце колотится так, что слышно в ушах."
 bg bg53_zvezdnaya_sfera
@@ -1024,32 +1024,32 @@ hide all
 "Под ладонью Эвы стекло теплеет. Кто-то шепчет совсем близко: «Наконец-то». Вспыхивает белый свет, и на мгновение гаснут свечи."
 "По залу проносится испуганный шёпот. Свечи загораются снова."
 bg bg07_zal_tysyachi_svechey
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show orion surprised
 orion: "Дом Рассвета. Как и ожидалось… и всё же не совсем."
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva road_scared
 eva: "Я… я что-то сделала не так?"
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show orion neutral
 orion: "Иногда важнее не то, что ты сделала, а то, что откликнулось на тебя. Садись, дитя."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show lira neutral
 lira: "Добро пожаловать в Рассвет! Возьми форму своего дома и ученический кристалл. На первом занятии научишься направлять через него свет."
 "Через несколько минут Эва возвращается из гардеробной в белой форме с золотой отделкой. Аврора уже заняла ей место рядом с Аларихом."
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Эва едва успевает сесть, как замечает на себе пристальный взгляд."
 
 
 
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "За дальним столом высокая женщина с фиолетовыми волосами не сводит с Эвы глаз."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Ты видела?! Свечи погасли! Такого не было ни разу!"
-bg bg07_zal_tysyachi_svechey scroll=0.5 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Посмотри на сферу. Помнишь, сколько человек было на гравюре?"
 hide all
@@ -1058,13 +1058,13 @@ bg bg66_art
 "Эва отнимает руку от стола и пересчитывает фигуры. Пять. Пятый поворачивается к ней, и стекло пустеет."
 
 bg bg07_zal_tysyachi_svechey
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show orion surprised
 orion: "Этого не может быть… Пятый портрет ведь закрыли."
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 eva: "Господин ректор, вы сказали «пятый портрет»? Кто там изображён?"
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 orion: "Я сказал «пятый ряд». Там ещё есть места."
 "Ректор торопливо накрывает сферу тканью. Эва понимает, что при всём зале он отвечать не станет."
@@ -1072,25 +1072,25 @@ goto m03_menu
 
 scene m03_menu
 menu numbered=false title="Что Эва сделает после распределения?"
-choice "А) Рассказать друзьям о тепле и голосе"
+choice "Рассказать друзьям о тепле и голосе"
   set seed = seed + 45
   goto m03_a
-choice "Б) Промолчать"
+choice "Промолчать"
   set seed = seed + 52
   goto m03_b
-choice "В) После ужина подойти к ректору"
+choice "После ужина подойти к ректору"
   set seed = seed + 59
   goto m03_c
 end
 
 scene m03_a
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Я насчитала в сфере пятерых. А когда коснулась стекла, кто-то прошептал: «Наконец-то»."
-bg bg07_zal_tysyachi_svechey scroll=0.5 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "В старых хрониках писали, что Звёздное сердце иногда говорит с учениками. Но это было сто лет назад…"
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Значит, у нас есть тайна! Обожаю тайны!"
 set dr = dr + 5
@@ -1105,11 +1105,11 @@ set x_five = 1
 goto m04
 
 scene m03_b
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Наверное, просто сквозняк. Пойдёмте есть."
 "Друзья переглядываются, но не спорят."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Женщина с фиолетовыми волосами что-то записывает в маленькую книжку."
 set f_selena_watch = 1
@@ -1119,16 +1119,16 @@ scene m03_c
 bg bg25_kabinet_rektora
 hide all
 "📍 Кабинет ректора, поздний вечер"
-bg bg25_kabinet_rektora_left scroll=0.476 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 "Эва поднимается по винтовой лестнице и стучит в дверь круглого кабинета. Под потолком медленно вращается карта звёзд."
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion neutral
 orion: "Входи, Эва. Я ждал, что ты придёшь."
-bg bg25_kabinet_rektora_left scroll=0.476 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Профессор, кто стоял между Зарёй и Полночью? Почему вы закрыли сферу?"
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 orion: "Я не должен был говорить о портрете при всех. Сначала посмотри на старые карты неба. На них остались знаки, которые исчезли из ваших учебников."
 "Ректор протягивает ей маленький бронзовый ключ."
@@ -1153,37 +1153,37 @@ scene m04
 bg bg14_spalnya_devochek
 hide all
 "📍 Спальня девочек в башне Рассвета, утро"
-bg bg14_spalnya_devochek_left scroll=0.476 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 "Эву будит луч солнца и возмущённый писк: Уголёк устроился на её подушке."
-bg bg14_spalnya_devochek_right scroll=0.524 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Подъём! Первый урок — светлая магия у профессора Лиры. Опоздаем — она превратит нас в подсвечники!"
-bg bg14_spalnya_devochek_left scroll=0.476 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "Она правда так может?"
-bg bg14_spalnya_devochek_right scroll=0.524 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_right scroll=0.589 transition=fade transitionMs=800
 show avrora neutral
 avrora: "Не проверяла. И не хочу."
 bg bg15_kabinet_svetloy_magii
 hide all
 "📍 Кабинет светлой магии"
 "Парты стоят полукругом. Под потолком висят светящиеся шары, на стенах — схемы созвездий. Ученики Рассвета и Полуночи занимают места."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira neutral
 "У кафедры стоит строгая женщина в белой мантии с золотом. Очки в тонкой оправе блестят."
 lira: "Доброе утро. Сегодня вы зажжёте свой первый огонёк-светлячок. Не представляйте пламя. Представьте маленькую звезду, которой доверяете."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show voron neutral
 "За соседней партой сидит Ворон, первокурсник из Полуночи. Он наклоняется к приятелю, но говорит достаточно громко для всего класса."
 voron: "Сейчас стипендиатка подожжёт тетрадь."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira neutral
 lira: "Мистер Ворон, оставьте прогнозы для метеорологов."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Помнишь, как Уголёк замер у тебя на ладони? Попробуй зажечь такой же огонёк."
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва вытягивает ладонь, закрывает глаза и вспоминает свечу в маминой комнате."
 set chance = zn
@@ -1215,13 +1215,13 @@ end
 goto m04_fail
 
 scene m04_ok
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "На ладони Эвы распускается ровный золотой огонёк. Он поднимается под потолок и кружит среди светящихся шаров."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira smile
 lira: "Превосходно. Чистый свет, без единой искры. Мисс Эва, по четвергам у меня собирается кружок «Звездочёты». Я жду вас."
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "Спасибо, профессор!"
 set zn = zn + 5
@@ -1236,36 +1236,36 @@ set f_observatory = 1
 goto m04_evening
 
 scene m04_fail
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "Огонёк вспыхивает и рассыпается снопом искр. Одна искра прыгает на мантию Ворона, и тот вскакивает, хлопая по рукаву."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show voron angry
 voron: "Я же говорил! Она опасна!"
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira surprised
 "Класс смеётся. Профессор Лира молча гасит искры взмахом руки."
 goto m04_menu
 
 scene m04_menu
 menu numbered=false title="Что сделает Эва?"
-choice "А) Попросить профессора Лиру о дополнительных занятиях"
+choice "Попросить профессора Лиру о дополнительных занятиях"
   set seed = seed + 66
   goto m04_fa
-choice "Б) Отшутиться вместе с Авророй"
+choice "Отшутиться вместе с Авророй"
   set seed = seed + 73
   goto m04_fb
-choice "В) Огрызнуться на Ворона"
+choice "Огрызнуться на Ворона"
   set seed = seed + 80
   goto m04_fc
 end
 
 scene m04_fa
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 "После урока Эва подходит к кафедре."
 eva: "Профессор, можно мне заниматься дополнительно? Я хочу научиться."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira smile
 lira: "Просить о помощи — первый признак будущего мага. По четвергам, в Обсерватории."
 set zn = zn + 5
@@ -1280,10 +1280,10 @@ set f_observatory = 1
 goto m04_evening
 
 scene m04_fb
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Зато теперь Ворон самый яркий ученик на потоке!"
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "Можно, я буду поджигать его каждый урок? Для яркости."
 "Смеются даже ученики Полуночи. Ворон краснеет до ушей."
@@ -1298,10 +1298,10 @@ end
 goto m04_evening
 
 scene m04_fc
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Если бы кто-то не болтал под руку, всё бы получилось!"
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show voron angry
 voron: "Валите всё на других, стипендиатка. Удобно."
 set f_voron_conflict = 1
@@ -1314,7 +1314,7 @@ bg bg28_art
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета, вечер"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 "В камине потрескивает огонь. Аларих пишет конспект, Аврора пытается научить Уголька приносить перо."
 alarih: "Кто хочет переписать мой конспект по истории магии? У меня лишняя копия."
@@ -1350,16 +1350,16 @@ scene m05
 bg bg11_koridor_noch
 hide all
 "📍 Коридор замка, ночь"
-bg bg11_koridor_noch_left scroll=0.476 transition=fade transitionMs=650
+bg bg11_koridor_noch_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "Эва возвращается из библиотеки после отбоя. Свечи в коридоре давно погасли, только луна светит в стрельчатые окна."
 "Вдруг стены тихо скрипят. Коридор медленно поворачивается — и там, где только что была лестница, открывается новый проход."
 show eva surprised
 eva: "Так… коридоры же не умеют поворачивать. Правда?"
-bg bg11_koridor_noch_right scroll=0.524 transition=fade transitionMs=650
+bg bg11_koridor_noch_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 "По стене бежит тонкая золотая тропка из крошечных звёздочек. В конце коридора на подоконнике сидит белая сова."
-bg bg11_koridor_noch_left scroll=0.476 transition=fade transitionMs=650
+bg bg11_koridor_noch_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Ты снова здесь… Это ты принесла мне письмо, да?"
 "Сова молча поворачивает голову. Звёздная тропка вспыхивает ярче и убегает за угол."
@@ -1367,14 +1367,14 @@ show eva serious
 eva: "Ладно. Значит, решать мне самой."
 "В окне отражаются четыре статуи из ниши напротив. Пятая фигура прикладывает палец к губам. Эва оборачивается. В нише по-прежнему четверо."
 eva: "Кого я вижу в стекле?"
-bg bg11_koridor_noch_right scroll=0.524 transition=fade transitionMs=650
+bg bg11_koridor_noch_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Того, чьё имя оставили за дверью."
 goto m05_menu
 
 scene m05_menu
 menu numbered=false title="Как поступить?"
-choice "А) Пойти за светом одной"
+choice "Пойти за светом одной"
   if l5a == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m05_menu
@@ -1382,7 +1382,7 @@ choice "А) Пойти за светом одной"
   set l5a = 1
   set seed = seed + 101
   goto m05_a
-choice "Б) Вернуться и разбудить друзей"
+choice "Вернуться и разбудить друзей"
   if l5b == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m05_menu
@@ -1390,7 +1390,7 @@ choice "Б) Вернуться и разбудить друзей"
   set l5b = 1
   set seed = seed + 108
   goto m05_b
-choice "В) Вернуться в спальню: завтра контрольная"
+choice "Вернуться в спальню: завтра контрольная"
   if l5c == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m05_menu
@@ -1405,10 +1405,10 @@ bg bg12_galereya_portretov
 hide all
 "📍 Галерея портретов, ночь"
 "Тропка приводит Эву в длинную галерею. Портреты спят в золотых рамах. Впереди мелькает огонёк фонаря."
-bg bg12_galereya_portretov_right scroll=0.524 transition=fade transitionMs=650
+bg bg12_galereya_portretov_right scroll=0.589 transition=fade transitionMs=800
 show morok neutral
 "Эва прячется за колонной. Мимо проходит высокий худой человек в тёмно-зелёной мантии. В руке у него мешочек, из которого сыплется светящаяся пыль."
-bg bg12_galereya_portretov_left scroll=0.476 transition=fade transitionMs=650
+bg bg12_galereya_portretov_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "(шёпотом) Профессор Морок?.. Что он делает ночью со звёздной пылью?"
 "Фонарь исчезает за поворотом. Тропка гаснет."
@@ -1428,13 +1428,13 @@ scene m05_b
 bg bg14_spalnya_devochek
 hide all
 "📍 Спальня девочек"
-bg bg14_spalnya_devochek_left scroll=0.476 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Аврора! Аврора, проснись! Коридор повернул!"
-bg bg14_spalnya_devochek_right scroll=0.524 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "М-м… Пусть поворачивает обратно… Что?! Коридор?! Я с тобой!"
-bg bg14_spalnya_devochek scroll=0.5 transition=fade transitionMs=650
+bg bg14_spalnya_devochek scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 "Через пять минут все трое крадутся по коридору. Аларих зевает, но книгу всё-таки прихватил с собой."
 alarih: "Если нас поймают, я скажу, что лунатик."
@@ -1445,10 +1445,10 @@ bg bg54_kamen_pyati_zvezd
 hide all
 "Тропка обрывается у старой стены. Эва зажигает огонёк, и в камне проступают пять звёзд в круге."
 bg bg11_koridor_noch
-bg bg11_koridor_noch scroll=0.5 transition=fade transitionMs=650
+bg bg11_koridor_noch scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "«Пять звёзд — одно сердце». Это руны основателей. Но основателей было четверо…"
-bg bg11_koridor_noch_right scroll=0.524 transition=fade transitionMs=650
+bg bg11_koridor_noch_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Значит, кто-то не умеет считать. Или кто-то что-то скрывает."
 set dr = dr + 5
@@ -1475,7 +1475,7 @@ scene m05_c
 bg bg14_spalnya_devochek
 hide all
 "📍 Спальня девочек"
-bg bg14_spalnya_devochek_left scroll=0.476 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 "Эва возвращается в спальню и повторяет билеты до полуночи."
 eva: "Завтра. Посмотрю завтра. Наверное…"
@@ -1494,17 +1494,17 @@ scene m06
 bg bg16_klass_zelevareniya
 hide all
 "📍 Класс зельеварения в подземелье"
-bg bg16_klass_zelevareniya_right scroll=0.524 transition=fade transitionMs=650
+bg bg16_klass_zelevareniya_right scroll=0.589 transition=fade transitionMs=800
 show morok strict
 "Каменные своды, котлы на огне, зеленоватый пар. Ученики стоят у столов. Дверь распахивается, и входит профессор Морок."
 morok: "Из моей кладовой пропала звёздная пыль. Это не ингредиент для школьных фокусов."
-bg bg16_klass_zelevareniya_left scroll=0.476 transition=fade transitionMs=650
+bg bg16_klass_zelevareniya_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "Вы думаете, это сделал кто-то из учеников?"
-bg bg16_klass_zelevareniya_right scroll=0.524 transition=fade transitionMs=650
+bg bg16_klass_zelevareniya_right scroll=0.589 transition=fade transitionMs=800
 show morok neutral
 morok: "Я думаю, что тот, кто взял пыль, не понимает, с чем играет. А теперь — «Зелье ясного взгляда». У вас час."
-bg bg16_klass_zelevareniya_right scroll=0.524 transition=fade transitionMs=650
+bg bg16_klass_zelevareniya_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "(шёпотом) Он смотрит на нас так, будто мы её съели."
 goto m06_menu
@@ -1512,7 +1512,7 @@ goto m06_menu
 scene m06_menu
 if (f_m5a == 1)
   menu numbered=false title="Что делать Эве?"
-  choice "А) После урока проследить за Мороком"
+  choice "После урока проследить за Мороком"
     if l6a == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m06_menu
@@ -1520,7 +1520,7 @@ if (f_m5a == 1)
     set l6a = 1
     set seed = seed + 122
     goto m06_a
-  choice "Б) Честно рассказать про человека с фонарём"
+  choice "Честно рассказать про человека с фонарём"
     if l6b == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m06_menu
@@ -1528,7 +1528,7 @@ if (f_m5a == 1)
     set l6b = 1
     set seed = seed + 129
     goto m06_b
-  choice "В) Сосредоточиться на зелье"
+  choice "Сосредоточиться на зелье"
     if l6c == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m06_menu
@@ -1539,7 +1539,7 @@ if (f_m5a == 1)
   end
 else
   menu numbered=false title="Что делать Эве?"
-  choice "А) После урока проследить за Мороком"
+  choice "После урока проследить за Мороком"
     if l6a == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m06_menu
@@ -1547,7 +1547,7 @@ else
     set l6a = 1
     set seed = seed + 122
     goto m06_a
-  choice "В) Сосредоточиться на зелье"
+  choice "Сосредоточиться на зелье"
     if l6c == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m06_menu
@@ -1562,7 +1562,7 @@ scene m06_a
 bg bg17_kladovaya_moroka
 hide all
 "📍 Кладовая Морока"
-bg bg17_kladovaya_moroka_left scroll=0.476 transition=fade transitionMs=650
+bg bg17_kladovaya_moroka_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "После урока Эва задерживается у двери кладовой. На полках не хватает нескольких банок. Морок выходит через заднюю дверь и спускается по узкой лестнице вниз."
 "Внизу виднеется массивная дверь, окованная железом. Голубое свечение пробивается из-под неё."
@@ -1572,10 +1572,10 @@ set f_dungeon = 1
 goto m07
 
 scene m06_b
-bg bg16_klass_zelevareniya_left scroll=0.476 transition=fade transitionMs=650
+bg bg16_klass_zelevareniya_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "Профессор… Ночью я видела человека с фонарём и мешочком пыли. В галерее портретов."
-bg bg16_klass_zelevareniya_right scroll=0.524 transition=fade transitionMs=650
+bg bg16_klass_zelevareniya_right scroll=0.589 transition=fade transitionMs=800
 show morok surprised
 "Морок медленно поворачивается. Класс замирает."
 show morok strict
@@ -1594,7 +1594,7 @@ set f_morok_step = 1
 goto m07
 
 scene m06_c
-bg bg16_klass_zelevareniya_left scroll=0.476 transition=fade transitionMs=650
+bg bg16_klass_zelevareniya_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва склоняется над котлом. Три капли росы, щепотка мяты, помешать по часовой стрелке…"
 set chance = zn
@@ -1626,7 +1626,7 @@ end
 goto m07
 
 scene m06_c_ok
-bg bg16_klass_zelevareniya_right scroll=0.524 transition=fade transitionMs=650
+bg bg16_klass_zelevareniya_right scroll=0.589 transition=fade transitionMs=800
 show morok smile
 "Зелье становится прозрачным, как родниковая вода. Морок молча ставит «отлично» и разрешает взять флакон себе."
 set potion_clear = 1
@@ -1638,23 +1638,23 @@ bg bg23_biblioteka
 hide all
 "📍 Библиотека, общий зал"
 "Стеллажи уходят под потолок, по ним скользят летающие лестницы. Лампы с зелёными абажурами отбрасывают мягкий свет."
-bg bg23_biblioteka_left scroll=0.476 transition=fade transitionMs=650
+bg bg23_biblioteka_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "На корабле в твоей книге было четыре основателя. А в сфере я насчитала пятерых. И ректор что-то сказал про закрытый портрет."
-bg bg23_biblioteka scroll=0.5 transition=fade transitionMs=650
+bg bg23_biblioteka scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "В конце каждой главы есть ссылка на «Хроники основателей». Давай сверим рисунок с оригиналом."
-bg bg23_biblioteka_left scroll=0.476 transition=fade transitionMs=650
+bg bg23_biblioteka_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Начнём с даты основания Академии. Если пятый был там с самого начала, о нём должна остаться запись."
-bg bg23_biblioteka scroll=0.5 transition=fade transitionMs=650
+bg bg23_biblioteka scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Хроники хранятся в Запретной секции. Без разрешения туда не пустят."
-bg bg23_biblioteka_right scroll=0.524 transition=fade transitionMs=650
+bg bg23_biblioteka_right scroll=0.589 transition=fade transitionMs=800
 show pero neutral
 "У кованой решётки стоит худая женщина в очках на цепочке и с пером за ухом."
 pero: "Всем что-нибудь нужно. Одним — знания, другим — приключения. Запретная секция — для разрешений, а не для приключений."
-bg bg23_biblioteka_right scroll=0.524 transition=fade transitionMs=650
+bg bg23_biblioteka_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "А можно мы не будем стоять тут до следующего семестра?"
 goto m07_menu
@@ -1662,10 +1662,10 @@ goto m07_menu
 scene m07_menu
 if (zn >= 40)
   menu numbered=false title="Как попасть к хроникам?"
-  choice "А) Попросить разрешение у профессора Лиры (нужно З ≥ 40)"
+  choice "Попросить разрешение у профессора Лиры (нужно З ≥ 40)"
     set seed = seed + 143
     goto m07_a
-  choice "Б) Пробраться ночью под «Покрывалом тени»"
+  choice "Пробраться ночью под «Покрывалом тени»"
     if l7b == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m07_menu
@@ -1673,13 +1673,13 @@ if (zn >= 40)
     set l7b = 1
     set seed = seed + 150
     goto m07_b
-  choice "В) Пойти к мастеру Бору"
+  choice "Пойти к мастеру Бору"
     set seed = seed + 157
     goto m07_c
   end
 else
   menu numbered=false title="Как попасть к хроникам?"
-  choice "Б) Пробраться ночью под «Покрывалом тени»"
+  choice "Пробраться ночью под «Покрывалом тени»"
     if l7b == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m07_menu
@@ -1687,7 +1687,7 @@ else
     set l7b = 1
     set seed = seed + 150
     goto m07_b
-  choice "В) Пойти к мастеру Бору"
+  choice "Пойти к мастеру Бору"
     set seed = seed + 157
     goto m07_c
   end
@@ -1697,19 +1697,19 @@ scene m07_a
 bg bg15_kabinet_svetloy_magii
 hide all
 "📍 Кабинет светлой магии"
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Профессор, мне нужны «Хроники основателей» для доклада."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira smile
 lira: "Для доклада? Хорошо. Ваш кристалл достаточно светлый, чтобы я вам доверяла."
 bg bg24_zapretnaya_sektsiya
 hide all
 "📍 Запретная секция"
-bg bg24_zapretnaya_sektsiya_right scroll=0.524 transition=fade transitionMs=650
+bg bg24_zapretnaya_sektsiya_right scroll=0.589 transition=fade transitionMs=800
 show pero neutral
 "Мадам Квилл недовольно открывает решётку и выдаёт тяжёлую книгу."
-bg bg24_zapretnaya_sektsiya scroll=0.5 transition=fade transitionMs=650
+bg bg24_zapretnaya_sektsiya scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "«В Ночь звездопада, раз в сто лет, Сердце должно быть зажжено вновь…»"
 set f_chronicles = 1
@@ -1729,10 +1729,10 @@ scene m07_b
 bg bg24_zapretnaya_sektsiya
 hide all
 "📍 Запретная секция, ночь"
-bg bg24_zapretnaya_sektsiya scroll=0.5 transition=fade transitionMs=650
+bg bg24_zapretnaya_sektsiya scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 "Аларих шепчет руну. Троих друзей окутывает полупрозрачная тень. Они проскальзывают сквозь решётку."
-bg bg24_zapretnaya_sektsiya_right scroll=0.524 transition=fade transitionMs=650
+bg bg24_zapretnaya_sektsiya_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "(шёпотом) Ничего не трогайте. Книги здесь кусаются."
 set chance = (zn + dr) / 2
@@ -1764,16 +1764,16 @@ end
 goto m07_b_fail
 
 scene m07_b_ok
-bg bg24_zapretnaya_sektsiya_left scroll=0.476 transition=fade transitionMs=650
+bg bg24_zapretnaya_sektsiya_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 "Эва находит «Хроники» и между страниц — пожелтевшую записку: «Пятый, чьё имя стёрто, вернётся в Ночь звездопада»."
 set f_chronicles = 1
 set f_note5 = 1
 "Под запиской проступает зеркальная строка. Аларих подносит к странице начищенную до блеска ложечку."
-bg bg24_zapretnaya_sektsiya scroll=0.5 transition=fade transitionMs=650
+bg bg24_zapretnaya_sektsiya scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "«Четверо дали форму, пятый — отказ». От чего можно отказаться, чтобы об этом написали в летописи?"
-bg bg24_zapretnaya_sektsiya_left scroll=0.476 transition=fade transitionMs=650
+bg bg24_zapretnaya_sektsiya_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "От чего-то, что очень хочется оставить себе."
 set x_refusal = 1
@@ -1789,7 +1789,7 @@ end
 goto m08
 
 scene m07_b_fail
-bg bg24_zapretnaya_sektsiya_right scroll=0.524 transition=fade transitionMs=650
+bg bg24_zapretnaya_sektsiya_right scroll=0.589 transition=fade transitionMs=800
 show pero neutral
 "В кармане Авроры просыпается Уголёк. Он чихает искрой, и тень рассеивается. Над ними нависает мадам Квилл с лампой."
 pero: "Так-так. Приключения после отбоя. Завтра — к мастеру Бору, чистить загоны."
@@ -1801,13 +1801,13 @@ scene m07_return
 bg bg33_hizhina_snaruzhi
 hide all
 "📍 Хижина Бора, утро"
-bg bg33_hizhina_snaruzhi_left scroll=0.476 transition=fade transitionMs=650
+bg bg33_hizhina_snaruzhi_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Всю неделю после занятий друзья чистят загоны у Бора. На поиски почти не остаётся времени."
-bg bg33_hizhina_snaruzhi scroll=0.5 transition=fade transitionMs=650
+bg bg33_hizhina_snaruzhi scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Мой отец узнает. Он всегда узнаёт."
-bg bg33_hizhina_snaruzhi_right scroll=0.524 transition=fade transitionMs=650
+bg bg33_hizhina_snaruzhi_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 avrora: "Зато мы теперь знаем, где живёт самый вонючий единорог академии."
 "Через неделю, ночью, коридор снова поворачивает…"
@@ -1828,36 +1828,36 @@ hide all
 bg bg34_hizhina_vnutri
 hide all
 "📍 Хижина Бора, внутри"
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show iskra neutral
 "Внутри пахнет травами. У камина на соломе лежит маленький серебристый оленёнок с повязкой на ноге."
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show bor worried
 "Над ним склонился огромный человек с рыжеватой бородой."
 bor: "Тише, тише. Искра не любит резких движений. Капкан в лесу кто-то поставил, представляете? В моём лесу!"
-bg bg34_hizhina_vnutri_left scroll=0.476 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Можно я попробую помочь?"
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show bor neutral
 bor: "Свет — хорошее лекарство, если не пытаться им командовать."
 goto m08_menu
 
 scene m08_menu
 menu numbered=false title="О чём попросить Бора?"
-choice "А) Попробовать вылечить оленёнка светом"
+choice "Попробовать вылечить оленёнка светом"
   set seed = seed + 164
   goto m08_a
-choice "Б) Расспросить о Звёздном сердце"
+choice "Расспросить о Звёздном сердце"
   set seed = seed + 171
   goto m08_b
-choice "В) Спросить о новой преподавательнице"
+choice "Спросить о новой преподавательнице"
   set seed = seed + 178
   goto m08_c
 end
 
 scene m08_a
-bg bg34_hizhina_vnutri_left scroll=0.476 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Эва опускается на колени и кладёт ладонь на повязку. Тёплый свет струится сквозь пальцы."
 set chance = zn
@@ -1889,10 +1889,10 @@ end
 goto m08_girl
 
 scene m08_a_ok
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show iskra neutral
 "Оленёнок поднимает голову, встаёт и тычется носом Эве в ладонь."
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show bor neutral
 bor: "Ну надо же! Она тебя запомнила. Теперь Искра тебя где угодно найдёт."
 set f_iskra = 1
@@ -1901,22 +1901,22 @@ bg bg72_art
 "На снятой повязке проступает нить чужих чар."
 bg bg34_hizhina_vnutri
 "На пальце Эвы остаётся тонкая фиолетовая нить. Она шевелится против ветра. Эва ослабляет свет, и узел распускается сам."
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show bor neutral
 bor: "Теперь видишь, что болело? Ты сняла чужие чары. Запомни, как держала руку."
 set f_thread = 1
 goto m08_girl
 
 scene m08_b
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show bor worried
 bor: "Сердце? Звёздное? Ох, не моё это дело… Совы зря не прилетают, вот что я скажу. Спросите у сов."
-bg bg34_hizhina_vnutri scroll=0.5 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Он только что сказал больше, чем хотел."
 set f_owl_hint = 1
 "Бор чертит на земле пять лучей и тут же стирает один сапогом."
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show bor neutral
 bor: "У озера есть дверь с таким знаком. Мы втроём её толкали до вечера. А открылась, когда я от своей свечки зажёг фонарь напарника."
 set f_bor = 1
@@ -1927,7 +1927,7 @@ bg bg34_hizhina_vnutri
 goto m08_girl
 
 scene m08_c
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show bor worried
 bor: "Профессор Селена? Вежливая. Очень вежливая. А по ночам ходит к озеру и стоит там часами. Странная."
 set f_selena_susp = 1
@@ -1937,20 +1937,20 @@ scene m08_girl
 bg bg20_oranzhereya
 hide all
 "📍 Оранжерея, после уроков"
-bg bg20_oranzhereya_right scroll=0.524 transition=fade transitionMs=650
+bg bg20_oranzhereya_right scroll=0.589 transition=fade transitionMs=800
 show lili neutral
 "Эва заходит в оранжерею за листьями мяты для зелья. Между грядок со светящимися цветами сидит маленькая девочка в зелёной форме Дома Корней и шепчет что-то росточку в горшке."
-bg bg20_oranzhereya_left scroll=0.476 transition=fade transitionMs=650
+bg bg20_oranzhereya_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Привет. Ты с ним разговариваешь?"
-bg bg20_oranzhereya_right scroll=0.524 transition=fade transitionMs=650
+bg bg20_oranzhereya_right scroll=0.589 transition=fade transitionMs=800
 show lili scared
 lili: "Ой! Я… да. Ему здесь одиноко, он ещё маленький. Я Мия. Из Корней."
-bg bg20_oranzhereya_left scroll=0.476 transition=fade transitionMs=650
+bg bg20_oranzhereya_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "Я Эва. Можно я посмотрю?"
 "Мия робко кивает. Росток под её пальцами разворачивает листок и тянется к огоньку на ладони Эвы."
-bg bg20_oranzhereya_right scroll=0.524 transition=fade transitionMs=650
+bg bg20_oranzhereya_right scroll=0.589 transition=fade transitionMs=800
 show lili happy
 lili: "Ему нравится твой свет! Он обычно никого не любит, кроме меня."
 goto m08_girl_menu
@@ -1986,32 +1986,32 @@ scene m09
 bg bg22_sovinaya_bashnya
 hide all
 "📍 Совиная башня, рассвет"
-bg bg22_sovinaya_bashnya_right scroll=0.524 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 "Жёрдочки, солома, белые перья. В арочные окна врывается ветер. На самой высокой жёрдочке сидит знакомая белая сова."
-bg bg22_sovinaya_bashnya_left scroll=0.476 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Привет. Ты ведь не обычная сова, правда?"
-bg bg22_sovinaya_bashnya_right scroll=0.524 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 "Сова раскрывает крылья. Перья вспыхивают золотом, и на полу проступает круг из звёздных знаков."
 lumen: "Меня зовут Люмен. Я говорю лишь с теми, кто слышит свет."
-bg bg22_sovinaya_bashnya_right scroll=0.524 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Она говорит! Сова говорит! Аларих, ты слышал?!"
-bg bg22_sovinaya_bashnya scroll=0.5 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya scroll=0.500 transition=fade transitionMs=800
 show alarih shy
 alarih: "Я слышу только «ух». Видимо, мне не положено."
-bg bg22_sovinaya_bashnya_right scroll=0.524 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Я свет, что падает, но пола не касается. Я цвет без краски, день среди ночи. Найди меня — найдёшь первую дверь."
-bg bg22_sovinaya_bashnya_right scroll=0.524 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Отражение луны в озере! Падает, но не касается!"
-bg bg22_sovinaya_bashnya scroll=0.5 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Свеча. Она даёт свет в ночи."
-bg bg22_sovinaya_bashnya_left scroll=0.476 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Или витраж… Свет проходит сквозь него, а цвет рождается без краски."
 if zn >= 50 || f_owl_hint == 1
@@ -2021,19 +2021,19 @@ goto m09_menu
 
 scene m09_menu
 menu numbered=false title="Какой ответ дать Люмену?"
-choice "А) Витраж в Зале Тысячи свечей"
+choice "Витраж в Зале Тысячи свечей"
   set seed = seed + 199
   goto m09_a
-choice "Б) Отражение луны в озере"
+choice "Отражение луны в озере"
   set seed = seed + 206
   goto m09_b
-choice "В) Свеча"
+choice "Свеча"
   set seed = seed + 213
   goto m09_c
 end
 
 scene m09_a
-bg bg22_sovinaya_bashnya_right scroll=0.524 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 lumen: "Ты смотришь не только на предмет, но и сквозь него. Ищи за совой со звездой."
 set f_lumen = 1
@@ -2043,26 +2043,26 @@ scene m09_b
 bg bg38_bereg_ozera
 hide all
 "📍 Берег озера, ночь"
-bg bg38_bereg_ozera_right scroll=0.524 transition=fade transitionMs=650
+bg bg38_bereg_ozera_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Ночью друзья приходят к озеру. Лунная дорожка на воде, камыши. У воды стоит высокая фигура в мантии с узором затмения."
-bg bg38_bereg_ozera_right scroll=0.524 transition=fade transitionMs=650
+bg bg38_bereg_ozera_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "(шёпотом) Это же профессор Селена… Что она шепчет над водой?"
 "Селена оборачивается. Друзья падают в камыши."
 set f_selena_susp = 1
 "Отражённая луна дрожит. На противоположном берегу мелькает серебряный рукав Селены. В воду уходит дорожка мелких огней."
-bg bg38_bereg_ozera_right scroll=0.524 transition=fade transitionMs=650
+bg bg38_bereg_ozera_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Ты нашла дорогу к озеру. А книгу ищут там, где луна проходит сквозь цветное стекло."
 set x_lake = 1
 goto m10
 
 scene m09_c
-bg bg22_sovinaya_bashnya_left scroll=0.476 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Люмен молча взмахивает крыльями и улетает в окно. Круг из знаков гаснет."
-bg bg22_sovinaya_bashnya scroll=0.5 transition=fade transitionMs=650
+bg bg22_sovinaya_bashnya scroll=0.500 transition=fade transitionMs=800
 show alarih shy
 alarih: "Кажется, свеча — неправильный ответ. Прости."
 goto m10
@@ -2071,7 +2071,7 @@ scene m10
 bg bg31_pole_aerobola
 hide all
 "📍 Поле для аэробола"
-bg bg31_pole_aerobola_left scroll=0.476 transition=fade transitionMs=650
+bg bg31_pole_aerobola_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Высокие кольца-ворота, флаги четырёх домов. Трибуны гудят. Над полем носятся игроки на мётлах."
 hide all
@@ -2083,32 +2083,32 @@ hide all
 "Метла дёргается и несётся задом наперёд. Аврора судорожно хватается за древко."
 "«Я… я контролирую ситуацию!» — кричит Аврора и пытается выровнять метлу."
 bg bg32_tribuny
-bg bg32_tribuny_left scroll=0.476 transition=fade transitionMs=650
+bg bg32_tribuny_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "Ты летишь задом наперёд!"
-bg bg32_tribuny scroll=0.5 transition=fade transitionMs=650
+bg bg32_tribuny scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Это обычно признак потери контроля."
-bg bg32_tribuny_left scroll=0.476 transition=fade transitionMs=650
+bg bg32_tribuny_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Сначала спасём Аврору. Потом найдём виновника."
 goto m10_menu
 
 scene m10_menu
 menu numbered=false title="Что делает Эва?"
-choice "А) Поймать Аврору лучом света"
+choice "Поймать Аврору лучом света"
   set seed = seed + 220
   goto m10_a
-choice "Б) Искать виновника на трибунах"
+choice "Искать виновника на трибунах"
   set seed = seed + 227
   goto m10_b
-choice "В) Следить за Вороном с палочкой"
+choice "Следить за Вороном с палочкой"
   set seed = seed + 234
   goto m10_c
 end
 
 scene m10_a
-bg bg32_tribuny_left scroll=0.476 transition=fade transitionMs=650
+bg bg32_tribuny_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Эва вскидывает руки. С ладоней срывается широкий луч и превращается в светящуюся лестницу."
 set bonus = 0
@@ -2145,7 +2145,7 @@ end
 goto m10_a_fail
 
 scene m10_a_ok
-bg bg32_tribuny_right scroll=0.524 transition=fade transitionMs=650
+bg bg32_tribuny_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 "Аврора соскальзывает по лучу прямо Эве в объятия. Трибуны взрываются аплодисментами."
 show avrora laugh
@@ -2161,7 +2161,7 @@ end
 "В расщепе рукояти Эва замечает крупинки звёздной пыли. Они выстроены ровными делениями, как на линейке."
 show avrora neutral
 avrora: "Смотри, последнее деление погасло, когда ты меня поймала."
-bg bg32_tribuny_left scroll=0.476 transition=fade transitionMs=650
+bg bg32_tribuny_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Кто-то засекал, сколько времени мне понадобится."
 set x_dust = 1
@@ -2171,17 +2171,17 @@ bg bg69_art
 goto m11
 
 scene m10_a_fail
-bg bg32_tribuny_right scroll=0.524 transition=fade transitionMs=650
+bg bg32_tribuny_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 "Вспышка ослепляет судью, и матч засчитывают Полуночи. Аврора мягко падает в страховочное облако."
 avrora: "Ну… зато я жива. И даже не помялась."
 goto m11
 
 scene m10_b
-bg bg32_tribuny_right scroll=0.524 transition=fade transitionMs=650
+bg bg32_tribuny_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Эва обводит взглядом трибуны. В ложе преподавателей профессор Селена неотрывно смотрит на метлу Авроры и беззвучно шевелит губами."
-bg bg32_tribuny_left scroll=0.476 transition=fade transitionMs=650
+bg bg32_tribuny_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "(про себя) Она… шепчет заклинание?"
 "Селена замечает взгляд Эвы и вежливо улыбается. Метла Авроры выравнивается."
@@ -2190,10 +2190,10 @@ set x_watch = 1
 goto m11
 
 scene m10_c
-bg bg32_tribuny_right scroll=0.524 transition=fade transitionMs=650
+bg bg32_tribuny_right scroll=0.589 transition=fade transitionMs=800
 show voron neutral
 "Эва смотрит на трибуну Полуночи. Ворон стоит с поднятой палочкой."
-bg bg32_tribuny_left scroll=0.476 transition=fade transitionMs=650
+bg bg32_tribuny_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Это он! Это всё он!"
 "На самом деле Ворон просто запускает в небо зелёные искры в честь своей команды."
@@ -2205,22 +2205,22 @@ music waltz loop
 bg bg08_zal_bal
 hide all
 "📍 Зал Тысячи свечей на Балу первого снега"
-bg bg08_zal_bal_left scroll=0.476 transition=fade transitionMs=650
+bg bg08_zal_bal_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "С зачарованного потолка падает снег и тает, не долетая до пола. Под потолком кружатся ледяные звёзды. Играет музыка."
-bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Эва, смотри, Аларих танцует! Ну, пытается."
-bg bg08_zal_bal scroll=0.5 transition=fade transitionMs=650
+bg bg08_zal_bal scroll=0.500 transition=fade transitionMs=800
 show alarih shy
 alarih: "Я изучаю ритм. Это научный подход."
-bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
 show voron lost
 "У дальней колонны один стоит Ворон. Он смотрит на двери, будто кого-то ждёт."
-bg bg08_zal_bal_left scroll=0.476 transition=fade transitionMs=650
+bg bg08_zal_bal_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Ты не танцуешь?"
-bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
 show voron lost
 voron: "Жду родителей. Обещали прийти на бал. Хотя, кажется, у них опять нашлось что-то важнее."
 "К окну подлетает почтовая сова. Ворон открывает раму, снимает с её лапки конверт и узнаёт отцовский герб."
@@ -2230,23 +2230,23 @@ hide all
 bg bg76_art
 "На конверте отцовским почерком выведено всего четыре слова. «Не повторяй ошибку пятого»."
 bg bg08_zal_bal
-bg bg08_zal_bal_left scroll=0.476 transition=fade transitionMs=650
+bg bg08_zal_bal_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 eva: "Пятого? Это про основателя?"
-bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
 show voron lost
 voron: "Да. В нашей семье сохранился список всех пяти основателей. Последним там стоит Нокс. Это его портрет однажды закрыли."
-bg bg08_zal_bal_left scroll=0.476 transition=fade transitionMs=650
+bg bg08_zal_bal_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 eva: "Значит, ректор тогда не оговорился. А в чём Нокс ошибся?"
-bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
 show voron lost
 voron: "Отец говорит, что он отдал то, что причиталось его детям. Подробностей мне не рассказывают."
 if f_seal == 1
-  bg bg08_zal_bal_left scroll=0.476 transition=fade transitionMs=650
+  bg bg08_zal_bal_left scroll=0.411 transition=fade transitionMs=800
   show eva neutral
   eva: "Такая же печать, как на моём письме. Вот чего ты тогда испугался на корабле."
-  bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+  bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
   show voron neutral
   voron: "Тише. У стен здесь отличная память."
 end
@@ -2255,40 +2255,40 @@ goto m11_menu
 scene m11_menu
 if (f_voron_susp == 1)
   menu numbered=false title="Что сказать Ворону?"
-  choice "А) Поговорить с ним по-доброму"
+  choice "Поговорить с ним по-доброму"
     set seed = seed + 241
     goto m11_a
-  choice "Б) Пройти мимо"
+  choice "Пройти мимо"
     set seed = seed + 248
     goto m11_b
-  choice "В) Обвинить его в саботаже матча"
+  choice "Обвинить его в саботаже матча"
     set seed = seed + 255
     goto m11_c
   end
 else
   menu numbered=false title="Что сказать Ворону?"
-  choice "А) Поговорить с ним по-доброму"
+  choice "Поговорить с ним по-доброму"
     set seed = seed + 241
     goto m11_a
-  choice "Б) Пройти мимо"
+  choice "Пройти мимо"
     set seed = seed + 248
     goto m11_b
   end
 end
 
 scene m11_a
-bg bg08_zal_bal_left scroll=0.476 transition=fade transitionMs=650
+bg bg08_zal_bal_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Знаю, каково это — ждать, что кто-то заметит, как ты стараешься. Пойдём к нам? Аврора принесла пирог."
-bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
 show voron smile
 voron: "…Только если пирог без саламандры."
 set f_sprout = 1
 voron: "Дома мне рассказывали, что Нокс мог оставить всю Академию своим детям. Представляешь, сколько поколений обижается на него за то, что он этого не сделал?"
-bg bg08_zal_bal_left scroll=0.476 transition=fade transitionMs=650
+bg bg08_zal_bal_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "А ты?"
-bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
 show voron neutral
 voron: "Я бы для начала спросил, хотят ли дети целую Академию."
 set x_history = 1
@@ -2312,10 +2312,10 @@ scene m11_b
 goto m12
 
 scene m11_c
-bg bg08_zal_bal_left scroll=0.476 transition=fade transitionMs=650
+bg bg08_zal_bal_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Это ты испортил метлу Авроры! Я видела палочку!"
-bg bg08_zal_bal_right scroll=0.524 transition=fade transitionMs=650
+bg bg08_zal_bal_right scroll=0.589 transition=fade transitionMs=800
 show voron angry
 voron: "Отлично. Просто отлично. Я запускал искры за свою команду. Но тебе же проще думать, что я злодей."
 set f_voron_enemy = 1
@@ -2328,7 +2328,7 @@ music academy loop
 bg bg18_klass_artefaktoriki
 hide all
 "📍 Класс артефакторики"
-bg bg18_klass_artefaktoriki_right scroll=0.524 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Витрины с амулетами, медные механизмы, фиолетовые шторы. После урока профессор Селена задерживает Эву."
 selena: "Мисс Эва. У вас редкий дар. Я видела, как погасли свечи на распределении."
@@ -2336,16 +2336,16 @@ bg bg55_braslet_seleny
 hide all
 "Она протягивает Эве тонкий серебряный браслет с фиолетовым камнем."
 bg bg18_klass_artefaktoriki
-bg bg18_klass_artefaktoriki_right scroll=0.524 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "Он усилит ваш свет. Считайте это подарком от того, кто в вас верит."
-bg bg18_klass_artefaktoriki_left scroll=0.476 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Я… я пока только учусь."
-bg bg18_klass_artefaktoriki scroll=0.5 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "(тихо) Любой артефакт стоит проверить. Особенно подаренный без объяснений."
-bg bg18_klass_artefaktoriki_right scroll=0.524 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "Осторожность полезна, мистер Аларих. Но не позволяйте ей стать страхом."
 hide all
@@ -2353,42 +2353,42 @@ bg bg70_art
 "Серебро холодеет. Свет кристалла утекает в две глубокие бороздки."
 bg bg18_klass_artefaktoriki
 "На внутренней стороне обруча две крошечные руны. «След». «Голод». Пока серебро рядом, ученический кристалл Эвы меркнет. Стоит отвести руку, он снова тёплый."
-bg bg18_klass_artefaktoriki_left scroll=0.476 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "А если однажды я забуду, как светить без вашей помощи?"
-bg bg18_klass_artefaktoriki_right scroll=0.524 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "Тогда я всегда буду рядом."
 goto m12_menu
 
 scene m12_menu
 menu numbered=false title="Что сделать с браслетом?"
-choice "А) Принять и носить"
+choice "Принять и носить"
   set seed = seed + 262
   goto m12_a
-choice "Б) Вежливо отказаться"
+choice "Вежливо отказаться"
   set seed = seed + 269
   goto m12_b
-choice "В) Принять и показать Алариху"
+choice "Принять и показать Алариху"
   set seed = seed + 276
   goto m12_c
 end
 
 scene m12_a
-bg bg18_klass_artefaktoriki_left scroll=0.476 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Эва надевает браслет. Камень на секунду вспыхивает и гаснет."
-bg bg18_klass_artefaktoriki_right scroll=0.524 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "Он вам идёт."
 set f_amulet_track = 1
 goto m12_letter
 
 scene m12_b
-bg bg18_klass_artefaktoriki_left scroll=0.476 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Спасибо, профессор, но я хочу научиться сама."
-bg bg18_klass_artefaktoriki_right scroll=0.524 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_right scroll=0.589 transition=fade transitionMs=800
 show selena cold
 selena: "Похвально. Посмотрим, как далеко вы зайдёте сама."
 set f_selena_cold = 1
@@ -2398,7 +2398,7 @@ scene m12_c
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 "Вечером Аларих кладёт браслет на стол и водит над ним рунным камнем."
 set mx = zn
@@ -2434,26 +2434,26 @@ end
 goto m12_c_fail
 
 scene m12_c_ok
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 "На внутренней стороне браслета проступают крошечные руны."
 alarih: "Это не руна силы. Это руна поиска. Кто носит браслет, того всегда видно."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "То есть она за тобой следит?!"
-bg bg13_gostinaya_rassveta_left scroll=0.476 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 eva: "Значит, браслет может обмануть её, если оставить его в другом месте…"
 set f_selena_exposed = 1
 set f_amulet_bait = 1
 set x_hunger = 1
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "Вторая руна — голод. Чем дольше ты носишь браслет, тем слабее собственный свет."
 goto m12_letter
 
 scene m12_c_fail
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 "Аларих долго водит камнем над браслетом, но ничего не находит."
 alarih: "Обычный браслет. Наверное, я зря волновался."
@@ -2464,13 +2464,13 @@ scene m12_letter
 bg bg14_spalnya_devochek
 hide all
 "📍 Спальня девочек, ночь"
-bg bg14_spalnya_devochek_left scroll=0.476 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 "Аврора спит, обняв Уголька. Эва сидит у окна с пером и листом пергамента."
 "«Мама, здесь всё как в твоих сказках. Лестницы ходят сами, а сова со мной разговаривает. Честно-честно…»"
 show eva sad
 eva: "(про себя) Про Селену и браслет писать не буду. Мама будет волноваться."
-bg bg14_spalnya_devochek_right scroll=0.524 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 "На подоконник опускается Люмен и терпеливо ждёт, когда письмо будет готово."
 "Из учебника выпадает записка, вложенная мамой ещё дома. «Бабушка хранила ленту из шкатулки до самого выпуска. Когда печать повернулась за тобой, я поняла, что пора передать её дальше»."
@@ -2521,7 +2521,7 @@ scene m13_lost
 bg bg07_zal_tysyachi_svechey
 hide all
 "📍 Зал Тысячи свечей, ночь"
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "Когда Эва наконец догадывается заглянуть за витраж, ниша уже пуста. Кто-то побывал здесь раньше… На полу лежит фиолетовое перо."
 set f_diary_selena = 1
@@ -2535,7 +2535,7 @@ scene m13_found
 bg bg07_zal_tysyachi_svechey
 hide all
 "📍 Зал Тысячи свечей, ночь"
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Зал пуст. Свечи спят под потолком. Лунный свет льётся сквозь витраж, и на полу лежит цветная тень совы со звездой."
 show eva neutral
@@ -2544,10 +2544,10 @@ bg bg56_dnevnik_zari
 hide all
 "Эва касается витража. Под пальцами стекло теплеет, и одна панель беззвучно отходит в сторону. В нише лежит старая книга."
 bg bg07_zal_tysyachi_svechey
-bg bg07_zal_tysyachi_svechey scroll=0.5 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Руны старше академии… Это дневник Зари — основательницы нашего дома."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Дневник основательницы между окном и стеной. Замку не помешала бы уборка!"
 if k2 == 0
@@ -2572,7 +2572,7 @@ goto m13_menu
 scene m13_menu
 if (dr >= 40 || (x_key == 1 && dr >= 35))
   menu numbered=false title="Кто будет расшифровывать дневник?"
-  choice "А) Попросить Алариха (при доверии Д ≥ 35)"
+  choice "Попросить Алариха (при доверии Д ≥ 35)"
     if l13a == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m13_menu
@@ -2580,7 +2580,7 @@ if (dr >= 40 || (x_key == 1 && dr >= 35))
     set l13a = 1
     set seed = seed + 297
     goto m13_a
-  choice "Б) Расшифровать самой"
+  choice "Расшифровать самой"
     if l13b == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m13_menu
@@ -2588,7 +2588,7 @@ if (dr >= 40 || (x_key == 1 && dr >= 35))
     set l13b = 1
     set seed = seed + 304
     goto m13_b
-  choice "В) Отнести профессору Лире"
+  choice "Отнести профессору Лире"
     if l13c == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m13_menu
@@ -2599,7 +2599,7 @@ if (dr >= 40 || (x_key == 1 && dr >= 35))
   end
 else
   menu numbered=false title="Кто будет расшифровывать дневник?"
-  choice "Б) Расшифровать самой"
+  choice "Расшифровать самой"
     if l13b == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m13_menu
@@ -2607,7 +2607,7 @@ else
     set l13b = 1
     set seed = seed + 304
     goto m13_b
-  choice "В) Отнести профессору Лире"
+  choice "Отнести профессору Лире"
     if l13c == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m13_menu
@@ -2622,13 +2622,13 @@ scene m13_a
 hide all
 bg bg19_art
 "В кабинете рун друзья накладывают схему на таблицу древних знаков."
-bg bg19_art scroll=0.5 transition=fade transitionMs=650
+bg bg19_art scroll=0.500 transition=fade transitionMs=800
 show alarih shy
 alarih: "Мне понадобится семейный рунный словарь. Отец запретил его выносить из дома… но я его всё-таки взял."
-bg bg19_art_left scroll=0.476 transition=fade transitionMs=650
+bg bg19_art_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 eva: "Ты нарушил правило? Ради нас?"
-bg bg19_art scroll=0.5 transition=fade transitionMs=650
+bg bg19_art scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Ради дневника. Ну и ради вас. Немного."
 "К утру расшифровка готова: «Путь к галерее основателей открывает совиная лестница»."
@@ -2641,7 +2641,7 @@ scene m13_b
 bg bg14_spalnya_devochek
 hide all
 "📍 Спальня девочек, ночь"
-bg bg14_spalnya_devochek_left scroll=0.476 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва сидит над дневником три ночи подряд при свете своего огонька. Руны плывут перед глазами. Аврора сопит в соседней кровати."
 show eva surprised
@@ -2679,10 +2679,10 @@ bg bg56_dnevnik_zari
 hide all
 "Эва подносит дневник к зеркалу. Руны в отражении выстраиваются ровными строчками и начинают светиться."
 bg bg14_spalnya_devochek
-bg bg14_spalnya_devochek_left scroll=0.476 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "Они написаны наоборот! «Путь к галерее основателей открывает совиная лестница»!"
-bg bg14_spalnya_devochek_right scroll=0.524 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_right scroll=0.589 transition=fade transitionMs=800
 show avrora neutral
 avrora: "(сквозь сон) Ура… совы… пять минут…"
 set f_hint = 1
@@ -2697,7 +2697,7 @@ end
 goto m14
 
 scene m13_b_fail
-bg bg14_spalnya_devochek_left scroll=0.476 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "К утру Эва разбирает только обрывки: «…лестница… путь… галерея…». Какая лестница — непонятно."
 goto m14
@@ -2706,10 +2706,10 @@ scene m13_c
 bg bg15_kabinet_svetloy_magii
 hide all
 "📍 Кабинет светлой магии"
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira surprised
 lira: "Где вы это взяли? Это бесценная реликвия! Я забираю дневник до выяснения. И чтобы ночью — никаких прогулок."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "(в коридоре) Ты просто отдала ей нашу тайну?!"
 set dr = dr - 5
@@ -2730,40 +2730,40 @@ set with_friends = 1
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета, вечер"
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 "За окном метёт снег. Аврора ходит из угла в угол. Аларих не поднимает глаз от книги."
 avrora: "Нужно рассказать Лире. Селена что-то затевает, а мы — дети! Пусть взрослые разбираются!"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "А если Лира спросит, почему мы нарушали правила? Отец узнает. Ты не знаешь, какой он."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "Ты опять думаешь только о том, что скажет твой отец!"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "А ты опять думаешь, что громко — значит правильно!"
 "Уголёк прячется под кресло. Оба смотрят на Эву."
-bg bg13_gostinaya_rassveta_left scroll=0.476 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Вы оба боитесь разного. Но если мы разойдёмся, Селена получит преимущество."
 "Из старого словаря Алариха выпадает сложенный вчетверо лист."
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Отец велел сжечь эту страницу. Я выучил её наизусть и всё равно ношу с собой. Думал, пока я знаю больше вас, вы без меня никуда не уйдёте."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora neutral
 avrora: "А я видела, как ты её прятал. Три дня ждала, что ты сам скажешь."
 avrora: "А ещё на балу я прочитала надпись на конверте Ворона. Помнишь, сова принесла ему письмо от отца? Там было: «Не повторяй ошибку пятого»."
 avrora: "Потом я увидела тот же герб на листке Алариха. Я испугалась, что ты решишь, будто они с Вороном что-то замышляют."
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "Я всё твердил, что по правилам нам нельзя читать семейные записи. Так было проще молчать."
 goto m14_menu
 
 scene m14_menu
 menu numbered=false title="Что сделает Эва?"
-choice "А) Поддержать Аврору"
+choice "Поддержать Аврору"
   if l14a == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m14_menu
@@ -2771,7 +2771,7 @@ choice "А) Поддержать Аврору"
   set l14a = 1
   set seed = seed + 318
   goto m14_a
-choice "Б) Поддержать Алариха"
+choice "Поддержать Алариха"
   if l14b == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m14_menu
@@ -2779,7 +2779,7 @@ choice "Б) Поддержать Алариха"
   set l14b = 1
   set seed = seed + 325
   goto m14_b
-choice "В) Выслушать обоих"
+choice "Выслушать обоих"
   if l14c == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m14_menu
@@ -2790,14 +2790,14 @@ choice "В) Выслушать обоих"
 end
 
 scene m14_a
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora neutral
 avrora: "Спасибо, что ты за меня. Тогда я сама пойду к учителям. В башню идите без меня."
 set aurora_off = 1
 goto m15
 
 scene m14_b
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "Если ты согласна, я останусь проверять словарь. На лестницах придётся обойтись без меня."
 set alarich_off = 1
@@ -2817,17 +2817,17 @@ end
 goto m14_c_ok
 
 scene m14_c_ok
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 "Аврора фыркает, потом смеётся. Аларих закрывает книгу."
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Ладно. Пойдём вместе. Но если нас поймают — я лунатик."
 
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 avrora: "Когда мне страшно, я шучу. Если вы перестанете смеяться, зачем я вам вообще нужна?"
-bg bg13_gostinaya_rassveta_left scroll=0.476 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Вчера ты сидела со мной на лестнице до рассвета. Ни одной шутки. А я впервые за неделю уснула."
 "Аларих кладёт лист на стол. На этот раз прямо посередине."
@@ -2858,16 +2858,16 @@ bg bg09_art
 bg bg10_labirint_lestnits
 hide all
 "📍 Холл с парящими лестницами, ночь"
-bg bg10_labirint_lestnits_left scroll=0.476 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Лестницы медленно плывут в лунном свете. Впереди замирают три: на перилах первой вырезаны совы, второй — солнца, третьей — луны."
-bg bg10_labirint_lestnits scroll=0.5 transition=fade transitionMs=650
+bg bg10_labirint_lestnits scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Символы — указатели. Вопрос, куда."
-bg bg10_labirint_lestnits_left scroll=0.476 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "В дневнике было… совиная лестница. Кажется."
-bg bg10_labirint_lestnits_right scroll=0.524 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 "Из темноты беззвучно выплывает Люмен и садится на перила."
 lumen: "Память — карта, если не забыть её прочитать."
@@ -2875,10 +2875,10 @@ if f_hint == 1
   "💡 Эва помнит подсказку из дневника: «иди по совиной лестнице»."
 end
 "На каждой ступени проступает маленькая Эва. Одна уезжает с корабля домой, вторая проходит мимо друзей, третья так и не распечатывает конверт."
-bg bg10_labirint_lestnits_left scroll=0.476 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Я ведь этого не делала."
-bg bg10_labirint_lestnits_right scroll=0.524 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Лестницы помнят и те шаги, которые ты не сделала."
 if l15b == 1 -> m15_menu
@@ -2930,10 +2930,10 @@ end
 
 scene m15_menu
 menu numbered=false title="Какую лестницу выбрать?"
-choice "А) Совиную"
+choice "Совиную"
   set seed = seed + 339
   goto m15_a
-choice "Б) Солнечную"
+choice "Солнечную"
   if l15b == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m15_menu
@@ -2941,35 +2941,35 @@ choice "Б) Солнечную"
   set l15b = 1
   set seed = seed + 346
   goto m15_b
-choice "В) Лунную"
+choice "Лунную"
   set seed = seed + 353
   goto m15_c
 end
 
 scene m15_a
-bg bg10_labirint_lestnits_left scroll=0.476 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Эва ставит ногу на первую ступеньку. Совиная лестница вздрагивает, будто просыпается, и мягко подхватывает героев."
-bg bg10_labirint_lestnits_right scroll=0.524 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 "Ступени плывут вверх, мимо спящих этажей, мимо окон, за которыми кружится снег. Люмен летит рядом, почти касаясь крылом перил."
-bg bg10_labirint_lestnits_right scroll=0.524 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Ух ты-ы-ы! Почему нам не дают кататься на ней днём?!"
-bg bg10_labirint_lestnits scroll=0.5 transition=fade transitionMs=650
+bg bg10_labirint_lestnits scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Потому что днём она отвозит учеников на уроки. Ночью — туда, куда им нужно на самом деле."
 "Лестница останавливается у тяжёлой двери с вырезанной звездой. Северная башня."
 goto m16
 
 scene m15_b
-bg bg10_labirint_lestnits_left scroll=0.476 transition=fade transitionMs=650
+bg bg10_labirint_lestnits_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "Солнечная лестница вздрагивает, разворачивается — и стремительно несёт героев вниз."
 bg bg07_zal_tysyachi_svechey
 hide all
 "📍 Зал Тысячи свечей, ночь"
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show lira surprised
 "Лестница останавливается прямо перед профессором Лирой с фонарём в руке."
 lira: "Три ученика Рассвета после полуночи. Объяснитесь. Нет, не объясняйтесь. Минус двадцать баллов и замечание."
@@ -2983,7 +2983,7 @@ scene m15_c
 bg bg39_zimniy_sad
 hide all
 "📍 Зимний сад"
-bg bg39_zimniy_sad_left scroll=0.476 transition=fade transitionMs=650
+bg bg39_zimniy_sad_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Лунная лестница уводит в зимний сад под стеклянным куполом. Здесь красиво и тихо, но выход в башню — через весь замок."
 "Когда герои добираются до Северной башни, на снегу у входа уже видны чужие следы."
@@ -3029,7 +3029,7 @@ goto m16_menu
 
 scene m16_menu
 menu numbered=false title="Кого выслушать?"
-choice "А) Осторожно снять краску с пятого портрета"
+choice "Осторожно снять краску с пятого портрета"
   if l16a == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m16_menu
@@ -3037,7 +3037,7 @@ choice "А) Осторожно снять краску с пятого порт�
   set l16a = 1
   set seed = seed + 360
   goto m16_a
-choice "Б) Выслушать Полночь"
+choice "Выслушать Полночь"
   if l16b == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m16_menu
@@ -3045,7 +3045,7 @@ choice "Б) Выслушать Полночь"
   set l16b = 1
   set seed = seed + 367
   goto m16_b
-choice "В) Уйти: в коридоре слышны шаги"
+choice "Уйти: в коридоре слышны шаги"
   if l16c == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m16_menu
@@ -3106,7 +3106,7 @@ bg bg58_portret_polnoch
 hide all
 "Полночь: «Вот. Подземелье под озером, все ходы и двери. Учитесь, пока я добрый.»"
 bg bg41_galereya_osnovateley
-bg bg41_galereya_osnovateley scroll=0.5 transition=fade transitionMs=650
+bg bg41_galereya_osnovateley scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 "Из рамы на пол падает карта. Аларих разворачивает её — линии светятся."
 set f_map = 1
@@ -3143,19 +3143,19 @@ set seen_father = 1
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета, утро"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 "За завтраком к Алариху подлетает строгая серая сова и роняет конверт с печатью Магического совета. Аларих читает и бледнеет."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Что там? Тебя что, повысили до министра?"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Отец пишет: «Надеюсь, ты не тратишь время на глупости и сомнительную компанию»."
-bg bg13_gostinaya_rassveta_left scroll=0.476 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Сомнительная компания — это мы?"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih shy
 alarih: "Похоже на то."
 goto m16_father_menu
@@ -3190,21 +3190,21 @@ scene m17
 bg bg42_vhod_v_podzemele
 hide all
 "📍 Коридор у входа в подземелье"
-bg bg42_vhod_v_podzemele_left scroll=0.476 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "На каменных ступенях блестят крупинки звёздной пыли. Следы ведут к окованной двери."
-bg bg42_vhod_v_podzemele_right scroll=0.524 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "Морок. Ночью с фонарём, пыль, подземелье — всё сходится!"
-bg bg42_vhod_v_podzemele scroll=0.5 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Слишком хорошо сходится. Это не доказательство."
-bg bg42_vhod_v_podzemele_right scroll=0.524 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele_right scroll=0.589 transition=fade transitionMs=800
 show morok strict
 "За спиной раздаются шаги. Из темноты выходит профессор Морок."
 morok: "Как трогательно. Ученики научились шептаться у моей двери."
 "Дорожка пыли у порога раздваивается. Одна половина уходит под дверь, другая ползёт вверх по трещине в кладке. Где оседает пыль, там смыкаются края камня."
-bg bg42_vhod_v_podzemele scroll=0.5 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "Если он всё забирает, зачем возвращать половину в стену?"
 goto m17_menu
@@ -3212,7 +3212,7 @@ goto m17_menu
 scene m17_menu
 if (f_morok_step >= 1 || dr >= 50)
   menu numbered=false title="Как поступить?"
-  choice "А) Пойти к ректору и обвинить Морока"
+  choice "Пойти к ректору и обвинить Морока"
     if l17a == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m17_menu
@@ -3220,16 +3220,16 @@ if (f_morok_step >= 1 || dr >= 50)
     set l17a = 1
     set seed = seed + 395
     goto m17_a
-  choice "Б) Проследить, куда он пойдёт"
+  choice "Проследить, куда он пойдёт"
     set seed = seed + 402
     goto m17_b
-  choice "В) Поговорить с ним прямо"
+  choice "Поговорить с ним прямо"
     set seed = seed + 409
     goto m17_c
   end
 else
   menu numbered=false title="Как поступить?"
-  choice "А) Пойти к ректору и обвинить Морока"
+  choice "Пойти к ректору и обвинить Морока"
     if l17a == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m17_menu
@@ -3237,7 +3237,7 @@ else
     set l17a = 1
     set seed = seed + 395
     goto m17_a
-  choice "Б) Проследить, куда он пойдёт"
+  choice "Проследить, куда он пойдёт"
     set seed = seed + 402
     goto m17_b
   end
@@ -3247,12 +3247,12 @@ scene m17_a
 bg bg25_kabinet_rektora
 hide all
 "📍 Кабинет ректора"
-bg bg25_kabinet_rektora_left scroll=0.476 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Профессор Орион, мы думаем, что профессор Морок крадёт звёздную пыль!"
 set x_blocked = 1
 set f_morok_trust = 0
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 "Ректор долго молчит."
 orion: "Профессор Морок действует по моему поручению. Обвинять человека без доказательств — тяжёлый поступок, Эва. Подумайте ещё."
@@ -3271,17 +3271,17 @@ if remarks >= 3 -> k6
 goto m16
 
 scene m17_b
-bg bg42_vhod_v_podzemele_right scroll=0.524 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele_right scroll=0.589 transition=fade transitionMs=800
 show morok surprised
 "Морок отпирает дверь и спускается. Друзья крадутся следом… и упираются прямо в него."
 morok: "Плохо крадётесь. Раз уж пришли — идите за мной."
 goto m18
 
 scene m17_c
-bg bg42_vhod_v_podzemele_left scroll=0.476 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 eva: "Профессор, мы видели вас ночью со звёздной пылью. Мы не хотим вас обвинять. Мы хотим понять."
-bg bg42_vhod_v_podzemele_right scroll=0.524 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele_right scroll=0.589 transition=fade transitionMs=800
 show morok neutral
 morok: "Хм. Честность. Редкое качество. Идите за мной."
 if x_blocked == 0
@@ -3302,20 +3302,20 @@ scene m18
 bg bg91_cellar
 hide all
 "📍 Тайная комната в подземелье"
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok neutral
 "Морок ставит фонарь рядом с колбой. Звёздная пыль в ней мерцает и гаснет на глазах."
 morok: "Под академией есть Сердце. Оно слабеет. Я трачу пыль, чтобы оно не погасло до Ночи звездопада."
-bg bg91_cellar_left scroll=0.476 transition=fade transitionMs=650
+bg bg91_cellar_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 eva: "Значит, это не вы её крадёте…"
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok strict
 morok: "Её крадёт кто-то ещё. Тот, кто думает, что сможет Сердцем управлять."
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "Можно было начать с этого, а не ловить детей в подземельях."
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok smile
 morok: "Можно было не лазить по подземельям."
 morok: "Я брал пыль без записи. Часть шла в колбу, остальное — в трещины печати. Этого хватало до прошлой весны."
@@ -3324,7 +3324,7 @@ bg journals
 "Морок кладёт рядом два журнала, открытых на одной и той же неделе. Красная линия в верхнем журнале показывает баллы за личное первенство. Золотая в нижнем — сколько света осталось в Сердце."
 "Эва сверяет даты. В день, когда ученики поставили рекорд, света в Сердце стало вдвое меньше."
 bg bg91_cellar
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok strict
 morok: "С тех пор как за подсказку стали снимать очки, в классе стоит идеальная тишина. И каждую неделю мне нужна лишняя ложка пыли."
 menu numbered=false title="Как отнестись к двум журналам?"
@@ -3339,7 +3339,7 @@ choice "Поделиться выводом с друзьями"
     set dr = 0
   end
   "Дружба +5 → {dr}"
-  bg bg91_cellar_left scroll=0.476 transition=fade transitionMs=650
+  bg bg91_cellar_left scroll=0.411 transition=fade transitionMs=800
   show eva neutral
   eva: "Когда мы перестали помогать, свет начал гаснуть."
   goto m18_menu
@@ -3358,19 +3358,19 @@ end
 
 scene m18_menu
 menu numbered=false title="Сколько рассказать Мороку?"
-choice "А) Рассказать всё: про браслет, дневник и Селену"
+choice "Рассказать всё: про браслет, дневник и Селену"
   set seed = seed + 416
   goto m18_a
-choice "Б) Рассказать только часть"
+choice "Рассказать только часть"
   set seed = seed + 423
   goto m18_b
-choice "В) Сказать: «Мы просто гуляли»"
+choice "Сказать: «Мы просто гуляли»"
   set seed = seed + 430
   goto m18_c
 end
 
 scene m18_a
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok neutral
 if x_blocked == 0
   morok: "За честность я отвечу честностью. Больше у меня ничего не осталось."
@@ -3386,33 +3386,33 @@ end
 goto m19
 
 scene m18_b
-bg bg91_cellar_left scroll=0.476 transition=fade transitionMs=650
+bg bg91_cellar_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Мы видели, как кто-то ходит к озеру по ночам. И нашли старый дневник. Больше ничего."
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok strict
 "Морок долго смотрит на неё поверх колбы. Пыль внутри тихо гаснет."
 morok: "Вы что-то недоговариваете. Это заметно — у вас уши краснеют, мисс Эва."
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "(шёпотом) Правда краснеют."
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok neutral
 morok: "Ладно. Я не буду тянуть из вас правду клещами. Если понадобится помощь — позовёте. Но не тяните слишком долго."
 set f_morok_part = 1
 goto m19
 
 scene m18_c
-bg bg91_cellar_left scroll=0.476 transition=fade transitionMs=650
+bg bg91_cellar_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Мы… просто гуляли."
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok strict
 morok: "Гуляли. В подземелье. В полночь. Мимо трёх запертых дверей."
-bg bg91_cellar scroll=0.5 transition=fade transitionMs=650
+bg bg91_cellar scroll=0.500 transition=fade transitionMs=800
 show alarih shy
 alarih: "Мы очень любим гулять."
-bg bg91_cellar_right scroll=0.524 transition=fade transitionMs=650
+bg bg91_cellar_right scroll=0.589 transition=fade transitionMs=800
 show morok strict
 morok: "Спать. Немедленно. Минус пятнадцать баллов Рассвету. И если я ещё раз увижу вас здесь — будете чистить котлы до конца года."
 "Друзья поднимаются по лестнице. За спиной Морок что-то бормочет и снова склоняется над гаснущей колбой."
@@ -3430,28 +3430,28 @@ scene m19
 bg bg23_biblioteka
 hide all
 "📍 Библиотека перед экзаменами"
-bg bg23_biblioteka_left scroll=0.476 transition=fade transitionMs=650
+bg bg23_biblioteka_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "До экзаменов неделя. Эва смотрит на свой кристалл — он едва светится."
 show eva sad
 eva: "Если провалю, стипендии не будет. И меня отправят домой."
-bg bg23_biblioteka scroll=0.5 transition=fade transitionMs=650
+bg bg23_biblioteka scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Тогда готовимся. По плану. У меня есть расписание на каждый день."
-bg bg23_biblioteka_right scroll=0.524 transition=fade transitionMs=650
+bg bg23_biblioteka_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "А я могу погонять тебя по заклинаниям. На практике всё запоминается лучше!"
 goto m19_menu
 
 scene m19_menu
 menu numbered=false title="Как готовиться к экзаменам?"
-choice "А) Заниматься в библиотеке с Аларихом"
+choice "Заниматься в библиотеке с Аларихом"
   set seed = seed + 437
   goto m19_a
-choice "Б) Тренировать заклинания с Авророй"
+choice "Тренировать заклинания с Авророй"
   set seed = seed + 444
   goto m19_b
-choice "В) Забросить учёбу ради расследования"
+choice "Забросить учёбу ради расследования"
   set seed = seed + 451
   goto m19_c
 end
@@ -3460,19 +3460,19 @@ scene m19_a
 bg bg23_biblioteka
 hide all
 "📍 Библиотека, подготовка к экзаменам"
-bg bg23_biblioteka_right scroll=0.524 transition=fade transitionMs=650
+bg bg23_biblioteka_right scroll=0.589 transition=fade transitionMs=800
 show pero smile
 "Каждый день после уроков Эва и Аларих занимают стол у окна. К концу недели мадам Квилл уже сама оставляет для них стопку задачников."
-bg bg23_biblioteka scroll=0.5 transition=fade transitionMs=650
+bg bg23_biblioteka scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Повтори: какие три правила светлой магии?"
-bg bg23_biblioteka_left scroll=0.476 transition=fade transitionMs=650
+bg bg23_biblioteka_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Не командовать светом. Не бояться света. Делиться светом."
-bg bg23_biblioteka scroll=0.5 transition=fade transitionMs=650
+bg bg23_biblioteka scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Идеально. А теперь ещё сорок восемь вопросов."
-bg bg23_biblioteka_left scroll=0.476 transition=fade transitionMs=650
+bg bg23_biblioteka_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 "На пятый день Аларих засыпает лицом в учебнике. Эва укрывает его своим плащом и продолжает читать."
 set zn = zn + 15
@@ -3497,18 +3497,18 @@ scene m19_b
 bg bg29_dvor_zima
 hide all
 "📍 Внутренний двор зимой"
-bg bg29_dvor_zima_right scroll=0.524 transition=fade transitionMs=650
+bg bg29_dvor_zima_right scroll=0.589 transition=fade transitionMs=800
 show avrora snow_laugh
 "Девочки тренируются среди сугробов. Огоньки Эвы кружат вместе с искрами Авроры, и снег вокруг тает кругами."
 show avrora snow_laugh
 avrora: "Не думай о книжке! Думай о том, что хочешь показать. Свет — это как смех: если думать, как смеяться, не получится."
-bg bg29_dvor_zima_left scroll=0.476 transition=fade transitionMs=650
+bg bg29_dvor_zima_left scroll=0.411 transition=fade transitionMs=800
 show eva snow_scared
 eva: "А если я опять рассыплюсь искрами?"
-bg bg29_dvor_zima_right scroll=0.524 transition=fade transitionMs=650
+bg bg29_dvor_zima_right scroll=0.589 transition=fade transitionMs=800
 show avrora snow_laugh
 avrora: "Тогда мы сделаем из искр снеговика. Огненного. Пробуй!"
-bg bg29_dvor_zima_left scroll=0.476 transition=fade transitionMs=650
+bg bg29_dvor_zima_left scroll=0.411 transition=fade transitionMs=800
 show eva snow_happy
 "Огонёк Эвы послушно взлетает и выписывает в воздухе сову. Аврора визжит от восторга."
 set zn = zn + 10
@@ -3533,7 +3533,7 @@ scene m19_c
 bg bg38_bereg_ozera
 hide all
 "📍 Берег озера, ночь"
-bg bg38_bereg_ozera_left scroll=0.476 transition=fade transitionMs=650
+bg bg38_bereg_ozera_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва одна обходит берег и находит под корнями старой ивы каменные ступени, уходящие под воду."
 set zn = zn - 10
@@ -3551,7 +3551,7 @@ scene m19_exam
 bg bg15_kabinet_svetloy_magii
 hide all
 "📍 Экзамен по светлой магии"
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira neutral
 lira: "Мисс Эва. Создайте три огонька и заставьте их сложиться в созвездие."
 set chance = zn
@@ -3583,10 +3583,10 @@ end
 goto m19_exam_fail
 
 scene m19_exam_ok
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Огоньки складываются в Сову. Ученический кристалл вспыхивает ярким золотом."
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira smile
 lira: "Отлично. Я в вас не сомневалась."
 set zn = zn + 10
@@ -3600,14 +3600,14 @@ end
 "За тремя огоньками Эвы вспыхивает четвёртый. Он дрожит в такт огоньку на кончике палочки Лиры. Там, где лучи пересекаются, возникает пятая точка."
 show lira neutral
 lira: "Я всего лишь хотела подсветить тебе стол."
-bg bg15_kabinet_svetloy_magii_left scroll=0.476 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Можно я нарисую в ответе и вашу руку?"
 set x_point = 1
 goto m19_end
 
 scene m19_exam_fail
-bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
 show lira surprised
 "Огоньки рассыпаются. Лира качает головой."
 lira: "Мисс Эва, ваша стипендия под угрозой. Мне жаль."
@@ -3620,7 +3620,7 @@ if zn < 0
 end
 "✦ Знания -5 → {zn}"
 if dr >= 50
-  bg bg15_kabinet_svetloy_magii_right scroll=0.524 transition=fade transitionMs=650
+  bg bg15_kabinet_svetloy_magii_right scroll=0.589 transition=fade transitionMs=800
   show avrora laugh
   "Вечером Аврора и Аларих находят Эву в гостиной и до ночи не дают ей грустить."
   avrora: "Одна оценка — это не вся ты. Завтра будем учиться вместе."
@@ -3645,25 +3645,25 @@ scene m20
 bg bg29_dvor_zima
 hide all
 "📍 Внутренний двор зимой"
-bg bg29_dvor_zima_left scroll=0.476 transition=fade transitionMs=650
+bg bg29_dvor_zima_left scroll=0.411 transition=fade transitionMs=800
 show eva snow_sad
 "Каникулы. Ученики разъезжаются по домам. Эва смотрит, как отплывает «Альбатрос»."
 show eva snow_sad
 eva: "Дорога домой слишком дорогая. Ничего. Напишу маме длинное письмо."
-bg bg29_dvor_zima_right scroll=0.524 transition=fade transitionMs=650
+bg bg29_dvor_zima_right scroll=0.589 transition=fade transitionMs=800
 show avrora snow_laugh
 avrora: "Эй! А поехали ко мне? У нас пятеро детей, шестую никто и не заметит!"
 goto m20_menu
 
 scene m20_menu
 menu numbered=false title="Где Эва проведёт каникулы?"
-choice "А) Поехать в гости к Авроре"
+choice "Поехать в гости к Авроре"
   set seed = seed + 458
   goto m20_a
-choice "Б) Остаться в академии"
+choice "Остаться в академии"
   set seed = seed + 465
   goto m20_b
-choice "В) Помогать мастеру Бору в лесу"
+choice "Помогать мастеру Бору в лесу"
   set seed = seed + 472
   goto m20_c
 end
@@ -3672,15 +3672,15 @@ scene m20_a
 bg bg40_dom_avrory
 hide all
 "📍 Дом Авроры"
-bg bg40_dom_avrory_left scroll=0.476 transition=fade transitionMs=650
+bg bg40_dom_avrory_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Шумная гостиная, ёлка со звёздами, носки на камине, повсюду младшие братья и сёстры."
-bg bg40_dom_avrory_right scroll=0.524 transition=fade transitionMs=650
+bg bg40_dom_avrory_right scroll=0.589 transition=fade transitionMs=800
 show agata neutral
 "У камина в кресле сидит бабушка Агата с толстой книгой."
 agata: "Значит, ты та самая девочка, от которой погасли свечи? Садись. Расскажу то, чего нет в учебниках."
 agata: "Основателей было пятеро. Пятый, Нокс, исчез, и его имя перестали произносить. А Ночь звездопада наступит в первое полнолуние весны."
-bg bg40_dom_avrory_left scroll=0.476 transition=fade transitionMs=650
+bg bg40_dom_avrory_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 eva: "Через три месяца…"
 set dr = dr + 10
@@ -3696,7 +3696,7 @@ hide all
 bg agataSketch
 "Агата раскрывает альбом с зарисовками из старой галереи. На пожелтевшем листе Нокс протягивает ладонь к звезде."
 bg bg40_dom_avrory
-bg bg40_dom_avrory_right scroll=0.524 transition=fade transitionMs=650
+bg bg40_dom_avrory_right scroll=0.589 transition=fade transitionMs=800
 show agata neutral
 agata: "Оригинал я видела ещё до того, как его закрасили. У остальных в руках посохи. А у него?"
 set x_legend = 1
@@ -3707,36 +3707,36 @@ scene m20_b
 bg bg92_winter_hall
 hide all
 "📍 Пустой Зал Тысячи свечей"
-bg bg92_winter_hall_right scroll=0.524 transition=fade transitionMs=650
+bg bg92_winter_hall_right scroll=0.589 transition=fade transitionMs=800
 show voron lost
 "Замок звучит иначе, когда все разъехались. За пустым столом сидит Ворон и ковыряет пирог."
-bg bg92_winter_hall_left scroll=0.476 transition=fade transitionMs=650
+bg bg92_winter_hall_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Тебя тоже не забрали?"
 if x_distrust == 0 && f_sprout == 1 && f_voron_enemy == 0
   goto m20_b_ally
 end
-bg bg92_winter_hall_right scroll=0.524 transition=fade transitionMs=650
+bg bg92_winter_hall_right scroll=0.589 transition=fade transitionMs=800
 show voron neutral
 "Ворон молча уходит. Позже Эва видит, как он несёт мешочек к кабинету Селены."
 goto m20_back
 
 scene m20_b_ally
-bg bg92_winter_hall_right scroll=0.524 transition=fade transitionMs=650
+bg bg92_winter_hall_right scroll=0.589 transition=fade transitionMs=800
 show voron lost
 voron: "Не забрали. Слушай… Селена просит меня носить ей что-то из кладовой Морока. Я думал, это для уроков. Теперь не уверен."
-bg bg92_winter_hall_left scroll=0.476 transition=fade transitionMs=650
+bg bg92_winter_hall_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 eva: "Тогда давай выясним вместе."
 set f_voron_ally = 1
 "🤝 Ворон — союзник."
-bg bg92_winter_hall_right scroll=0.524 transition=fade transitionMs=650
+bg bg92_winter_hall_right scroll=0.589 transition=fade transitionMs=800
 show voron neutral
 voron: "Селена просила записывать, рядом с кем твой камень горит ярче. Я три недели писал ей одно и то же имя."
-bg bg92_winter_hall_left scroll=0.476 transition=fade transitionMs=650
+bg bg92_winter_hall_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Чьё?"
-bg bg92_winter_hall_right scroll=0.524 transition=fade transitionMs=650
+bg bg92_winter_hall_right scroll=0.589 transition=fade transitionMs=800
 show voron neutral
 voron: "Своё. Не очень хотелось сдавать твоих друзей."
 set x_witness = 1
@@ -3747,21 +3747,21 @@ scene m20_c
 bg bg34_hizhina_vnutri
 hide all
 "📍 Хижина Бора"
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show iskra neutral
 "Эва помогает Бору кормить зверей. Оленёнок Искра подрос и ходит за ней по пятам."
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show bor neutral
 bor: "Иногда достаточно просто не бросать кого-то. Звери это помнят. И совы тоже."
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 "На окно садится Люмен и долго смотрит на Эву."
 set f_lumen = 1
 lumen: "Отклик, подойди ближе."
-bg bg34_hizhina_vnutri_left scroll=0.476 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Это ты меня так назвал?"
-bg bg34_hizhina_vnutri_right scroll=0.524 transition=fade transitionMs=650
+bg bg34_hizhina_vnutri_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Ты слышишь чужой свет и отвечаешь ему. У старых мастеров для этого было отдельное слово."
 set x_echo = 1
@@ -3783,15 +3783,15 @@ end
 bg bg30_dvor_vesna
 hide all
 "📍 Внутренний двор, первый день весны"
-bg bg30_dvor_vesna_right scroll=0.524 transition=fade transitionMs=650
+bg bg30_dvor_vesna_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 "Снег тает, во дворе пахнет мокрой землёй. «Альбатрос» привозит учеников обратно. Аврора первой спрыгивает с трапа."
 show avrora laugh
 avrora: "Эва! Бабушка передала тебе пирог! Он немного поджарен. Уголёк тоже передал привет."
-bg bg30_dvor_vesna scroll=0.5 transition=fade transitionMs=650
+bg bg30_dvor_vesna scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "(подходит с книгой) До Ночи звездопада осталось меньше месяца. Я посчитал. Трижды."
-bg bg30_dvor_vesna_left scroll=0.476 transition=fade transitionMs=650
+bg bg30_dvor_vesna_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Значит, времени на ошибки больше нет."
 goto m20_back_menu
@@ -3827,41 +3827,41 @@ scene m21
 bg bg07_zal_tysyachi_svechey
 hide all
 "📍 Зал Тысячи свечей, завтрак"
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 "Весеннее утро. Свечи под потолком горят бледно — днём им скучно. Ученики шумно завтракают."
 "За столом Дома Корней пустует одно место. Две девочки в зелёной форме перешёптываются и озираются на двери."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Эва… где Мия? Она никогда не пропускает завтрак. Никогда! Она даже Угольку всегда оставляет корочку."
 bg bg60_lili_risunok
 hide all
 "Эва подходит к столу Корней. На месте Мии лежит недорисованный рисунок дерева и опрокинутый горшочек с ростком."
 bg bg07_zal_tysyachi_svechey
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "Её рисунок… и росток. Она бы его так не оставила."
-bg bg07_zal_tysyachi_svechey scroll=0.5 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 "Аларих возвращается от девочек из Корней."
 alarih: "Они говорят, вчера вечером профессор Селена попросила Мию отнести письмо мастеру Бору. Через Лунный лес. На закате."
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "Зачем отправлять первокурсницу одну в лес на ночь глядя?"
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "А Бор вчера весь вечер был в теплицах, я сама видела! Значит, письмо он так и не получил!"
 if f_voron_ally == 1
-  bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+  bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
   show voron neutral
   "Он подходит к столу Рассвета, не обращая внимания на удивлённые взгляды."
   voron: "Потому что, пока все ищут Мию в лесу, никто не смотрит на озеро. Селена вчера спрашивала у меня, когда учителя дежурят у подземелья."
-  bg bg07_zal_tysyachi_svechey scroll=0.5 transition=fade transitionMs=650
+  bg bg07_zal_tysyachi_svechey scroll=0.500 transition=fade transitionMs=800
   show alarih serious
   alarih: "Она отвлекает учителей. До Ночи звездопада — три дня."
 end
 "Листья ростка поворачиваются к озеру, хотя окно на другой стороне. Их тени ложатся на рисунок Мии. Несколько зелёных жилок соединяют дорожки в карту."
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Вот она, старая ива. Мия обвела её трижды."
 hide all
@@ -3885,7 +3885,7 @@ choice "Доверить поиски Алариху"
   set seed = seed + 818
   if zn >= 50
     set x_leaf = 1
-    bg bg07_zal_tysyachi_svechey scroll=0.5 transition=fade transitionMs=650
+    bg bg07_zal_tysyachi_svechey scroll=0.500 transition=fade transitionMs=800
     show alarih neutral
     alarih: "Вот короткий путь к иве."
   else
@@ -3897,35 +3897,35 @@ end
 scene m21_menu
 if (f_voron_ally == 1)
   menu numbered=false title="Что делать?"
-  choice "А) Сразу идти искать Мию втроём"
+  choice "Сразу идти искать Мию втроём"
     set seed = seed + 493
     goto m21_a
-  choice "Б) Бежать к учителям и рассказать всё"
+  choice "Бежать к учителям и рассказать всё"
     set seed = seed + 500
     goto m21_b
-  choice "В) Позвать с собой Ворона"
+  choice "Позвать с собой Ворона"
     set seed = seed + 507
     goto m21_c
   end
 else
   menu numbered=false title="Что делать?"
-  choice "А) Сразу идти искать Мию втроём"
+  choice "Сразу идти искать Мию втроём"
     set seed = seed + 493
     goto m21_a
-  choice "Б) Бежать к учителям и рассказать всё"
+  choice "Бежать к учителям и рассказать всё"
     set seed = seed + 500
     goto m21_b
   end
 end
 
 scene m21_a
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 eva: "Пока мы будем объяснять учителям, Мия замёрзнет. Идём сейчас."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Беру фонари! И пирог. На всякий случай."
-bg bg07_zal_tysyachi_svechey scroll=0.5 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Я оставлю Лире записку. Чтобы, если что, нас искали в правильном месте."
 "Друзья выбегают из зала и мчатся к опушке."
@@ -3935,43 +3935,43 @@ scene m21_b
 bg bg25_kabinet_rektora
 hide all
 "📍 Кабинет ректора"
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 "Эва влетает в кабинет, едва постучав. Ректор Орион и профессор Лира склонились над картой."
-bg bg25_kabinet_rektora_left scroll=0.476 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "Мия пропала в Лунном лесу! Её отправила туда профессор Селена!"
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 orion: "Я сам приказал убрать пятую раму из учебников. Дома уже делили между собой наследство Нокса. Я боялся, что они расколют школу."
-bg bg25_kabinet_rektora_left scroll=0.476 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Теперь Мия ищет ответы одна. А могла бы просто спросить вас."
 if x_witness + x_watch + x_dust + x_print + x_hunger + x_lake + x_slip + x_leaf + f_note5 >= 2
   set f_pass = 1
-  bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+  bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
   show orion neutral
   orion: "Две независимые улики. Берите пропуск. Я займусь поисками Мии."
 end
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion neutral
 orion: "Лира, поднимайте Бора. Все в лес. Немедленно."
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show lira surprised
 lira: "А вы — в гостиную, и ни шагу из замка!"
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета"
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 "Друзья сидят у окна. Из него видно и лес, и озеро. По лесу мечутся огоньки фонарей учителей."
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Смотри. Озеро."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "По пустому берегу быстро идёт высокая фигура в мантии с узором затмения. Она останавливается у старой ивы и исчезает под корнями."
-bg bg13_gostinaya_rassveta_left scroll=0.476 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Она знала, что все уйдут в лес. Ей нужно было, чтобы замок опустел."
 "Через час учителя приводят Мию — замёрзшую, но целую. Звёздного ключа у неё уже нет."
@@ -3979,16 +3979,16 @@ set f_selena_exposed = 1
 goto m23
 
 scene m21_c
-bg bg07_zal_tysyachi_svechey_left scroll=0.476 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Ворон, ты знаешь лес?"
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show voron smile
 voron: "Отец каждое лето таскал меня туда учиться «держать лицо перед опасностью». Знаю каждую корягу."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Ну надо же. Полезный Ворон. Запишу в дневник."
-bg bg07_zal_tysyachi_svechey_right scroll=0.524 transition=fade transitionMs=650
+bg bg07_zal_tysyachi_svechey_right scroll=0.589 transition=fade transitionMs=800
 show voron neutral
 voron: "Записывай быстрее, мы теряем время."
 set f_voron_with = 1
@@ -3998,10 +3998,10 @@ scene m22
 bg bg35_opushka_lesa
 hide all
 "📍 Опушка Лунного леса, сумерки"
-bg bg35_opushka_lesa_left scroll=0.476 transition=fade transitionMs=650
+bg bg35_opushka_lesa_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Деревья с серебристой корой. Тропинка уходит в туман. Где-то ухает сова, и Эва невольно ищет глазами Люмена."
-bg bg35_opushka_lesa_right scroll=0.524 transition=fade transitionMs=650
+bg bg35_opushka_lesa_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Мия! Ми-и-я!"
 "Лес молчит. Только туман медленно ползёт между стволами."
@@ -4009,17 +4009,17 @@ bg bg36_lunnyy_les
 hide all
 "📍 Чаща Лунного леса"
 "Стволы светятся серебром, в голубом тумане кружат сотни светлячков. Они вдруг выстраиваются в светящуюся тропу и плывут вглубь леса, будто зовут за собой."
-bg bg36_lunnyy_les_right scroll=0.524 transition=fade transitionMs=650
+bg bg36_lunnyy_les_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Если это ловушка, то очень красивая."
-bg bg36_lunnyy_les scroll=0.5 transition=fade transitionMs=650
+bg bg36_lunnyy_les scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Красота не является доказательством безопасности. Светлячки так себя не ведут. Обычно."
-bg bg36_lunnyy_les_left scroll=0.476 transition=fade transitionMs=650
+bg bg36_lunnyy_les_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 eva: "Но Мия могла пойти именно за ними…"
 "Эва прикрывает кристалл. Все светлячки разом гаснут. Открывает — и видит на ближайшем стволе царапину, которую сама оставила десять минут назад."
-bg bg36_lunnyy_les scroll=0.5 transition=fade transitionMs=650
+bg bg36_lunnyy_les scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "Селена отразила твой свет. Мы всё это время ходили за собой."
 if x_ribbon == 1 && f_amulet_track == 0
@@ -4058,37 +4058,37 @@ end
 scene m22_menu
 if (f_iskra == 1) && (f_map == 1)
   menu numbered=false title="Каким путём идти?"
-  choice "А) За светлячками"
+  choice "За светлячками"
     set seed = seed + 514
     goto m22_a
-  choice "Б) За оленёнком Искрой"
+  choice "За оленёнком Искрой"
     set seed = seed + 521
     goto m22_b
-  choice "В) По карте Полночи"
+  choice "По карте Полночи"
     set seed = seed + 528
     goto m22_c
   end
 elif !(f_iskra == 1) && (f_map == 1)
   menu numbered=false title="Каким путём идти?"
-  choice "А) За светлячками"
+  choice "За светлячками"
     set seed = seed + 514
     goto m22_a
-  choice "В) По карте Полночи"
+  choice "По карте Полночи"
     set seed = seed + 528
     goto m22_c
   end
 elif (f_iskra == 1) && !(f_map == 1)
   menu numbered=false title="Каким путём идти?"
-  choice "А) За светлячками"
+  choice "За светлячками"
     set seed = seed + 514
     goto m22_a
-  choice "Б) За оленёнком Искрой"
+  choice "За оленёнком Искрой"
     set seed = seed + 521
     goto m22_b
   end
 else
   menu numbered=false title="Каким путём идти?"
-  choice "А) За светлячками"
+  choice "За светлячками"
     set seed = seed + 514
     goto m22_a
   end
@@ -4096,7 +4096,7 @@ end
 
 scene m22_a
 if x_safe == 1 -> m22_a_ok
-bg bg36_lunnyy_les_left scroll=0.476 transition=fade transitionMs=650
+bg bg36_lunnyy_les_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Друзья идут по светящейся тропе. Светлячки кружат всё быстрее, туман густеет."
 set bonus = 0
@@ -4133,27 +4133,27 @@ end
 goto m22_a_fail
 
 scene m22_a_ok
-bg bg36_lunnyy_les_left scroll=0.476 transition=fade transitionMs=650
+bg bg36_lunnyy_les_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 eva: "Подождите. Эти светлячки не настоящие. У них нет тепла."
 "Эва поднимает ладонь, и её свет вспыхивает ярко и чисто. Фальшивые светлячки гаснут один за другим, как задутые свечи. Остаются только настоящие — немного, но они летят в другую сторону."
-bg bg36_lunnyy_les_right scroll=0.524 transition=fade transitionMs=650
+bg bg36_lunnyy_les_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Ты только что погасила чужое заклинание! Как?!"
-bg bg36_lunnyy_les_left scroll=0.476 transition=fade transitionMs=650
+bg bg36_lunnyy_les_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "Профессор Лира говорила: свет не обманешь. Он чувствует, где ложь."
 set k4_ok = 1
 goto m22_glade
 
 scene m22_a_fail
-bg bg36_lunnyy_les_left scroll=0.476 transition=fade transitionMs=650
+bg bg36_lunnyy_les_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Тропа водит друзей кругами. Через час они снова выходят к тому же поваленному дереву. И ещё раз. И ещё."
-bg bg36_lunnyy_les_right scroll=0.524 transition=fade transitionMs=650
+bg bg36_lunnyy_les_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 avrora: "Мы здесь уже были. Я помню этот пень. Он похож на профессора Морока."
-bg bg36_lunnyy_les scroll=0.5 transition=fade transitionMs=650
+bg bg36_lunnyy_les scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Это иллюзия. Нас водят по кругу."
 "Только к рассвету туман рассеивается, и друзья находят Мию — замёрзшую, но целую. Кристалл, который она держала, погас и рассыпался в пыль."
@@ -4161,14 +4161,14 @@ set k4_ok = 0
 goto m22_glade
 
 scene m22_b
-bg bg36_lunnyy_les_right scroll=0.524 transition=fade transitionMs=650
+bg bg36_lunnyy_les_right scroll=0.589 transition=fade transitionMs=800
 show iskra neutral
 "Из тумана бесшумно выходит серебристый оленёнок. Его пятнышки светятся, как маленькие звёзды."
-bg bg36_lunnyy_les_left scroll=0.476 transition=fade transitionMs=650
+bg bg36_lunnyy_les_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "Искра! Ты меня нашла!"
 "Оленёнок тычется носом Эве в ладонь, фыркает на фальшивых светлячков и уверенно сворачивает с их тропы в сторону."
-bg bg36_lunnyy_les scroll=0.5 transition=fade transitionMs=650
+bg bg36_lunnyy_les scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Животные чувствуют иллюзии лучше нас. Следуем за ней."
 set iskra_here = 1
@@ -4176,11 +4176,11 @@ set k4_ok = 1
 goto m22_glade
 
 scene m22_c
-bg bg36_lunnyy_les scroll=0.5 transition=fade transitionMs=650
+bg bg36_lunnyy_les scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 "Аларих разворачивает карту Полночи. Линии на пергаменте вспыхивают и складываются в тропинку, которая ведёт мимо светлячков."
 alarih: "Здесь отмечено: «Камень звезды». Поляна у старого дерева. Нам туда."
-bg bg36_lunnyy_les_right scroll=0.524 transition=fade transitionMs=650
+bg bg36_lunnyy_les_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Обожаю, когда у нас есть карта. Обычно у нас есть только я и паника."
 set k4_ok = 1
@@ -4190,30 +4190,30 @@ scene m22_glade
 bg bg37_polyana_dereva
 hide all
 "📍 Поляна со светящимся деревом"
-bg bg37_polyana_dereva_right scroll=0.524 transition=fade transitionMs=650
+bg bg37_polyana_dereva_right scroll=0.589 transition=fade transitionMs=800
 show lili scared
 "Посреди поляны стоит огромное дерево. Его листва мягко светится, как тысяча маленьких фонарей. У корней, обхватив колени, сидит девочка с каштановыми косичками."
 show lili scared
 lili: "Эва?.. Я здесь! Я думала, никто не придёт…"
-bg bg37_polyana_dereva_left scroll=0.476 transition=fade transitionMs=650
+bg bg37_polyana_dereva_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Эва бросается к ней и укрывает своим плащом. Аврора суёт Мия в руки кусок пирога."
 eva: "Мы тебя нашли. Ты цела? Ничего не болит?"
-bg bg37_polyana_dereva_right scroll=0.524 transition=fade transitionMs=650
+bg bg37_polyana_dereva_right scroll=0.589 transition=fade transitionMs=800
 show lili scared
 lili: "Нет. Только замёрзла. Профессор Селена дала мне письмо для мастера Бора… а потом светлячки повели меня не туда. Я шла, шла, а лес всё не кончался."
-bg bg37_polyana_dereva scroll=0.5 transition=fade transitionMs=650
+bg bg37_polyana_dereva scroll=0.500 transition=fade transitionMs=800
 show alarih serious
-bg bg37_polyana_dereva_right scroll=0.524 transition=fade transitionMs=650
+bg bg37_polyana_dereva_right scroll=0.589 transition=fade transitionMs=800
 show lili neutral
 lili: "Потом ты звала меня из чащи. Твоим голосом, но очень холодно. Велела бросить росток, он якобы всех задерживает."
-bg bg37_polyana_dereva_left scroll=0.476 transition=fade transitionMs=650
+bg bg37_polyana_dereva_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "И что ты сделала?"
-bg bg37_polyana_dereva_right scroll=0.524 transition=fade transitionMs=650
+bg bg37_polyana_dereva_right scroll=0.589 transition=fade transitionMs=800
 show lili neutral
 lili: "Спросила, как его зовут. Ты бы сразу сказала «Господин Лопух». А она замолчала."
-bg bg37_polyana_dereva scroll=0.5 transition=fade transitionMs=650
+bg bg37_polyana_dereva scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "Можно посмотреть письмо?"
 "Мия протягивает конверт. Аларих разворачивает его — внутри чистый лист."
@@ -4233,13 +4233,13 @@ set x_voice = 1
 
 if k4_ok == 1
   bg bg37_polyana_dereva
-  bg bg37_polyana_dereva_right scroll=0.524 transition=fade transitionMs=650
+  bg bg37_polyana_dereva_right scroll=0.589 transition=fade transitionMs=800
   show lili happy
   "Мия раскрывает ладони. Между пальцами сияет маленький кристалл в форме звезды. К одному лучу прицепился тонкий корешок."
 
 
   lili: "Я поливала здесь крохотный корешок всё лето. Сегодня он пробил землю и вытолкнул звезду прямо мне в ладонь."
-  bg bg37_polyana_dereva_left scroll=0.476 transition=fade transitionMs=650
+  bg bg37_polyana_dereva_left scroll=0.411 transition=fade transitionMs=800
   show eva neutral
   eva: "Значит, это он о тебе позаботился."
   if k4 == 0
@@ -4250,18 +4250,18 @@ if k4_ok == 1
 end
 "Друзья выводят Мию из леса и направляются к замку."
 if iskra_here == 1
-  bg bg37_polyana_dereva_right scroll=0.524 transition=fade transitionMs=650
+  bg bg37_polyana_dereva_right scroll=0.589 transition=fade transitionMs=800
   show iskra neutral
   "На опушке Искра касается носом ладони Эвы и исчезает между деревьями."
 end
 bg bg27_bolnichnoe_krylo
 hide all
 "📍 Больничное крыло, утро"
-bg bg27_bolnichnoe_krylo_right scroll=0.524 transition=fade transitionMs=650
+bg bg27_bolnichnoe_krylo_right scroll=0.589 transition=fade transitionMs=800
 show lili happy
 "Мия сидит на белой кровати, укутанная в три одеяла, и пьёт горячий шоколад. Рядом на тумбочке — её росток в горшочке, Аврора принесла его из зала."
 lili: "Спасибо, что пришли за мной. Никто никогда за мной не приходил. Я ведь тихая, меня обычно не замечают."
-bg bg27_bolnichnoe_krylo_left scroll=0.476 transition=fade transitionMs=650
+bg bg27_bolnichnoe_krylo_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Я заметила. Ты разговариваешь с ростками. Это сложно не заметить."
 goto m22_hosp_menu
@@ -4296,38 +4296,38 @@ scene m23
 bg bg18_klass_artefaktoriki
 hide all
 "📍 Коридор у класса артефакторики"
-bg bg18_klass_artefaktoriki_right scroll=0.524 transition=fade transitionMs=650
+bg bg18_klass_artefaktoriki_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Эва и Аларих возвращаются с урока. У дверей класса их ждёт профессор Селена. Она улыбается, но улыбка не доходит до глаз."
 selena: "Мисс Эва. Мистер Аларих. Зайдите ко мне. Ненадолго."
 bg bg26_kabinet_seleny
 hide all
 "📍 Личный кабинет Селены"
-bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "Фиолетовые шторы задёрнуты. Свечи горят ровно, не колыхаясь. На стене — символ солнечного затмения. Селена закрывает дверь, и щелчок замка звучит слишком громко."
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Селена садится за стол и кладёт ладони в длинных перчатках на столешницу."
 selena: "Вы нашли то, что вам не по силам. Дневник основательницы. Я знаю, что он у вас. Отдайте его мне. Я защищу Сердце."
-bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "От кого? От вас?"
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena cold
 "На секунду лицо Селены застывает. Потом она тихо смеётся."
 selena: "От тех, кто не способен понять цену силы. От детей, которые играют в героев. От стариков, которые сто лет прячут правду за легендами."
-bg bg26_kabinet_seleny scroll=0.5 transition=fade transitionMs=650
+bg bg26_kabinet_seleny scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Дневник не принадлежит вам."
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena cold
 selena: "Вы смелы для мальчика, который боится собственного отца. Интересно, что скажет член Магического совета, узнав о ночных прогулках сына?"
-bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Аларих бледнеет и опускает глаза. Эва делает шаг вперёд и встаёт между ним и столом."
 eva: "Не смейте ему угрожать."
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "Я никому не угрожаю, мисс Эва. Я предлагаю выбор."
 if f_amulet_track == 1
@@ -4348,10 +4348,10 @@ if f_amulet_track == 1
 end
 show selena neutral
 selena: "У меня есть и другое предложение. Твой отклик, моя печать. Мы вдвоём откроем Сердце сегодня, даже если ты не собрала ключи."
-bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "А что станет с теми, кто не согласится?"
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "Им больше никогда не придётся бояться за свой дар."
 "Селена нажимает на перстень. На стол ложится тень герба с выломанным пятым лучом."
@@ -4364,13 +4364,13 @@ menu numbered=false title="О чём спросить Селену?"
 choice "Зачем вам власть над Сердцем?"
   set seed = seed + 811
   set x_motive = 1
-  bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+  bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
   show selena neutral
   selena: "Я хочу знать, что утром ни один ребёнок не проснётся без дара."
   goto m23_menu
 choice "Кто разрешил вам решать за нас?"
   set seed = seed + 818
-  bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+  bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
   show selena neutral
   selena: "Когда-то это было правом моего рода."
   goto m23_menu
@@ -4378,52 +4378,52 @@ end
 
 scene m23_menu
 menu numbered=false title="Что ответить Селене?"
-choice "А) Отдать дневник"
+choice "Отдать дневник"
   set seed = seed + 549
   goto m23_a
-choice "Б) Отказаться"
+choice "Отказаться"
   set seed = seed + 556
   goto m23_b
-choice "В) Отдать подделку, которую написал Аларих"
+choice "Отдать подделку, которую написал Аларих"
   set seed = seed + 563
   goto m23_c
 end
 
 scene m23_a
-bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 eva: "Ладно. Только не трогайте Алариха."
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Эва медленно кладёт дневник на стол. Пальцы Селены в перчатках накрывают обложку."
 selena: "Мудрое решение. Видите, как просто? Можете идти."
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih shy
 alarih: "Ты отдала его… из-за меня."
-bg bg13_gostinaya_rassveta_left scroll=0.476 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 eva: "Ты бы сделал то же самое."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 avrora: "А теперь у неё есть всё, что нужно. Отлично. Просто отлично."
 set f_diary_selena = 1
 goto m24
 
 scene m23_b
-bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 eva: "Нет. Дневник останется у нас."
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena angry
 "Свечи на столе вздрагивают. Селена встаёт. Она выше, чем казалась."
 selena: "Жаль. Совет очень внимательно относится к стипендиатам с замечаниями. Подумайте, что будет с вашей мамой, если вас отправят домой."
-bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Я подумала. Ответ всё равно «нет»."
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Селена открывает дверь. Её лицо снова вежливое и спокойное."
 selena: "Ступайте. И передайте мисс Авроре, чтобы не опаздывала на мой урок."
@@ -4440,20 +4440,20 @@ choice "Посочувствовать её семье"
   end
   "Дружба +5 → {dr}"
   set x_doubt = 1
-  bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+  bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
   show eva neutral
   eva: "Я тоже скучаю по маме. Иногда думаю, как она там одна. Вы хотели, чтобы вашей больше не пришлось бояться за свой дар?"
-  bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+  bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
   show selena tears
   selena: "Однажды я увидела, как она трижды пыталась зажечь свечу. Я сделала вид, что не заметила. До сих пор стыдно."
-  bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+  bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
   show eva sad
   eva: "Вам тоже было страшно. Мне жаль, что тогда вам не с кем было об этом поговорить."
   "Эва придвигает второй стул. Несколько минут они сидят молча."
-  bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+  bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
   show selena neutral
   selena: "Она ведь потом принесла вторую свечку. Сказала, что зажжём вместе."
-  bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+  bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
   show eva neutral
   eva: "А если попробовать так же и сейчас? Спросить остальных, кто готов помочь."
   "Селена разжимает пальцы. Впервые за весь разговор она не требует дневник."
@@ -4465,7 +4465,7 @@ choice "Прервать разговор"
 end
 
 scene m23_c
-bg bg26_kabinet_seleny_left scroll=0.476 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва достаёт из сумки книгу в кожаном переплёте. Руны на её страницах выглядят древними — Аларих переписывал их всю ночь, а Аврора «состарила» страницы над свечой."
 eva: "Возьмите. Только пообещайте, что защитите Сердце."
@@ -4503,21 +4503,21 @@ end
 goto m23_c_fail
 
 scene m23_c_ok
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "Селена листает страницы. Её пальцы скользят по рунам, глаза жадно бегут по строчкам."
 selena: "Благодарю. Вы поступили правильно, мисс Эва. Я этого не забуду."
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета"
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Она поверила?! Она правда поверила?!"
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "В моей подделке путь в подземелье ведёт в бывший винный погреб. Там очень много пыльных бочек."
 "Эва вспоминает, как над одной из строк Селена вдруг замерла."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "«Пусть моя дочь сама решит, кому хранить её свет». Откуда у мальчишки эти слова?"
 "Аларих тихо признаётся Эве, что переписал эту строчку с семейного листка. В подделке была ровно одна настоящая фраза."
@@ -4525,14 +4525,14 @@ set f_ink = 1
 goto m24
 
 scene m23_c_fail
-bg bg26_kabinet_seleny_right scroll=0.524 transition=fade transitionMs=650
+bg bg26_kabinet_seleny_right scroll=0.589 transition=fade transitionMs=800
 show selena angry
 "Селена проводит пальцем по руне — и та осыпается чернильной пылью."
 selena: "Подделка. Как наивно. Вы правда думали, что меня можно обмануть чернилами и свечкой?"
 "Она швыряет книгу на пол. Свечи гаснут разом."
 selena: "Вон."
 set f_selena_ahead = 1
-bg bg26_kabinet_seleny scroll=0.5 transition=fade transitionMs=650
+bg bg26_kabinet_seleny scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "Она узнала строку Нокса. Видела, как задрожала её рука?"
 goto m24
@@ -4541,27 +4541,27 @@ scene m24
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета, вечер"
-bg bg13_gostinaya_rassveta_left scroll=0.476 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "На столе разложены карта, записи, найденные звёздные ключи. Уголёк спит прямо на карте, свернувшись клубком. За окном над озером висит огромная полная луна."
 eva: "Завтра первое полнолуние весны. Ночь звездопада. Нам нужен план, а не ещё одна догадка."
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Посчитаем, что у нас есть. Ключи… дневник… знание, где вход. И Селена, которая знает почти столько же."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "А ещё у нас есть мы. Это важнее карты."
-bg bg13_gostinaya_rassveta scroll=0.5 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Ректор может дать пропуск в подземелье, если поверит нам."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Или пойдём сами. Как всегда."
-bg bg13_gostinaya_rassveta_left scroll=0.476 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Смелость не должна превращаться в беспечность. Мы уже один раз полезли в Запретную секцию без плана."
 "На обороте карты Эва находит запасную дорогу от зеркального зала к выходу."
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora neutral
 avrora: "Запасной выход! Узкий какой. Придётся идти по одному."
 if x_planned == 0
@@ -4594,7 +4594,7 @@ goto m24_menu
 scene m24_menu
 if (f_amulet_bait == 1)
   menu numbered=false title="Какой план выбрать?"
-  choice "А) Рассказать всё ректору"
+  choice "Рассказать всё ректору"
     if l24a == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m24_menu
@@ -4602,7 +4602,7 @@ if (f_amulet_bait == 1)
     set l24a = 1
     set seed = seed + 570
     goto m24_a
-  choice "Б) Идти втроём"
+  choice "Идти втроём"
     if l24b == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m24_menu
@@ -4610,7 +4610,7 @@ if (f_amulet_bait == 1)
     set l24b = 1
     set seed = seed + 577
     goto m24_b
-  choice "В) Оставить браслет Селены как приманку"
+  choice "Оставить браслет Селены как приманку"
     if l24c == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m24_menu
@@ -4621,7 +4621,7 @@ if (f_amulet_bait == 1)
   end
 else
   menu numbered=false title="Какой план выбрать?"
-  choice "А) Рассказать всё ректору"
+  choice "Рассказать всё ректору"
     if l24a == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m24_menu
@@ -4629,7 +4629,7 @@ else
     set l24a = 1
     set seed = seed + 570
     goto m24_a
-  choice "Б) Идти втроём"
+  choice "Идти втроём"
     if l24b == 1
       "🔒 Этот путь уже пройден — нужно попробовать по-другому."
       goto m24_menu
@@ -4644,10 +4644,10 @@ scene m24_a
 bg bg25_kabinet_rektora
 hide all
 "📍 Кабинет ректора, ночь"
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 "Карта звёзд под потолком вращается быстрее, чем обычно, будто тоже волнуется. Ректор Орион слушает молча, сложив руки."
-bg bg25_kabinet_rektora_left scroll=0.476 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "…И поэтому мы думаем, что завтра Селена попробует забрать Сердце себе."
 if (zn >= 50 && dr >= 50) || f_morok_trust == 1 || f_pass == 1 -> m24_a_yes
@@ -4664,13 +4664,13 @@ set f_pass = 1
 goto m25
 
 scene m24_a_no
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion neutral
 orion: "Это очень серьёзные обвинения, дети. Профессор Селена — уважаемый маг. Без доказательств я не могу ничего сделать. Идите спать."
 bg bg13_gostinaya_rassveta
 hide all
 "📍 Гостиная Дома Рассвета"
-bg bg13_gostinaya_rassveta_right scroll=0.524 transition=fade transitionMs=650
+bg bg13_gostinaya_rassveta_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 avrora: "Ну вот. Значит, всё-таки сами."
 goto m25
@@ -4709,7 +4709,7 @@ scene m24_c
 bg bg41_galereya_osnovateley
 hide all
 "📍 Галерея основателей, ночь"
-bg bg41_galereya_osnovateley_left scroll=0.476 transition=fade transitionMs=650
+bg bg41_galereya_osnovateley_left scroll=0.443 transition=fade transitionMs=800
 show eva light
 "Эва поднимается в Северную башню. Портреты спят. Она снимает с руки серебряный браслет Селены и вешает его на раму пятого портрета."
 eva: "Пусть Селена ищет меня здесь."
@@ -4737,30 +4737,30 @@ scene m25
 bg bg38_bereg_ozera
 hide all
 "📍 Берег озера, ночь"
-bg bg38_bereg_ozera_left scroll=0.476 transition=fade transitionMs=650
+bg bg38_bereg_ozera_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 "Небо над озером Тихой Луны оживает: одна за другой падают звёзды, оставляя золотые следы. Вода светится в ответ."
-bg bg38_bereg_ozera_right scroll=0.524 transition=fade transitionMs=650
+bg bg38_bereg_ozera_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Красиво… Даже страшно, как красиво."
 "Под корнями старой ивы чернеет проход."
 bg bg42_vhod_v_podzemele
 hide all
 "📍 Вход в подземелье под озером"
-bg bg42_vhod_v_podzemele_left scroll=0.476 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Винтовая лестница уходит вниз. Стены влажные, факелы загораются сами, когда герои проходят мимо. С каждым шагом снизу всё ярче льётся голубое свечение."
-bg bg42_vhod_v_podzemele scroll=0.5 transition=fade transitionMs=650
+bg bg42_vhod_v_podzemele scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Мы под озером. Над нами тонны воды. Не думайте об этом. Я вот не думаю. Совсем."
 bg bg43_dver_osnovateley
 hide all
 "📍 Дверь основателей"
 "Лестница обрывается у огромной круглой каменной двери. На ней пять звёзд и светящиеся руны. Пятая звезда тусклее остальных."
-bg bg43_dver_osnovateley scroll=0.5 transition=fade transitionMs=650
+bg bg43_dver_osnovateley scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Это не обычный замок. Он проверяет, поняли ли мы то, что искали."
-bg bg43_dver_osnovateley_right scroll=0.524 transition=fade transitionMs=650
+bg bg43_dver_osnovateley_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "Прекрасно. Даже дверь решила устроить нам экзамен."
 "Руны складываются в слова: «Чем больше отдаёшь — тем больше у тебя остаётся. Назови меня — и войди»."
@@ -4771,7 +4771,7 @@ if zn >= 50
 end
 "Эва закрывает надпись рукой. Пять углублений по краям двери остаются тёплыми. Когда она сжимает кулак, камень холодеет."
 if f_bor == 1
-  bg bg43_dver_osnovateley_left scroll=0.476 transition=fade transitionMs=650
+  bg bg43_dver_osnovateley_left scroll=0.411 transition=fade transitionMs=800
   show eva neutral
   eva: "Бор зажёг чужой фонарь от своей свечи. Нужно назвать то, чем он поделился."
 end
@@ -4805,7 +4805,7 @@ if l25a == 1 || l25c == 1
   goto m25_ok
 end
 menu numbered=false title="Какой ответ дать двери?"
-choice "А) Золото"
+choice "Золото"
   if l25a == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m25_menu
@@ -4813,10 +4813,10 @@ choice "А) Золото"
   set l25a = 1
   set seed = seed + 591
   goto m25_wrong
-choice "Б) Свет"
+choice "Свет"
   set seed = seed + 598
   goto m25_ok
-choice "В) Тайна"
+choice "Тайна"
   if l25c == 1
     "🔒 Этот путь уже пройден — нужно попробовать по-другому."
     goto m25_menu
@@ -4827,12 +4827,12 @@ choice "В) Тайна"
 end
 
 scene m25_ok
-bg bg43_dver_osnovateley_left scroll=0.476 transition=fade transitionMs=650
+bg bg43_dver_osnovateley_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Эва поднимает ладонь с огоньком и подносит его к пятой звезде."
 eva: "Свет. Если зажечь от своей свечи чужую, твоя не погаснет. А светлее станет обеим."
 "Все пять звёзд вспыхивают. Дверь медленно откатывается в сторону с гулом, от которого дрожит пол."
-bg bg43_dver_osnovateley scroll=0.5 transition=fade transitionMs=650
+bg bg43_dver_osnovateley scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "«Чем больше отдаёшь». Конечно. Это же про Сердце. Про кристаллы."
 hide all
@@ -4848,23 +4848,23 @@ end
 goto m26
 
 scene m25_wrong
-bg bg43_dver_osnovateley_left scroll=0.476 transition=fade transitionMs=650
+bg bg43_dver_osnovateley_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "Руны гаснут. На секунду становится совсем тихо. Потом из щелей в полу поднимается вода."
-bg bg43_dver_osnovateley_right scroll=0.524 transition=fade transitionMs=650
+bg bg43_dver_osnovateley_right scroll=0.589 transition=fade transitionMs=800
 show avrora surprised
 avrora: "Эва… Это вода? Это же вода?!"
 "Вода поднимается мягко, будто тёплое одеяло. Она не холодная и не мокрая — это иллюзия. Она подхватывает героев и уносит вверх по лестнице."
 bg bg38_bereg_ozera
 hide all
 "📍 Берег озера, ночь"
-bg bg38_bereg_ozera_left scroll=0.476 transition=fade transitionMs=650
+bg bg38_bereg_ozera_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Друзья сидят на траве у ивы. Одежда сухая, но сердце колотится."
-bg bg38_bereg_ozera_right scroll=0.524 transition=fade transitionMs=650
+bg bg38_bereg_ozera_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "Мокрые… Ну, не мокрые. Но живые. И злые."
-bg bg38_bereg_ozera scroll=0.5 transition=fade transitionMs=650
+bg bg38_bereg_ozera scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Дверь нас выгнала. Нужно вернуться и подумать ещё раз. А Селена тем временем…"
 "↩ Возврат В4: игра возвращается к моменту М24. Неверный ответ и прошлый план закрыты."
@@ -4875,21 +4875,21 @@ scene m26
 bg bg44_zerkalnyy_zal
 hide all
 "📍 Зеркальный зал"
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "За дверью — зал из высоких зеркал в серебряных рамах. Отражения уходят в бесконечность. Но в зеркалах не отражения. В каждом — чей-то страх."
 "В зеркале перед Эвой — она сама, одна, на пороге родного дома. В руках письмо: «Стипендия отозвана». Мама отворачивается."
 show eva sad
 eva: "Нет… Это неправда. Мама так никогда не сделает."
-bg bg44_zerkalnyy_zal_right scroll=0.524 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 "Перед Авророй — класс, полный смеющихся учеников. Все показывают на неё пальцами."
 avrora: "А я вижу, как все смеются, что я глупая. За шутками никто не замечает, как плохо я знаю теорию. Я ведь правда её не понимаю…"
-bg bg44_zerkalnyy_zal scroll=0.5 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 "Перед Аларихом — высокий строгий мужчина в мантии Магического совета. Он просто молчит и смотрит."
 alarih: "Отец. Он молчит. Это хуже, чем если бы кричал."
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "Зеркала тянутся к ним, шепчут, становятся ближе. Пол под ногами исчезает, превращаясь в тёмный провал."
 show eva serious
@@ -4897,7 +4897,7 @@ eva: "Тогда хотя бы здесь не будем притворятьс
 "В первом зеркале Эве вручают кубок. Весь зал аплодирует, а в первом ряду два пустых кресла. Во втором Аврора держит на плечах падающую башню. Все проходят мимо."
 "В третьем Аларих заканчивает безупречный доклад. Внизу страницы мелким почерком выведено «Сегодня опять не с кем поужинать»."
 if f_truth == 1
-  bg bg44_zerkalnyy_zal_right scroll=0.524 transition=fade transitionMs=650
+  bg bg44_zerkalnyy_zal_right scroll=0.589 transition=fade transitionMs=800
   show avrora neutral
   avrora: "Помнишь ту лестницу? Если хочешь, посидим и здесь. Сколько надо."
 end
@@ -4914,29 +4914,29 @@ goto m26_menu
 scene m26_menu
 if (with_friends == 1)
   menu numbered=false title="Как пройти зал?"
-  choice "А) Взяться за руки и сказать страхи вслух"
+  choice "Взяться за руки и сказать страхи вслух"
     set seed = seed + 612
     goto m26_a
-  choice "Б) Идти вперёд, не глядя в зеркала"
+  choice "Идти вперёд, не глядя в зеркала"
     set seed = seed + 619
     goto m26_b
-  choice "В) Разбить зеркала светом"
+  choice "Разбить зеркала светом"
     set seed = seed + 626
     goto m26_c
   end
 else
   menu numbered=false title="Как пройти зал?"
-  choice "Б) Идти вперёд, не глядя в зеркала"
+  choice "Идти вперёд, не глядя в зеркала"
     set seed = seed + 619
     goto m26_b
-  choice "В) Разбить зеркала светом"
+  choice "Разбить зеркала светом"
     set seed = seed + 626
     goto m26_c
   end
 end
 
 scene m26_a
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Эва протягивает руки. Аврора хватает её ладонь, Аларих — другую."
 set chance = dr
@@ -4976,26 +4976,26 @@ end
 goto m26_a_fail
 
 scene m26_a_ok
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Я боюсь, что я здесь только из-за удачи. Что я не заслужила."
-bg bg44_zerkalnyy_zal_right scroll=0.524 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 avrora: "Я боюсь, что я глупая."
-bg bg44_zerkalnyy_zal scroll=0.5 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal scroll=0.500 transition=fade transitionMs=800
 show alarih shy
 alarih: "Я боюсь, что никогда не буду достаточно хорош для отца."
 bg friends
 hide all
 "Как только звучат последние слова, зеркала одно за другим светлеют. Страшные картины тают. Под ногами из света вырастает сияющий мост."
 bg bg44_zerkalnyy_zal
-bg bg44_zerkalnyy_zal_right scroll=0.524 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Знаешь… с вами не страшно быть глупой."
-bg bg44_zerkalnyy_zal scroll=0.5 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Ты не глупая. Ты просто думаешь руками. А я — головой. Вместе получается целый человек."
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "А я думаю сердцем. Значит, нас как раз трое."
 set dr = dr + 10
@@ -5007,16 +5007,16 @@ if dr < 0
 end
 "♥ Дружба +10 → {dr}"
 set f_talk = 1
-bg bg44_zerkalnyy_zal_right scroll=0.524 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_right scroll=0.589 transition=fade transitionMs=800
 show avrora neutral
 avrora: "Аларих хочет, чтобы его хоть раз позвали, даже если нечего решать."
-bg bg44_zerkalnyy_zal scroll=0.5 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "А ты хочешь, чтобы тебя услышали и без шуток. Эва, мы останемся, даже если ты не спасёшь школу."
 goto m27
 
 scene m26_a_fail
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Слова застревают в горле. Аврора отворачивается, Аларих отпускает руку. Мост не появляется."
 "Друзья долго идут вдоль провала по узкому карнизу, не глядя друг на друга."
@@ -5029,12 +5029,12 @@ end
 goto m27
 
 scene m26_b
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва опускает глаза и идёт, глядя только под ноги. Зеркала шепчут вслед её имя."
 if dr < 50 && f_route == 0
   "Аврора останавливается у своего зеркала и не может отвести глаз. Ей ничего не грозит — когда чары спадут, она выйдет на берег. Но дальше Эва идёт без неё."
-  bg bg44_zerkalnyy_zal_right scroll=0.524 transition=fade transitionMs=650
+  bg bg44_zerkalnyy_zal_right scroll=0.589 transition=fade transitionMs=800
   show avrora sad
   avrora: "(издалека) Иди! Я догоню! Обязательно догоню!"
   set with_friends = 0
@@ -5045,7 +5045,7 @@ end
 goto m27
 
 scene m26_c
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Эва вскидывает руки. Вспышка — и зеркала лопаются одно за другим, разлетаясь звенящим дождём осколков."
 set chance = zn
@@ -5082,14 +5082,14 @@ goto m26_c_fail
 
 scene m26_c_ok
 "Проход открыт. Осколки тают в воздухе, не долетая до пола. Но грохот прокатывается по всему подземелью эхом."
-bg bg44_zerkalnyy_zal scroll=0.5 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Если Селена здесь, теперь она точно знает, что мы пришли."
 set f_selena_ahead = 1
 goto m27
 
 scene m26_c_fail
-bg bg44_zerkalnyy_zal_left scroll=0.476 transition=fade transitionMs=650
+bg bg44_zerkalnyy_zal_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Свет рассыпается искрами, трещины на зеркалах тут же затягиваются. Остаётся только идти вперёд, не глядя в зеркала."
 goto m26_b
@@ -5098,28 +5098,28 @@ scene m27
 bg bg45_zal_sozvezdiy
 hide all
 "📍 Тёмный зал созвездий"
-bg bg45_zal_sozvezdiy_left scroll=0.476 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 "Темнота такая густая, что огонёк Эвы освещает только её ладонь. На сводчатом потолке едва видны нарисованные созвездия. Три из них тускло мерцают: Сова, Корона и Дракон."
-bg bg45_zal_sozvezdiy_right scroll=0.524 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 "Из темноты бесшумно вылетает Люмен и садится Эве на плечо."
-bg bg45_zal_sozvezdiy_left scroll=0.476 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "Люмен! Ты здесь…"
-bg bg45_zal_sozvezdiy_right scroll=0.524 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Звёзды не указывают путь тем, кто смотрит только вверх. Смотри внутрь."
-bg bg45_zal_sozvezdiy scroll=0.5 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy scroll=0.500 transition=fade transitionMs=800
 show alarih serious
 alarih: "Сова связана с хранителями знаний. И с Домом Рассвета."
-bg bg45_zal_sozvezdiy_right scroll=0.524 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "А Корона выглядит внушительно! Короны всегда главные."
-bg bg45_zal_sozvezdiy scroll=0.5 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy scroll=0.500 transition=fade transitionMs=800
 show alarih neutral
 alarih: "Дракон — символ силы. Тоже вариант."
-bg bg45_zal_sozvezdiy_left scroll=0.476 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Внушительно — не значит верно."
 goto m27_menu
@@ -5168,7 +5168,7 @@ bg bg81_art
 "Между тремя фигурами есть место, где никто ещё не успел поставить свой герб."
 bg bg45_zal_sozvezdiy
 set x_empty = 1
-bg bg45_zal_sozvezdiy_left scroll=0.476 transition=fade transitionMs=650
+bg bg45_zal_sozvezdiy_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Пусть оно останется свободным. Тогда здесь хватит места каждому."
 "По полу бежит золотая дорожка."
@@ -5196,28 +5196,28 @@ scene m28
 bg bg46_zal_serdtsa_tusklyy
 hide all
 "📍 Зал Звёздного сердца"
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 "Огромная пещера под озером. По стенам стекают струйки воды и светятся голубым. В центре над каменным постаментом парит звезда-кристалл величиной с дом. Её свет тусклый и прерывистый, как дыхание больного."
 "Кристаллы друзей начинают мигать в одном ритме со звездой."
-bg bg46_zal_serdtsa_tusklyy scroll=0.5 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy scroll=0.500 transition=fade transitionMs=800
 show alarih worried
 alarih: "Сердце… Оно настоящее."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 "У постамента стоит Селена. В её руках — мешочек со звёздной пылью, на полу вокруг — круг из рун затмения."
 show selena cold
 selena: "Вы опоздали. Академия слишком долго прятала правду за легендами."
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Вы хотите спасти Сердце или владеть им?"
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena angry
 selena: "Разве есть разница, если результат один? Сердце должно принадлежать роду, который его нашёл. Моему роду."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 lumen: "Есть разница. Свет, удерживаемый силой, перестаёт быть светом."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena cold
 selena: "Сова. Конечно. Сто лет сторожишь камень и всё ещё веришь в сказки."
 set ritual = 0
@@ -5227,10 +5227,10 @@ if keys < 3 || f_selena_ahead == 1 || f_diary_selena == 1
 end
 show selena neutral
 selena: "Моя мать каждое утро зажигала спичку. Могла бы пальцами, но боялась однажды попробовать и не суметь. Я хочу, чтобы у каждого завтра было столько же света, сколько сегодня."
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "А если я хочу отдать часть своего?"
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "Тогда мне придётся тебе помешать."
 if f_ink == 1
@@ -5251,54 +5251,54 @@ goto m28_menu
 scene m28_menu
 if (f_letter == 1) && (f_lumen == 1 || f_pass == 1)
   menu numbered=false title="Как остановить Селену?"
-  choice "А) Дуэль света"
+  choice "Дуэль света"
     set seed = seed + 654
     goto m28_a
-  choice "Б) Отдать Селене письмо Нокса"
+  choice "Отдать Селене письмо Нокса"
     set seed = seed + 661
     goto m28_b
-  choice "В) Позвать на помощь через Люмена"
+  choice "Позвать на помощь через Люмена"
     set seed = seed + 668
     goto m28_c
   end
 elif !(f_letter == 1) && (f_lumen == 1 || f_pass == 1)
   menu numbered=false title="Как остановить Селену?"
-  choice "А) Дуэль света"
+  choice "Дуэль света"
     set seed = seed + 654
     goto m28_a
-  choice "В) Позвать на помощь через Люмена"
+  choice "Позвать на помощь через Люмена"
     set seed = seed + 668
     goto m28_c
   end
 elif (f_letter == 1) && !(f_lumen == 1 || f_pass == 1)
   menu numbered=false title="Как остановить Селену?"
-  choice "А) Дуэль света"
+  choice "Дуэль света"
     set seed = seed + 654
     goto m28_a
-  choice "Б) Отдать Селене письмо Нокса"
+  choice "Отдать Селене письмо Нокса"
     set seed = seed + 661
     goto m28_b
   end
 else
   menu numbered=false title="Как остановить Селену?"
-  choice "А) Дуэль света"
+  choice "Дуэль света"
     set seed = seed + 654
     goto m28_a
   end
 end
 
 scene m28_a
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Селена взмахивает рукой. Из рун затмения поднимается фиолетовая тьма. Эва выходит вперёд и раскрывает ладони — золотой свет встречает тьму на середине зала."
 "Пещера дрожит, с потолка сыплются камешки."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "Эва, держись!"
 "Каждый раз, когда Эва вздрагивает, тень на полу становится длиннее."
 if with_friends == 1
   avrora: "Мне ужасно страшно. Давай бояться по очереди? Я первая."
-  bg bg46_zal_serdtsa_tusklyy scroll=0.5 transition=fade transitionMs=650
+  bg bg46_zal_serdtsa_tusklyy scroll=0.500 transition=fade transitionMs=800
   show alarih neutral
   alarih: "Я засеку время."
   "Эва фыркает. У ног Селены сразу становится светлее."
@@ -5341,37 +5341,37 @@ end
 goto m28_lose
 
 scene m28_win
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Аврора встаёт рядом и вплетает в свет Эвы свой огонь. Аларих поднимает щит из рун. Три силы сливаются в одну."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena angry
 "Свет сплетается в сияющую сеть и мягко опутывает Селену. Тьма рассеивается. Селена опускается на колени."
 selena: "Дети… Меня победили дети."
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Не дети. Друзья."
 goto m29
 
 scene m28_lose
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva scared
 "Тьма Селены отбрасывает Эву к стене. Огонёк на ладони гаснет."
 "Селена поворачивается к Сердцу и касается его обеими руками."
 goto k5
 
 scene m28_b
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва достаёт из-за пазухи свёрнутый пергамент."
 eva: "Профессор, это вам. От Нокса. Он не был изгнан. Он ушёл сам — потому что хотел, чтобы здесь учились только знатные. А потом жалел об этом всю жизнь."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena angry
 selena: "Ложь. Мне с детства рассказывали, как нас обокрали."
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 eva: "Тогда прочитайте сами."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena tears
 "Селена разворачивает письмо. Её руки дрожат. Губы беззвучно шевелятся."
 selena: "«…Тем, кто придёт после меня. Я хотел, чтобы свет принадлежал немногим. Я ошибся. Не повторяйте моей ошибки…»"
@@ -5384,7 +5384,7 @@ bg bg83_art
 bg bg46_zal_serdtsa_tusklyy
 if zn >= 60 || x_nox == 1
   set x_peace = 1
-  bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+  bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
   show selena neutral
   selena: "Я отказываюсь от прав на Сердце."
 else
@@ -5393,18 +5393,18 @@ end
 goto m29
 
 scene m28_c
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва поднимает глаза к сове."
 eva: "Люмен, позови их. Пожалуйста."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 "Люмен взмывает к своду и вспыхивает так ярко, что свет пробивается сквозь воду озера. Над замком загорается вторая луна."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 "Через мгновение по лестнице сбегают ректор Орион и профессор Морок."
 orion: "Селена. Положите пыль. Это приказ."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show morok strict
 morok: "Как я и говорил, ваши методы преподавания всегда были слишком громкими."
 "Селена пытается поднять руку, но Морок одним движением гасит её руны."
@@ -5415,33 +5415,33 @@ scene m29
 bg bg46_zal_serdtsa_tusklyy
 hide all
 "📍 Зал Звёздного сердца"
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 "В зале становится тихо. Сердце едва мерцает — ещё немного, и погаснет совсем. Кристаллы Эвы, Авроры и Алариха бьются в одном ритме с ним."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 "Люмен опускается на постамент. Его перья светятся так же, как звезда."
 lumen: "Теперь ты готова узнать правду, Эва. Я — страж Сердца. А кристаллы учеников — его осколки. У каждого из вас — частица этой звезды."
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva surprised
 eva: "Частица… Сердца?"
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 lumen: "Каждая выученная тема, каждый добрый поступок — капля его света. Сто лет ученики приносили сюда свет, сами того не зная. Но в этот раз света не хватило."
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 eva: "Значит, академия живёт тем, как мы учимся… и как поступаем друг с другом."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 lumen: "Да. Сердце нельзя зажечь силой одного мага. Только светом, которым делятся."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Я всегда знала, что дружба полезнее контрольной."
-bg bg46_zal_serdtsa_tusklyy scroll=0.5 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Не вполне научно. Но верно."
 "В глубине камня Эва видит себя за кухонным столом. Мама держит крышку шкатулки. На этот раз видно, как долго она не решается её открыть."
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Кристалл помнит каждую минуту, когда ты могла поступить иначе. Вот что вы принесли сюда."
 if x_lost == 1 || with_friends == 0
@@ -5535,7 +5535,7 @@ if (with_friends == 0 || dr < 60) && teachers_here == 0
 end
 
 scene m29_a
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 eva: "Это моя история. Я начала её одна — одна и закончу."
 "Эва подносит свой кристалл к Сердцу. Свет её кристалла уходит в звезду. Звезда разгорается, а кристалл Эвы становится прозрачным, как лёд."
@@ -5543,18 +5543,18 @@ if teachers_here == 1 -> k3
 goto k4
 
 scene m29_b
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Вместе?"
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "А как же иначе!"
-bg bg46_zal_serdtsa_tusklyy scroll=0.5 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "С самого корабля."
 "В огне Авроры мелькает лестница, в синем свете Алариха разворачивается семейная страница."
 if f_talk == 1
-  bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+  bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
   show eva neutral
   eva: "Можно, я положу руку последней?"
   "Друзья кивают. Эва ждёт, пока оба сами протянут ей ладони. Между пальцами проступает пятая звезда."
@@ -5580,10 +5580,10 @@ end
 goto k2
 
 scene m29_c
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show orion neutral
 orion: "Отойдите, дети. Вы сделали больше, чем должны были."
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Ректор и Морок встают у Сердца. Детей мягко отводят к стене. Эва смотрит, как взрослые делают то, что, может быть, могла сделать она."
 goto k3
@@ -5592,14 +5592,14 @@ scene k1
 bg bg47_zal_zvezdnogo_serdtsa
 hide all
 "📍 Зал Звёздного сердца"
-bg bg47_zal_zvezdnogo_serdtsa_right scroll=0.524 transition=fade transitionMs=650
+bg bg47_zal_zvezdnogo_serdtsa_right scroll=0.589 transition=fade transitionMs=800
 show selena tears
 "Селена вытирает слёзы и подходит к Сердцу. Четыре ладони — Эвы, Авроры, Алариха и Селены — ложатся на звезду."
 selena: "Мой предок хотел, чтобы свет принадлежал немногим. Пусть его потомок исправит это."
-bg bg47_zal_zvezdnogo_serdtsa_left scroll=0.476 transition=fade transitionMs=650
+bg bg47_zal_zvezdnogo_serdtsa_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Звезда вспыхивает так ярко, что свет пробивается сквозь толщу озера. Над водой рассыпается звездопад."
-bg bg47_zal_zvezdnogo_serdtsa_right scroll=0.524 transition=fade transitionMs=650
+bg bg47_zal_zvezdnogo_serdtsa_right scroll=0.589 transition=fade transitionMs=800
 show lumen glow
 lumen: "Сто лет я ждал, когда свет разделят, а не отнимут."
 hide all
@@ -5610,26 +5610,26 @@ bg bg49_prazdnichnyy_pir
 hide all
 "📍 Зал Тысячи свечей, праздничный пир"
 "Через неделю в зале пир. На стене галереи с портрета Нокса снята краска, и его имя возвращено в хроники."
-bg bg49_prazdnichnyy_pir_right scroll=0.524 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_right scroll=0.589 transition=fade transitionMs=800
 show orion neutral
 orion: "С этого года Академия будет принимать каждого, в ком есть свет. Стипендий станет вдвое больше."
 orion: "А Эву, Аврору и Алариха я называю Хранителями Сердца."
-bg bg49_prazdnichnyy_pir_right scroll=0.524 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_right scroll=0.589 transition=fade transitionMs=800
 show voron smile
 "Зал взрывается аплодисментами. Ворон хлопает громче всех и садится за стол Рассвета."
-bg bg49_prazdnichnyy_pir_right scroll=0.524 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Хранители! Звучит как название группы!"
-bg bg49_prazdnichnyy_pir scroll=0.5 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir scroll=0.500 transition=fade transitionMs=800
 show alarih smile
 alarih: "Я напишу отцу. Кажется, впервые мне не страшно."
-bg bg49_prazdnichnyy_pir_left scroll=0.476 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 eva: "Мам, ты не поверишь…"
 "В зале снимают таблицу личного первенства. На её обороте Селена расписывается в отказе от семейных прав и кладёт рядом перстень."
 "Пять звёзд на раме складываются в знакомый профиль и рассыпаются по потолку."
 eva: "А я всё думала, что мы освободим привидение."
-bg bg49_prazdnichnyy_pir_right scroll=0.524 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Обещание. Теперь его придётся выполнять."
 goto the_end
@@ -5638,10 +5638,10 @@ scene k2
 bg bg47_zal_zvezdnogo_serdtsa
 hide all
 "📍 Зал Звёздного сердца"
-bg bg47_zal_zvezdnogo_serdtsa_left scroll=0.476 transition=fade transitionMs=650
+bg bg47_zal_zvezdnogo_serdtsa_left scroll=0.411 transition=fade transitionMs=800
 show eva happy
 "Три кристалла вспыхивают одновременно, и Сердце загорается ровным золотым светом."
-bg bg47_zal_zvezdnogo_serdtsa_right scroll=0.524 transition=fade transitionMs=650
+bg bg47_zal_zvezdnogo_serdtsa_right scroll=0.589 transition=fade transitionMs=800
 show selena cold
 "Селену уводят преподаватели. До решения совета Селена остаётся под их надзором."
 hide all
@@ -5651,21 +5651,21 @@ bg bg47_zal_zvezdnogo_serdtsa
 bg bg49_prazdnichnyy_pir
 hide all
 "📍 Праздничный пир"
-bg bg49_prazdnichnyy_pir_right scroll=0.524 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_right scroll=0.589 transition=fade transitionMs=800
 show orion neutral
 "Дом Рассвета получает кубок академии. Ректор лично благодарит троих друзей."
-bg bg49_prazdnichnyy_pir_left scroll=0.476 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_left scroll=0.411 transition=fade transitionMs=800
 show eva shy
 eva: "Знаешь, Аврора… Я больше не боюсь просить о помощи."
-bg bg49_prazdnichnyy_pir_right scroll=0.524 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_right scroll=0.589 transition=fade transitionMs=800
 show avrora laugh
 avrora: "Ещё бы. Ты же просила у лучших!"
 "Когда гасят свечи, Эва видит над столом четыре яркие звезды и одну тусклую. Аврора пододвигает ей стул."
 avrora: "До следующего семестра подождёт?"
-bg bg49_prazdnichnyy_pir_left scroll=0.476 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "До завтрака точно."
-bg bg49_prazdnichnyy_pir_right scroll=0.524 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 lumen: "Зажечь свет — только начало. Теперь учитесь его беречь."
 goto the_end
@@ -5674,23 +5674,23 @@ scene k3
 bg bg47_zal_zvezdnogo_serdtsa
 hide all
 "📍 Зал Звёздного сердца"
-bg bg47_zal_zvezdnogo_serdtsa_right scroll=0.524 transition=fade transitionMs=650
+bg bg47_zal_zvezdnogo_serdtsa_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 "Ректор и Морок вливают свой свет в Сердце. Звезда загорается. Детей отводят наверх."
 "Когда учителя оборачиваются, Селены уже нет — только фиолетовый дым тает у стены."
 bg bg14_spalnya_devochek
 hide all
 "📍 Спальня девочек, утро"
-bg bg14_spalnya_devochek_right scroll=0.524 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_right scroll=0.589 transition=fade transitionMs=800
 show avrora angry
 avrora: "Нам объявили, что ночью «был красивый звездопад». И всё."
-bg bg14_spalnya_devochek_right scroll=0.524 transition=fade transitionMs=650
+bg bg14_spalnya_devochek_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 orion: "(в записке) Есть тайны, которые безопаснее хранить. Спасибо вам. Молчите."
 bg bg38_bereg_ozera
 hide all
 "📍 Берег озера, ночь"
-bg bg38_bereg_ozera_left scroll=0.476 transition=fade transitionMs=650
+bg bg38_bereg_ozera_left scroll=0.411 transition=fade transitionMs=800
 show eva serious
 "Эва стоит у воды. Где-то там, в темноте, Селена. История ещё не закончена."
 "В новом учебнике на месте пятого портрета снова белое поле. Эва вкладывает туда кальку с очертаниями рамы. На обороте кто-то уже написал карандашом «Я тоже видел»."
@@ -5703,7 +5703,7 @@ scene k4
 bg bg47_zal_zvezdnogo_serdtsa
 hide all
 "📍 Зал Звёздного сердца"
-bg bg47_zal_zvezdnogo_serdtsa_left scroll=0.476 transition=fade transitionMs=650
+bg bg47_zal_zvezdnogo_serdtsa_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Эва одна подносит свой кристалл к Сердцу. Звезда загорается. Кристалл Эвы гаснет, но она улыбается."
 hide all
@@ -5713,15 +5713,15 @@ bg bg47_zal_zvezdnogo_serdtsa
 bg bg49_prazdnichnyy_pir
 hide all
 "📍 Праздничный пир"
-bg bg49_prazdnichnyy_pir_left scroll=0.476 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Эву объявляют лучшей ученицей года. Ей аплодирует весь зал, но рядом с ней пустые места. Аврора и Аларих сидят на другом конце стола."
-bg bg49_prazdnichnyy_pir_right scroll=0.524 transition=fade transitionMs=650
+bg bg49_prazdnichnyy_pir_right scroll=0.589 transition=fade transitionMs=800
 show lumen neutral
 "Люмен садится Эве на плечо."
 lumen: "Свет одного горит. Свет многих греет."
 if dr >= 40
-  bg bg49_prazdnichnyy_pir_left scroll=0.476 transition=fade transitionMs=650
+  bg bg49_prazdnichnyy_pir_left scroll=0.411 transition=fade transitionMs=800
   show eva shy
   "Эва встаёт, берёт тарелку с пирогом и идёт к столу, где сидят Аврора и Аларих."
   eva: "Можно к вам?"
@@ -5734,7 +5734,7 @@ scene k5
 bg bg46_zal_serdtsa_tusklyy
 hide all
 "📍 Зал Звёздного сердца"
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena angry
 "Селена касается Сердца, и свет звезды втекает в её ладони. Но удержать его она не может: свет рассыпается тысячей искр и уходит в небо."
 bg bg48_spyaschaya_akademiya
@@ -5748,10 +5748,10 @@ bg bg48_spyaschaya_akademiya
 bg bg50_otezd
 hide all
 "📍 Палуба «Альбатроса», отъезд"
-bg bg50_otezd_left scroll=0.476 transition=fade transitionMs=650
+bg bg50_otezd_left scroll=0.411 transition=fade transitionMs=800
 show eva sad
 "Всех учеников бережно отправляют по домам. Эва смотрит, как замок исчезает в тумане."
-bg bg50_otezd_right scroll=0.524 transition=fade transitionMs=650
+bg bg50_otezd_right scroll=0.589 transition=fade transitionMs=800
 show avrora sad
 avrora: "Мы вернёмся. Слышишь? Обязательно вернёмся."
 bg bg01_komnata_evy
@@ -5761,7 +5761,7 @@ bg bg63_pero_lyumena
 hide all
 "Зима. Эва сидит у окна. На подоконнике лежит белое перо, и оно светится."
 bg bg01_komnata_evy
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 eva: "Люмен… Значит, ещё не всё потеряно."
 "Из конверта Мии выпадает засушенный листок. В каждой жилке подрагивает крошечный огонь. «Господин Лопух не спит. Думаю, он караулит весну»."
@@ -5772,7 +5772,7 @@ scene k6
 bg bg25_kabinet_rektora
 hide all
 "📍 Кабинет ректора"
-bg bg25_kabinet_rektora_right scroll=0.524 transition=fade transitionMs=650
+bg bg25_kabinet_rektora_right scroll=0.589 transition=fade transitionMs=800
 show orion serious
 orion: "Мне жаль, Эва. Правила одинаковы для всех. Стипендия отозвана."
 hide all
@@ -5782,29 +5782,29 @@ bg bg25_kabinet_rektora
 bg bg02_ulitsa_gorodka
 hide all
 "📍 Улица Верескового Дола"
-bg bg02_ulitsa_gorodka_right scroll=0.524 transition=fade transitionMs=650
+bg bg02_ulitsa_gorodka_right scroll=0.589 transition=fade transitionMs=800
 show mama tears
 "«Альбатрос» опускается над родным городком. На пороге стоит мама."
 mama: "Ты дома. Это главное."
 bg bg01_komnata_evy
 hide all
 "📍 Комната Эвы"
-bg bg01_komnata_evy_left scroll=0.476 transition=fade transitionMs=650
+bg bg01_komnata_evy_left scroll=0.411 transition=fade transitionMs=800
 show eva light
 "Каждую неделю приходят письма от Авроры и Алариха. Эва снова открывает «Основы светлой магии»."
 eva: "В следующем году я поступлю снова. И на этот раз — не одна."
 "На полях учебника вспыхивает белая искра. Она катится по строчке до первого незнакомого слова и терпеливо ждёт."
 "Эва берёт карандаш. На этот раз у неё впереди целый год."
-bg bg01_komnata_evy_right scroll=0.524 transition=fade transitionMs=650
+bg bg01_komnata_evy_right scroll=0.589 transition=fade transitionMs=800
 show mama neutral
 mama: "Ты узнала, с чего начинать."
 goto the_end
 
 scene m28_peace
-bg bg46_zal_serdtsa_tusklyy_left scroll=0.476 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_left scroll=0.411 transition=fade transitionMs=800
 show eva neutral
 eva: "Если дар вашей мамы будет в ваших руках, сможет ли она отдать его тому, кто ей дорог?"
-bg bg46_zal_serdtsa_tusklyy_right scroll=0.524 transition=fade transitionMs=650
+bg bg46_zal_serdtsa_tusklyy_right scroll=0.589 transition=fade transitionMs=800
 show selena neutral
 selena: "Я так долго боялась, что она его потеряет. И забыла, что она могла захотеть им поделиться."
 "Селена стирает знак затмения."
