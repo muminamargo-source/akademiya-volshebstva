@@ -201,6 +201,9 @@ const UI_I18N = {
     zoomIn: "Zoom In",
     zoomReset: "Reset zoom",
     copyCode: "📋 Copy code",
+    graphPdf: "🖨 Print/Save as PDF",
+    graphPdfTitle: "Print the entire graph or choose Save as PDF in the print dialog",
+    graphPdfError: "Could not open the print dialog. Refresh the graph and try again.",
     refresh: "🔄 Refresh",
     copied: "✅ Copied!",
     copyError: "Failed to copy code",
@@ -255,6 +258,9 @@ const UI_I18N = {
     zoomIn: "Увеличить",
     zoomReset: "Сбросить масштаб",
     copyCode: "📋 Копировать код",
+    graphPdf: "🖨 Напечатать/сохранить в PDF",
+    graphPdfTitle: "Напечатайте весь граф или выберите «Сохранить как PDF» в окне печати",
+    graphPdfError: "Не удалось открыть окно печати. Обновите граф и повторите попытку.",
     refresh: "🔄 Обновить",
     copied: "✅ Скопировано!",
     copyError: "Не удалось скопировать код",
@@ -403,6 +409,12 @@ function applyUiLanguage() {
   var btnCopyMermaid = document.getElementById("btnCopyMermaid");
   if (btnCopyMermaid) btnCopyMermaid.textContent = t("copyCode");
 
+  var printButton = document.getElementById("btnPrintGraph");
+  if (printButton) {
+    printButton.textContent = t("graphPdf");
+    printButton.title = t("graphPdfTitle");
+  }
+
   var btnRefreshGraph = document.getElementById("btnRefreshGraph");
   if (btnRefreshGraph) btnRefreshGraph.textContent = t("refresh");
 
@@ -536,7 +548,7 @@ function ensureMermaidScriptLoaded() {
 
 
 // Для получения версии из GitHub. Заменяется только первая найденная метка версии (см. ниже)
-window.APP_VERSION = "v0.6.10.1";
+window.APP_VERSION = "v0.6.12";
 
 if (window.APP_VERSION === "__VERSION__") {
   window.APP_VERSION = "0.0.0.0dev";
@@ -1422,8 +1434,16 @@ var gamesGrid = document.getElementById("gamesGrid");
 var gamesStatus = document.getElementById("gamesStatus");
 var graphControls = document.getElementById("graphControls");
 var btnCopyMermaid = document.getElementById("btnCopyMermaid");
+var btnPrintGraph = document.getElementById("btnPrintGraph");
+var graphPrintState = null;
+// В Safari готовые копии принадлежат только открытому графу и не попадают в экранный SVG.
+var graphPrintPreviews = null;
 var btnRefreshGraph = document.getElementById("btnRefreshGraph");
 var mermaidGraph = document.getElementById("mermaidGraph");
+// Safari и WebKit-представления Apple теряют координаты HTML-слоёв внутри SVG foreignObject.
+if (mermaidGraph && navigator.vendor === "Apple Computer, Inc.") {
+  mermaidGraph.classList.add("graph-webkit-labels");
+}
 
 // Состояние отображения
 var currentStatsView = "text";
@@ -1441,6 +1461,7 @@ var graphImageLoadProgressState = {
   generation: 0,
   renderSequence: 0,
   phase: "idle",
+  layoutReady: false,
   registrationComplete: false,
   total: 0,
   completed: 0,
@@ -1454,12 +1475,35 @@ function getGraphImageLoadElapsedSeconds() {
   return Math.max(0, (Date.now() - graphImageLoadProgressState.startedAt) / 1000);
 }
 
-// Синхронизирует отдельную полосу графа с фазой Mermaid-render и результатами декодирования изображений.
+// В WebKit готовим миниатюры до включения кнопки, чтобы открыть печать прямо из клика.
+function graphPrintImagesReady() {
+  if (!mermaidGraph.classList.contains("graph-webkit-labels")) return true;
+  if (graphPrintPreviews) return graphPrintPreviews.copies !== null;
+
+  var preparation = { copies: null };
+  graphPrintPreviews = preparation;
+  // При смене вкладки результат старого SVG не должен разблокировать новую кнопку.
+  prepareGraphPrintPanoramas(mermaidGraph).then(function onPrintImagesReady(copies) {
+    if (graphPrintPreviews !== preparation) return;
+    preparation.copies = copies;
+    updateGraphImageLoadProgress();
+  });
+  return false;
+}
+
+// Разрешает печать только по завершении раскладки и загрузки всех зарегистрированных изображений.
 function updateGraphImageLoadProgress() {
   if (!elGraphLoadProgress || !elGraphLoadProgressBar || !elGraphLoadProgressText || !elGraphLoadProgressLabel) return;
 
   var progress = graphImageLoadProgressState;
   var isGraphView = isGraphStatsView(currentStatsView);
+  if (progress.phase === "loading" && progress.registrationComplete && progress.completed >= progress.total) {
+    progress.phase = "complete";
+  }
+  if (btnPrintGraph) {
+    btnPrintGraph.disabled = !isGraphView || !progress.layoutReady || progress.phase !== "complete" ||
+      progress.renderSequence !== graphRenderSequence || !graphPrintImagesReady();
+  }
   var shouldShow = isGraphView && progress.phase !== "idle";
   elGraphLoadProgress.classList.toggle("hidden", !shouldShow);
   if (!shouldShow) return;
@@ -1481,10 +1525,6 @@ function updateGraphImageLoadProgress() {
     elGraphLoadProgressBar.max = 1;
     elGraphLoadProgressBar.value = 1;
     return;
-  }
-
-  if (progress.registrationComplete && progress.completed >= progress.total) {
-    progress.phase = "complete";
   }
 
   var elapsedLabel = getGraphImageLoadElapsedSeconds().toFixed(1) + " s";
@@ -1510,9 +1550,12 @@ function updateGraphImageLoadProgress() {
 
 // Показывает неопределённый этап подготовки SVG до того, как известен набор безопасных изображений графа.
 function prepareGraphImageLoadProgress(renderSequence) {
+  // При повторной отрисовке прежний SVG и его настройки печати больше не нужны.
+  discardGraphPrint();
   graphImageLoadProgressState.generation++;
   graphImageLoadProgressState.renderSequence = renderSequence;
   graphImageLoadProgressState.phase = "preparing";
+  graphImageLoadProgressState.layoutReady = false;
   graphImageLoadProgressState.registrationComplete = false;
   graphImageLoadProgressState.total = 0;
   graphImageLoadProgressState.completed = 0;
@@ -1642,6 +1685,112 @@ if (btnCopyMermaid) {
   });
 }
 
+// В PDF Safari холст внутри foreignObject может остаться пустым. Печатаем готовые PNG
+// через обычные img, чтобы не встраивать многомегапиксельные оригиналы панорам.
+async function prepareGraphPrintPanoramas(root) {
+  var images = root.querySelectorAll("img.bg360-graph-thumbnail");
+  if (!images.length) return [];
+  var canvas = document.createElement("canvas");
+  var context = canvas.getContext("2d");
+  if (!context) return [];
+  var copies = [];
+  for (var image of images) {
+    if (!image.complete || !image.naturalWidth) continue;
+    try {
+      canvas.width = Math.min(512, image.naturalWidth);
+      canvas.height = Math.max(1, Math.round(canvas.width * image.naturalHeight / image.naturalWidth));
+      context.imageSmoothingQuality = "high";
+      context.drawImage(image, 0, 0, canvas.width, canvas.height);
+      var preview = new Image();
+      preview.className = image.className + " graph-print-panorama";
+      preview.setAttribute("aria-hidden", "true");
+      preview.src = canvas.toDataURL("image/png");
+      copies.push({ image: image, preview: preview });
+    } catch (error) {
+      // Если чтение холста запрещено, для этой панорамы оставляем исходный img.
+      console.warn("Не удалось уменьшить панораму для печати", error);
+    }
+  }
+  canvas.width = canvas.height = 0;
+  // Декодируем вне SVG. Для каждой копии отдельно отмечаем успешное завершение.
+  var pending = Promise.allSettled(copies.map(async function decodePrintImage(copy) {
+    await copy.preview.decode();
+    copy.ready = true;
+  }));
+  var timer;
+  // Зависший декодер не должен блокировать всю печать. Для таких копий остаются оригиналы.
+  var deadline = new Promise(function limitPrintWait(resolve) {
+    timer = setTimeout(resolve, 5000);
+  });
+  await Promise.race([pending, deadline]);
+  clearTimeout(timer);
+  // Неготовые копии не должны скрывать загруженные изображения.
+  return copies.filter(function isPrintImageReady(copy) {
+    return copy.ready && copy.preview.naturalWidth;
+  });
+}
+
+// При закрытии или обновлении графа освобождаем и подготовленные, и уже вставленные копии.
+function discardGraphPrint() {
+  graphPrintPreviews = null;
+  finishGraphPrint();
+}
+
+// После сохранения или отмены убираем печатные копии, сохраняя исходные img и положение графа.
+function finishGraphPrint() {
+  if (!graphPrintState) return;
+  document.documentElement.classList.remove("printing-graph");
+  document.title = graphPrintState.title;
+  graphPrintState.style.remove();
+  for (var preview of graphPrintState.svg.querySelectorAll("img.graph-print-panorama")) {
+    preview.remove();
+  }
+  graphPrintState = null;
+}
+
+// Печатаем сам SVG: браузер включает в PDF даже локальные изображения, недоступные для чтения из JavaScript.
+async function printGraphPdf() {
+  if (btnPrintGraph.disabled || !isGraphStatsView(currentStatsView)) return;
+  var svg = mermaidGraph.querySelector(":scope > svg");
+  if (!svg) return;
+  var box = svg.viewBox.baseVal;
+  if (!box.width || !box.height) return;
+
+  // Размер листа определяется всем графом, независимо от текущего масштаба и положения окна.
+  var scale = 6000 / Math.max(box.width, box.height);
+  var width = Math.max(1, Math.round(box.width * scale));
+  var height = Math.max(1, Math.round(box.height * scale));
+  finishGraphPrint();
+  var style = document.createElement("style");
+  style.media = "print";
+  style.textContent = "@page { size: " + width + "px " + height + "px; margin: 0; }";
+  var job = { svg: svg, style: style, title: document.title };
+  graphPrintState = job;
+  try {
+    // В ветке Safari нет await между пользовательским нажатием и window.print().
+    var copies = graphPrintPreviews ? graphPrintPreviews.copies : await prepareGraphPrintPanoramas(svg);
+    // Пока декодировались PNG, пользователь мог закрыть граф или начать новую печать.
+    if (graphPrintState !== job) return;
+    for (var copy of copies) {
+      copy.image.parentNode.insertBefore(copy.preview, copy.image);
+    }
+    document.head.appendChild(style);
+    document.documentElement.classList.add("printing-graph");
+    document.title = currentStatsView === "graph-resources" ? "graph-resources" : "graph-full";
+    // Safari может вернуть управление до закрытия диалога, поэтому ждём события afterprint.
+    window.print();
+  } catch (error) {
+    if (graphPrintState !== job) return;
+    finishGraphPrint();
+    alert(t("graphPdfError"));
+  }
+}
+
+if (btnPrintGraph) {
+  btnPrintGraph.addEventListener("click", printGraphPdf);
+  window.addEventListener("afterprint", finishGraphPrint);
+}
+
 // Обработчик кнопки обновления
 if (btnRefreshGraph) {
   btnRefreshGraph.addEventListener("click", function() {
@@ -1694,6 +1843,8 @@ function setStatsView(view) {
   if (!isGraphView) {
     // При уходе с графа отменяем незавершённые Mermaid-render/restore, чтобы они не меняли скрытый DOM.
     graphRenderSequence++;
+    discardGraphPrint();
+    clearGraphThumbnailPreview();
   }
 
   showingGraph = isGraphView;
@@ -2547,58 +2698,6 @@ function formatCurrentViewportMediaFocusForStats() {
 
 // Применяет позицию object-position: scroll задаёт прямую позицию по X, focusX — с учётом кропа по X;
 // focusY задаётся долей 0..1 и идёт в % по Y напрямую (без коррекции по «скрытой» высоте).
-// Диалоговая камера. Направление задаётся один раз для каждого собеседника.
-var dialogCamera = { frame: 0, speaker: "", bg: "" };
-function stopDialogPan(resume) {
-  if (dialogCamera.frame) cancelAnimationFrame(dialogCamera.frame);
-  dialogCamera.frame = 0;
-  var done = dialogCamera.done;
-  dialogCamera.done = null;
-  if (resume && done) done();
-}
-function resetDialogPan() {
-  stopDialogPan();
-  dialogCamera.speaker = "";
-  dialogCamera.bg = "";
-}
-function panToSpeaker(id, done) {
-  var bg = state.currentBgId || "";
-  var sides = {eva:-1, mama:1, avrora:0.85, alarih:0.05, voron:1, bor:1,
-    morok:1, selena:1, agata:1, orion:1, lira:0.6, lili:1, pero:1, lumen:0.6};
-  if (!Object.prototype.hasOwnProperty.call(sides,id) ||
-      !/^bg(?:0[1-9]|[1-4][0-9]|50|91|92)_/.test(bg) ||
-      (dialogCamera.speaker === id && dialogCamera.bg === bg)) return;
-  var sc = backgroundScroll;
-  if (sc.owner !== "background" || sc.target !== elBg || sc.dragging ||
-      !sc.enabled || bg360Runtime.active || typeof sc.focusX === "number") return;
-  stopDialogPan();
-  dialogCamera.done = done;
-  dialogCamera.bg = bg;
-  dialogCamera.speaker = id;
-  var start = sc.position, t0 = performance.now();
-  function tick(now) {
-    dialogCamera.frame = 0;
-    if (state.currentBgId !== bg || sc.target !== elBg || sc.dragging ||
-        sc.owner !== "background" || bg360Runtime.active) return stopDialogPan(true);
-    if (!sc.available || sc.maxOffset <= 1) {
-      if (now - t0 < 600) dialogCamera.frame = requestAnimationFrame(tick);
-      else stopDialogPan(true);
-      return;
-    }
-    var width = sc.container.clientWidth || 360;
-    var to = 0.5 + sides[id] * Math.min(0.24, width * 0.105 / sc.maxOffset);
-    var t = Math.min(1, Math.max(0, (now - t0) / 340));
-    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) t = 1;
-    sc.position = start + (to - start) * t * t * (3 - 2 * t);
-    sc.backgroundPosition = sc.position;
-    applyBackgroundScrollPosition();
-    if (t < 1) dialogCamera.frame = requestAnimationFrame(tick);
-    else stopDialogPan(true);
-  }
-  dialogCamera.frame = requestAnimationFrame(tick);
-  return true;
-}
-
 function applyBackgroundScrollPosition() {
   var targetEl = backgroundScroll.target || elBg;
   if (!targetEl) return;
@@ -2688,7 +2787,6 @@ function handleBackgroundScrollPointerDown(e) {
     backgroundScroll.focusX = null;
   }
   backgroundScroll.dragging = true;
-  stopDialogPan(true);
   backgroundScroll.pointerId = e.pointerId;
   backgroundScroll.dragStartX = e.clientX;
   backgroundScroll.dragStartY = e.clientY;
@@ -3368,7 +3466,14 @@ function getGraphRasterImgDataAttr(storyPath) {
   return " data-vnv-story-img='" + escapeMermaidLabelText(story) + "'";
 }
 
-// После отрисовки графа всегда подставляет рабочий src: Mermaid может удалить src из HTML-лейбла.
+// У части игр в сценарии осталось расширение JPG, хотя рядом с игрой поставляется только WebP.
+function getGraphGameCoverFallback(path) {
+  var cover = String(path || "").trim();
+  if (!/^assets\/games\/.+\.jpe?g$/i.test(cover) || !resolveRuntimeStoryAssetUrl(cover, "image")) return "";
+  return cover.replace(/\.jpe?g$/i, ".webp");
+}
+
+// Восстанавливает удалённые Mermaid адреса и учитывает каждую миниатюру в прогрессе ровно один раз.
 function hydrateRasterGraphThumbnails(root) {
   var host = root || mermaidGraph;
   if (!host) return;
@@ -3377,18 +3482,27 @@ function hydrateRasterGraphThumbnails(root) {
   if (!thumbs || !thumbs.length) return;
 
   for (var i = 0; i < thumbs.length; i++) {
+    // У каждой картинки свой токен загрузки, в том числе при повторной попытке для обложки.
     (function(img) {
       var story = img.getAttribute("data-vnv-story-img") || "";
       if (!story) return;
       var progressToken = registerGraphImageLoad(img);
-      assignRasterImageToElement(img, story, {
+      var fallback = img.classList.contains("game-thumbnail") ? getGraphGameCoverFallback(story) : "";
+      var handlers = {
+        // Разрешаем печать только после загрузки итогового изображения.
         onLoad: function() {
           settleGraphImageLoad(progressToken, true);
         },
-        onAllFailed: function() {
+        // Пробуем одноимённый WebP только после исчерпания исходных вариантов.
+        onAllFailed: function(failedPath) {
+          if (fallback && failedPath === story) {
+            assignRasterImageToElement(img, fallback, handlers);
+            return;
+          }
           settleGraphImageLoad(progressToken, false);
         }
-      });
+      };
+      assignRasterImageToElement(img, story, handlers);
     })(thumbs[i]);
   }
 }
@@ -5255,7 +5369,6 @@ function restoreBgFromScenePrefixForAutosave(sceneId, actionIndex) {
 
 // Сбрасывает защитную остановку и временные ветки перед восстановлением слота или новым запуском истории.
 function restart() {
-  resetDialogPan();
   state.executionHalted = false;
   vnAutosaveBgScrollRestorePending = null;
   vnAutosaveStory360RestorePending = null;
@@ -5455,19 +5568,6 @@ function runCurrent() {
     }
     automaticActionCount++;
 
-    // Leave the show command in its queue until the camera arrives.
-    var upcoming = state.pendingActions && state.pendingActions.length
-      ? state.pendingActions[0] : scene.actions[state.actionIndex];
-    if (upcoming && upcoming.type === "char" && upcoming.charId &&
-        panToSpeaker(upcoming.charId, function resumeAfterPan() {
-          state.nextLocked = false;
-          runCurrent();
-        })) {
-      state.waitingNext = false;
-      state.nextLocked = true;
-      characterController.hide("camera change");
-      return;
-    }
     var actionIndexBeforeInc = state.actionIndex;
     var action = null;
     // Флаг нужен автосейву: временные действия из menu/if не имеют собственного индекса в scene.actions.
@@ -5479,11 +5579,6 @@ function runCurrent() {
       action = scene.actions[actionIndexBeforeInc];
       if (visualTransitionController.isCandidate(action)) {
         var visualBatchActions = visualTransitionController.collectActions(scene, actionIndexBeforeInc);
-        // A background and the next speaker must not crossfade together.
-        var nextShow = visualBatchActions.findIndex(function (item, i) {
-          return i > 0 && item.type === "char" && item.charId;
-        });
-        if (nextShow > 0) visualBatchActions = visualBatchActions.slice(0, nextShow);
         action = {
           type: "visual_batch",
           actions: visualBatchActions
@@ -5538,7 +5633,6 @@ var NEXT_COOLDOWN = 300; // миллисекунд
 var suppressAutoRunOnce = false;
 
 function onNext(e) {
-  if(document.querySelector("#cover[open]"))return;
   if (state.inGame || state.inVideo) {
     autosaveDebugLog("onNext:blocked", { reason: "inGame_or_inVideo", inGame: state.inGame, inVideo: state.inVideo });
     return;
@@ -5701,7 +5795,6 @@ function prepareBackgroundVisualAction(action) {
 }
 
 function applyPreparedBackgroundVisualState(preparedBg) {
-  resetDialogPan();
   if (!preparedBg) return;
   setBackground(preparedBg.file, preparedBg.fallback, preparedBg.volume, preparedBg.mediaOptions);
 }
@@ -5745,7 +5838,6 @@ function executeAction(action) {
       return executeVisualBatch(action.actions || []);
 
     case "bg":
-      resetDialogPan();
       // Любая смена фона сбрасывает блокировку меток 360 (и прячет их, пока сценарий не задаст новые).
       resetBg360MarksOnNewBackground();
       // Если walk360 ещё активен, то это ошибка сценария, но движок должен продолжить работу.
@@ -5851,7 +5943,6 @@ function executeAction(action) {
       return "async";
 
     case "say":
-
       writeRuntimeVerbose('[ENGINE SAY] Показываю диалог, возвращаю true');
       // Только новый формат:
       // { type: "say", charVar: "anna", text: "..." }
@@ -7483,7 +7574,6 @@ function gotoScene(sceneId) {
   writeRuntimeDebug("[VN DEBUG] Переход сцены", state.sceneId, "->", sceneId);
   
   // Отменяем ожидающую загрузку до смены sceneId, чтобы её callback не продолжил старую сцену.
-  stopDialogPan();
   characterController.cancel("gotoScene");
   visualTransitionController.cancel();
 
@@ -8572,7 +8662,6 @@ function setBackground(src, fallbackSrc, videoVolume, scrollOptions) {
 }
 
 function showDialog(name, text, color) {
-  if(window.academyStart)window.academyStart(function(){if(audio.muted)btnMute.click();else resumeBgmIfNeeded("start");});
   var dialogElement = document.getElementById('dialog');
 
   // Имя показываем ВСЕГДА, если оно есть
@@ -10115,6 +10204,7 @@ function showSettingsPanel() {
   if (elStatsPanel && !elStatsPanel.classList.contains("hidden")) {
     // Окно статистики скрывается без setStatsView, поэтому отдельно отменяем отложенный рендер графа.
     graphRenderSequence++;
+    discardGraphPrint();
     elStatsPanel.classList.add("hidden");
     statsPanelReturnFocus = null;
   }
@@ -10185,6 +10275,8 @@ function hideStatsPanel() {
   statsPanelReturnFocus = null;
   // Закрытие панели не меняет currentStatsView, но все отложенные операции графа уже неактуальны.
   graphRenderSequence++;
+  discardGraphPrint();
+  clearGraphThumbnailPreview();
   elStatsPanel.classList.add("hidden");
   tryResumeNovelAfterStatsClose("hideStatsPanel");
   focusUiElement(returnFocus || btnStats);
@@ -14319,7 +14411,8 @@ function buildGamesGraph(story, options) {
 
     var safeGameId = escapeMermaidLabelText(gameId);
     var safeTitle = escapeMermaidLabelText(game.title || gameId);
-    var safeCover = getGraphImageSrc(game.cover || "");
+    // При переключении графов движок уже знает, если исходная обложка не загрузилась.
+    var safeCover = getGraphImageSrc(game.cover || "") || getGraphImageSrc(getGraphGameCoverFallback(game.cover));
     
 
 
@@ -14430,29 +14523,25 @@ function keysSorted(obj) {
   return arr;
 }
 
-// Экранирует текст перед включением в создаваемые движком HTML-фрагменты.
-function escapeHtml(s) {
-  s = String(s);
-  return s
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#039;");
+// Метка и комментарий занимают одну строку DSL; каждый управляющий символ сохраняет место в тексте.
+function normalizeMermaidLine(value) {
+  var text = value === undefined || value === null ? "" : String(value);
+  return text.replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g, " ");
 }
 
-// Экранирует пользовательский текст для HTML-метки Mermaid и заменяет управляющие символы, способные разорвать строку DSL.
+// Mermaid распознаёт #39; как апостроф в тексте и атрибутах метки. Амперсанд перед #39; остался бы видимым.
+var mermaidLabelEntities = { '"': "&quot;", "'": "#39;", "<": "&lt;", ">": "&gt;", "&": "&amp;" };
+
+// Кодирует исходные символы для текста и атрибутов метки одним проходом по подготовленной строке.
 function escapeMermaidLabelText(value) {
-  var singleLine = String(value === undefined || value === null ? "" : value)
-    .replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g, " ");
-  return escapeHtml(singleLine);
+  return normalizeMermaidLine(value).replace(/[&<>"']/g, function encodeLabelCharacter(character) {
+    return mermaidLabelEntities[character];
+  });
 }
 
 // Делает пользовательский заголовок безопасным комментарием Mermaid без перевода строки или новой директивы.
 function escapeMermaidComment(value) {
-  return String(value === undefined || value === null ? "" : value)
-    .replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g, " ")
-    .replace(/%%/g, "% %");
+  return normalizeMermaidLine(value).replace(/%%/g, "% %");
 }
 
 // Применяет интерфейсные параметры в CSS variables.
@@ -14709,6 +14798,104 @@ var zoomLevelSpan = document.getElementById("zoomLevel");
 var zoomInBtn = document.getElementById("zoomInBtn");
 var zoomOutBtn = document.getElementById("zoomOutBtn");
 var zoomResetBtn = document.getElementById("zoomResetBtn");
+var graphThumbnailPreview = null;
+var graphThumbnailHitAreas = null;
+
+// Убирает увеличенную копию, когда указатель или граф меняет положение.
+function clearGraphThumbnailPreview() {
+  if (!graphThumbnailPreview) return;
+  graphThumbnailPreview.canvas.remove();
+  graphThumbnailPreview = null;
+}
+
+// Сбрасывает координаты миниатюр при изменении раскладки или масштаба графа.
+function resetGraphThumbnailHoverLayout() {
+  graphThumbnailHitAreas = null;
+  clearGraphThumbnailPreview();
+}
+
+// Снимает координаты один раз на текущую раскладку: WebKit может адресовать событие корневому SVG.
+function measureGraphThumbnailHitAreas(viewport) {
+  var thumbnails = mermaidGraph.querySelectorAll(".node foreignObject img");
+  var hitAreas = [];
+  for (var index = 0; index < thumbnails.length; index++) {
+    var thumbnail = thumbnails[index];
+    if (!thumbnail.complete || !thumbnail.naturalWidth || !thumbnail.naturalHeight) continue;
+    // У некоторых панорам WebKit отдаёт размеры растра за пределами кадра. Наведение ограничено видимой рамкой.
+    var frame = thumbnail.closest(".scene-bg-frame, .cew, .bgw, .game-card-image-wrap") || thumbnail;
+    var bounds = frame.getBoundingClientRect();
+    if (bounds.width && bounds.height &&
+        bounds.right > viewport.left && bounds.left < viewport.right &&
+        bounds.bottom > viewport.top && bounds.top < viewport.bottom) {
+      hitAreas.push({ thumbnail: thumbnail, bounds: bounds });
+    }
+  }
+  // При перекрытии узлов сначала проверяем миниатюры, нарисованные поверх остальных.
+  return hitAreas.reverse();
+}
+
+// Показывает увеличенный кадр в HTML-области рядом с SVG и оставляет исходную миниатюру в узле.
+function showGraphThumbnailPreview(event) {
+  if (event.pointerType === "touch" || event.buttons) return;
+  if (!graphThumbnailHitAreas) graphThumbnailHitAreas = measureGraphThumbnailHitAreas(panzoomWrapper.getBoundingClientRect());
+  // При движении указателя используем готовые координаты, не измеряя SVG заново.
+  var hovered = graphThumbnailHitAreas.find(function(area) {
+    var bounds = area.bounds;
+    return event.clientX >= bounds.left && event.clientX <= bounds.right &&
+      event.clientY >= bounds.top && event.clientY <= bounds.bottom;
+  });
+  if (hovered && graphThumbnailPreview && hovered.thumbnail === graphThumbnailPreview.thumbnail) return;
+  clearGraphThumbnailPreview();
+  if (!hovered) return;
+
+  var thumbnail = hovered.thumbnail;
+  var bounds = hovered.bounds;
+  var viewport = panzoomWrapper.getBoundingClientRect();
+  var scale = Math.min(3.5, viewport.width / bounds.width, viewport.height / bounds.height);
+  if (scale <= 1) return;
+
+  var width = bounds.width * scale;
+  var height = bounds.height * scale;
+  var left = clamp(bounds.left - viewport.left + (bounds.width - width) / 2, 0, viewport.width - width);
+  var top = clamp(bounds.top - viewport.top + (bounds.height - height) / 2, 0, viewport.height - height);
+  var pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+  var preview = document.createElement("canvas");
+  preview.width = Math.ceil(width * pixelRatio);
+  preview.height = Math.ceil(height * pixelRatio);
+  var context = preview.getContext("2d");
+  if (!context) return;
+
+  // Рисуем уже декодированное изображение. Blob URL панорамы к этому моменту может быть освобождён.
+  var fit = getComputedStyle(thumbnail).objectFit === "cover" ? Math.max : Math.min;
+  var imageScale = fit(preview.width / thumbnail.naturalWidth, preview.height / thumbnail.naturalHeight);
+  var drawWidth = thumbnail.naturalWidth * imageScale;
+  var drawHeight = thumbnail.naturalHeight * imageScale;
+  try {
+    context.drawImage(thumbnail, (preview.width - drawWidth) / 2, (preview.height - drawHeight) / 2, drawWidth, drawHeight);
+  } catch (error) {
+    // Если браузер уже сбросил декодированный кадр, оставляем исходную миниатюру видимой.
+    return;
+  }
+
+  preview.className = "graph-thumbnail-preview";
+  preview.setAttribute("aria-hidden", "true");
+  preview.style.left = left + "px";
+  preview.style.top = top + "px";
+  preview.style.width = width + "px";
+  preview.style.height = height + "px";
+  panzoomWrapper.appendChild(preview);
+  graphThumbnailPreview = { canvas: preview, thumbnail: thumbnail };
+}
+
+if (panzoomWrapper && mermaidGraph && mermaidGraph.classList.contains("graph-webkit-labels")) {
+  // Указатель отслеживается на обёртке, а поздняя загрузка изображения обновляет его область наведения.
+  panzoomWrapper.addEventListener("pointermove", showGraphThumbnailPreview);
+  panzoomWrapper.addEventListener("pointerleave", clearGraphThumbnailPreview);
+  panzoomWrapper.addEventListener("pointerdown", clearGraphThumbnailPreview);
+  mermaidGraph.addEventListener("load", resetGraphThumbnailHoverLayout, true);
+  window.addEventListener("resize", resetGraphThumbnailHoverLayout);
+  window.addEventListener("scroll", resetGraphThumbnailHoverLayout, true);
+}
 
 // Состояние panzoom
 var panzoomState = {
@@ -14830,20 +15017,23 @@ function restorePanzoomWhenGraphReady(stateKey, attempt, renderSequence) {
 
       applyPanzoomState(savedPanzoomByView[stateKey]);
 
-      // Контрольный повтор после redraw/layout
+      // Разрешаем печать после контрольной раскладки, чтобы она не сбросила масштаб во время печати.
       setTimeout(function() {
         if (renderSequence !== graphRenderSequence) return;
         if (getPanzoomStateKeyForView(currentStatsView) !== stateKey) return;
         applyPanzoomState(savedPanzoomByView[stateKey]);
+        graphImageLoadProgressState.layoutReady = true;
+        updateGraphImageLoadProgress();
       }, 40);
     });
   });
 }
 
-// Функция обновления трансформации
+// Применяет сдвиг и масштаб графа и убирает превью, привязанное к прежним координатам узла.
 function updatePanzoomTransform() {
   if (!panzoomContent) return;
-  
+  resetGraphThumbnailHoverLayout();
+
   var transform = `translate(${panzoomState.translateX}px, ${panzoomState.translateY}px) scale(${panzoomState.scale})`;
   panzoomContent.style.transform = transform;
   
@@ -14854,7 +15044,9 @@ function updatePanzoomTransform() {
   }
 }
 
+// Сбрасывает трансформацию и область наведения перед заменой SVG.
 function neutralizePanzoomForRender() {
+  resetGraphThumbnailHoverLayout();
   panzoomState.scale = 1;
   panzoomState.translateX = 0;
   panzoomState.translateY = 0;
@@ -15080,6 +15272,7 @@ function updatePanzoomPinch() {
   updatePanzoomTransform();
 }
 
+// Подключает управление графом без сброса масштаба. Размер готового SVG учитывает restorePanzoomWhenGraphReady.
 function initPanzoom() {
   if (!panzoomWrapper || !panzoomContent) return;
 
@@ -15244,8 +15437,6 @@ function initPanzoom() {
       resetPanzoom();
     });
   }
-
-  resetPanzoom();
 }
 
 // options.scope: "full" | "resources" (см. buildMermaidGraph). forceFull — не переходить в compact.
@@ -15433,6 +15624,8 @@ function renderMermaidGraph(renderSequence) {
   if (!renderQueue.length) return Promise.resolve(false);
 
   function clearMermaidContainer() {
+    // Удалённые узлы не должны оставаться целями наведения после повторного рендера.
+    resetGraphThumbnailHoverLayout();
     while (mermaidGraph.firstChild) {
       mermaidGraph.removeChild(mermaidGraph.firstChild);
     }
@@ -15576,10 +15769,8 @@ function forceRedraw(element) {
   }
 }
 
-// Инициализация panzoom при загрузке
-setTimeout(function() {
-    initPanzoom();
-}, 500);
+// Элементы управления уже доступны. Отложенный сброс мог изменить масштаб между замерами подписей Mermaid.
+initPanzoom();
 
 
 
